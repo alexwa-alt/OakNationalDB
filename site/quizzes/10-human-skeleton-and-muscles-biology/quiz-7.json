@@ -1,0 +1,226 @@
+{
+  "unitKey": "10Human skeleton and musclesBiology",
+  "generatedAt": "2026-11-30T21:38:49.252124+00:00",
+  "questions": [
+    {
+      "question": "What happens when a muscle attached to a bone contracts?",
+      "options": [
+        "It exerts a force on the bone to move it",
+        "It pushes the bone directly away",
+        "It dissolves the bone joint",
+        "It lengthens to lock the bone in place"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "What is biomechanics?",
+      "options": [
+        "The study of chemical reactions in plants",
+        "The study of mechanical movement in living bodies",
+        "The study of weather patterns on Earth",
+        "The study of sound waves in water"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "What term describes the turning effect of a force when a bone pivots around a joint?",
+      "options": [
+        "Friction",
+        "Moment",
+        "Pressure",
+        "Density"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Which statement correctly describes the moment produced when a bone pivots at a joint?",
+      "options": [
+        "It can be calculated",
+        "It is always equal to zero",
+        "It cannot be measured in any way",
+        "It is only present when sleeping"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Where do bones meet in the human body?",
+      "options": [
+        "At joints",
+        "At glands",
+        "At capillaries",
+        "At tendon sheaths"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "What main action do muscles perform regarding bones?",
+      "options": [
+        "They generate skin cells",
+        "They move bones",
+        "They store extra bile",
+        "They absorb light energy"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Which statement is true about how muscles exert force on bones?",
+      "options": [
+        "Muscles can both push and pull bones",
+        "Muscles can only pull by contracting and cannot push",
+        "Muscles can only push by relaxing",
+        "Muscles can neither push nor pull bones"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "What are pairs of muscles that work together to move bones at a joint called?",
+      "options": [
+        "Synergistic sets",
+        "Antagonistic pairs",
+        "Static groups",
+        "Duplicate tissue"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Which of the following statements about the human body is correct?",
+      "options": [
+        "The human body contains no muscles",
+        "The human body contains muscles",
+        "Muscles are only found in insects",
+        "Human bones contain no living parts"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "What type of structure is muscle in the human body?",
+      "options": [
+        "A single large mineral organ",
+        "A tissue made up of specialised cells",
+        "A non-living protective coating",
+        "A liquid gas mixture"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "What two actions can muscles perform?",
+      "options": [
+        "Contracting and relaxing",
+        "Boiling and freezing",
+        "Expanding and evaporating",
+        "Melting and solidifying"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Which two substances do muscles need in order to contract?",
+      "options": [
+        "Carbon dioxide and nitrogen",
+        "Sugar and oxygen",
+        "Calcium and hydrogen gas",
+        "Salt and iron oxide"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Which of the following lists three types of muscle found in human organ systems?",
+      "options": [
+        "Cardiac muscle, smooth muscle, and skeletal muscle",
+        "Epidermal muscle, xylem muscle, and vascular muscle",
+        "Cortical muscle, medullary muscle, and neural muscle",
+        "Epithelial muscle, connective muscle, and cartilage muscle"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "What internal framework made of bones is present inside the human body?",
+      "options": [
+        "The nervous system",
+        "The skeleton",
+        "The digestive tract",
+        "The circulatory loop"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "What is defined as a location where two or more bones meet?",
+      "options": [
+        "A joint",
+        "A neuron",
+        "An alveolus",
+        "A villus"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "What are two key functions of the skeleton?",
+      "options": [
+        "Supporting the body and providing protection for organs",
+        "Pumping blood and digesting proteins",
+        "Filtering air and storing urine",
+        "Producing hormones and absorbing light"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which statement accurately describes the composition of bones?",
+      "options": [
+        "They are non-living plastic structures",
+        "They are made of living tissue made up of cells",
+        "They are made of pure liquid water",
+        "They are solid metallic bars"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Where in the human skeleton are red and white blood cells made?",
+      "options": [
+        "In the liver lining",
+        "In the bone marrow",
+        "In the stomach wall",
+        "In the hair follicles"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Why are muscles incapable of pushing a bone back to its original position?",
+      "options": [
+        "Because muscles can push but not pull",
+        "Because muscles can only pull by contracting and cannot push",
+        "Because one muscle creates sugar while another creates oxygen",
+        "Because muscles cannot contract"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "How do biceps and triceps work together to move the lower arm at the elbow joint?",
+      "options": [
+        "As an antagonistic pair of muscles",
+        "As a single non-moving ligament",
+        "As smooth muscle tissue only",
+        "As bone marrow structures"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    }
+  ]
+}

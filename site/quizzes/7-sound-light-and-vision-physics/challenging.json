@@ -1,6 +1,6 @@
 {
   "unitKey": "7Sound, light and visionPhysics",
-  "generatedAt": "2026-10-18T12:49:49.144342+00:00",
+  "generatedAt": "2026-11-30T21:34:10.321471+00:00",
   "questions": [
     {
       "question": "A student sits in a completely dark room. They turn on a smartphone screen, which lights up, and they can also see a white mug on the table. Which statement correctly describes these objects?",
@@ -1101,6 +1101,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 36
+    },
+    {
+      "question": "A student places a lit candle, a polished steel spoon, a mirror, and a glowing LED bulb inside a dark room. Which of these are classified as luminous objects?",
+      "options": [
+        "Lit candle and glowing LED bulb only",
+        "Polished steel spoon and mirror only",
+        "Lit candle, polished steel spoon, and glowing LED bulb",
+        "Glowing LED bulb only"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Light strikes a smooth glass mirror and a sheet of rough white paper. Why does the paper scatter light while the mirror reflects it in a regular way?",
+      "options": [
+        "Paper absorbs all light rays while glass transmits none of them",
+        "Mirror surfaces are smooth and reflect light regularly, while irregular paper surfaces scatter light in many directions",
+        "Glass contains no particles, so light encounters no obstacles",
+        "Paper is luminous whereas glass is non-luminous"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "In a dark hall, a spotlight beam passing through clean air cannot be seen from the side, but becomes clearly visible when fog is sprayed into the air. What explains this?",
+      "options": [
+        "Fog particles emit their own visible light when illuminated",
+        "Light travels in curved paths when passing through humid air",
+        "Beams of light can only be seen if light hits particles and reflects or scatters towards an eye",
+        "Fog increases the room temperature, making light visible"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "An engineer wants to reduce echoes in a concert hall. Which wall design will be most effective at spreading out sound rather than reflecting clear echoes?",
+      "options": [
+        "Walls covered with smooth, flat metal sheets",
+        "Walls covered with irregular, textured panels",
+        "Walls lined with polished glass plates",
+        "Walls built from flat, sealed concrete blocks"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Why do thick soft fabric curtains absorb sound waves effectively when hung in a large empty room?",
+      "options": [
+        "The fabric particles are held by rigid forces that reflect sound energy away",
+        "Sound waves transfer energy to the curtain particles, making them vibrate and absorbing the sound",
+        "Curtains create a vacuum layer behind them where sound cannot travel",
+        "Fabric increases the frequency of sound waves until human ears cannot detect them"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "A ray of light strikes a flat mirror. To measure the angle of incidence correctly, how must the line called the 'normal' be drawn?",
+      "options": [
+        "Parallel to the mirror surface, passing through the light source",
+        "Along the path of the reflected light ray",
+        "At 90 degrees to the surface of the mirror at the point of reflection",
+        "At 45 degrees relative to the incoming light ray"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A light ray approaches a plane mirror such that the angle between the incoming ray and the mirror surface is 30 degrees. What is the angle of reflection?",
+      "options": [
+        "30 degrees",
+        "60 degrees",
+        "90 degrees",
+        "120 degrees"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "When looking at an object's reflection in a plane mirror, where is the virtual image located?",
+      "options": [
+        "On the front surface of the mirror glass",
+        "Inside the pupil of the observer's eye",
+        "Where the light rays seem to have come from behind the mirror",
+        "In front of the mirror surface, depending on brightness"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A person stands 2.5 metres in front of a flat vertical mirror. How far behind the mirror does their image appear to be, and what is the distance between the person and their image?",
+      "options": [
+        "2.5 metres behind the mirror, with a total distance of 5.0 metres between person and image",
+        "1.25 metres behind the mirror, with a total distance of 3.75 metres between person and image",
+        "5.0 metres behind the mirror, with a total distance of 7.5 metres between person and image",
+        "2.5 metres behind the mirror, with a total distance of 2.5 metres between person and image"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "A clock face showing 9:00 is placed directly in front of a plane mirror. Which statement accurately describes the appearance of the image in the mirror?",
+      "options": [
+        "The image is upside down and shows 9:00",
+        "The image is the right way up but is laterally inverted, appearing like 3:00",
+        "The image is upside down and smaller than the real clock",
+        "The image is laterally inverted and upside down at the same time"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A student holds an opaque wooden block between a lamp and a screen. What causes the dark shadow formed on the screen?",
+      "options": [
+        "Light bends around the block and destroys light rays on the screen",
+        "The opaque block blocks light from passing through, leaving an unlit region in the shape of the object",
+        "The wooden block emits negative light rays that cancel out brightness",
+        "Light travels through the wooden block but slows down, creating a dim patch"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A guitarist plucks a guitar string gently, then plucks the exact same string much harder without altering its length. How do the sound wave properties change?",
+      "options": [
+        "The frequency increases, producing a higher pitch",
+        "The frequency decreases, producing a lower pitch",
+        "The amplitude increases, producing a louder sound",
+        "The amplitude decreases, producing a quieter sound"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "A speaker cone vibrates 200 times per second, then speeds up to vibrate 400 times per second while keeping the vibration distance the same. How does the sound change?",
+      "options": [
+        "The frequency increases, producing a higher pitch sound",
+        "The volume increases while the pitch stays identical",
+        "The sound travels twice as fast through the room",
+        "The amplitude increases, producing a louder sound"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "Why does sound travel faster through liquid water than through air gas?",
+      "options": [
+        "Water particles are held in rigid fixed positions by chemical bonds",
+        "Water particles are closer together than air particles, allowing vibrations to be passed on more easily",
+        "Water particles travel long distances from the sound source to the receiver",
+        "Air particles absorb all sound vibrations instantly"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "A student listens to a friend tapping a steel railing by placing their ear against the metal far away. Why is the sound transmitted faster through steel than through air?",
+      "options": [
+        "Steel contains no particles, allowing sound to travel without obstacles",
+        "Strong attractive forces between particles in solids cause many particles to vibrate when one does",
+        "Air particles are packed more closely than steel particles",
+        "Sound travels through steel as light rather than as particle vibrations"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "An electric buzzer is placed inside a sealed glass container. As air is pumped out to create a vacuum, the sound disappears even though the buzzer is seen operating. Why?",
+      "options": [
+        "Sound waves require particle vibrations to travel, so sound cannot travel through a vacuum",
+        "The buzzer stops vibrating when air pressure drops to zero",
+        "The vacuum pump absorbs the sound energy before it reaches the glass wall",
+        "Sound converts into light waves when air is removed"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "When a tuning fork vibrates in air, what motion do nearby individual air particles undergo as the sound wave passes?",
+      "options": [
+        "They are pushed forward continuously across the room until they hit the listener's ear",
+        "They are knocked forwards and then spread backwards as the tuning fork moves back",
+        "They spin in circles without shifting position",
+        "They remain completely stationary while energy flows around them"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "Which common misconception about sound propagation is disproved by wave physics?",
+      "options": [
+        "Sound requires a medium of particles to travel",
+        "Sound is produced by vibrating objects",
+        "Individual air particles travel all the way from the sound source to the listener's ear",
+        "Sound becomes quieter as it spreads out over distance"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 36
+    },
+    {
+      "question": "Scientists often use a slinky spring to model sound waves moving through air. What is a key limitation of using a slinky spring as a model for sound?",
+      "options": [
+        "A slinky spring shows wave motion, but real sound waves do not involve energy transfer",
+        "Scientific models often accurately reflect only some aspects of what they represent, such as one-dimensional motion compared to sound spreading in three dimensions",
+        "Slinky springs can only model transverse light waves, not sound",
+        "Slinky springs travel faster than the speed of light in a vacuum"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 37
+    },
+    {
+      "question": "When light enters the human eye, through which path does it travel to be detected?",
+      "options": [
+        "It passes through the retina and is detected by the pupil",
+        "It enters through the pupil hole and is detected by the light-sensitive retina at the back surface",
+        "It passes through the optic nerve and is detected by the iris",
+        "It is absorbed by the cornea and converted into sound signals"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
     }
   ]
 }

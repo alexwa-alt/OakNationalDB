@@ -1,6 +1,6 @@
 {
   "unitKey": "9Separation techniquesChemistry",
-  "generatedAt": "2026-10-22T13:58:00.485686+00:00",
+  "generatedAt": "2026-11-30T21:37:53.528704+00:00",
   "questions": [
     {
       "question": "A chemist performs chromatography on a sample of food dye and observes a single spot that has travelled up the paper. What can they conclude about the dye sample?",
@@ -1101,6 +1101,226 @@
       ],
       "correctAnswerIndex": 0,
       "learningPointIndex": 28
+    },
+    {
+      "question": "A scientist wants to determine if a tiny trace of ink found at a crime scene matches a suspect's pen. Why is chromatography suitable for this task?",
+      "options": [
+        "It can be used both to analyze components and to separate extremely minute samples.",
+        "It chemically destroys the ink so it can be tested with flame tests.",
+        "It boils the ink sample so that pure solvent can be collected and weighed.",
+        "It works only when large, litre-sized samples of ink are available."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A student runs paper chromatography on four food dyes (A, B, C, D). Dye A produces a single spot, while Dye B produces three spots. What can be concluded about these dyes?",
+      "options": [
+        "Dye A is a pure substance and Dye B is a mixture.",
+        "Dye A is a mixture and Dye B is a pure substance.",
+        "Both Dye A and Dye B are pure substances.",
+        "Dye A contains three substances and Dye B contains none."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "To identify an unknown food colouring in a drink, a technician compares its chromatogram with those of four known permitted additives. How can the unknown component be identified?",
+      "options": [
+        "By matching the height and position of its spot with a spot from one of the known additives.",
+        "By measuring the temperature at which the chromatogram paper ignites.",
+        "By comparing the total volume of solvent absorbed by each paper strip.",
+        "By filtering the paper to see which additive leaves a solid residue."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Why is a pencil line, rather than an ink pen line, used to draw the starting baseline on chromatography paper?",
+      "options": [
+        "Pencil graphite is insoluble in water, so it will not dissolve and run up the paper.",
+        "Pencil lead dissolves completely in water to form a second reference chromatogram.",
+        "Ink from a pen is too heavy and prevents the solvent from moving up the paper.",
+        "Pencil lines react chemically with dyes to make the spots visible under UV light."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A mixture contains four liquid fractions with boiling points close to each other (78°C, 82°C, 85°C, and 89°C). Which distillation method should be chosen and why?",
+      "options": [
+        "Fractional distillation, because it separates mixtures with 3 or more substances or similar boiling points.",
+        "Simple distillation, because it is faster and works best with four components.",
+        "Simple distillation, because fractional distillation can only separate solids from liquids.",
+        "Evaporation, because all four liquids will crystallise at different rates."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "During the distillation of a complex mixture, why is the heating rate kept slow and steady rather than very high?",
+      "options": [
+        "Slower heating enables more controlled boiling of individual components.",
+        "Rapid heating stops liquid from evaporating altogether.",
+        "Slower heating causes all substances to condense inside the flask without boiling.",
+        "High heating causes the condenser to freeze and block the vapor path."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A student notices that the cooling water flowing into the condenser has stopped, causing the condenser tube to warm up. What will be the immediate impact on the process?",
+      "options": [
+        "The condenser becomes less effective, allowing more gas to escape uncondensed.",
+        "The distillate will condense much faster and become more concentrated.",
+        "The temperature inside the boiling flask will drop rapidly to 0°C.",
+        "The boiling points of all components in the flask will double instantly."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "A solution of salt in water is heated gently in an evaporating dish until half of the water has vaporised. What is happening to the solution?",
+      "options": [
+        "Solvent is removed into the air, leading to the production of a saturated solution.",
+        "The salt is vaporising, leaving behind pure distilled water in the dish.",
+        "The solute is being destroyed by heat, leaving an insoluble gas.",
+        "The solution is converting into an immiscible liquid layer."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A student wants to produce large, well-formed copper sulfate crystals from a hot saturated solution. What procedure should they follow?",
+      "options": [
+        "Allow the solvent to evaporate slowly as conditions change.",
+        "Boil off all solvent rapidly on a high Bunsen flame until completely dry.",
+        "Freeze the solution instantly in liquid nitrogen.",
+        "Add cold water rapidly to dilute the saturated solution."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Why does heating a salt solution increase the rate at which solvent evaporates during crystallisation?",
+      "options": [
+        "Heating a solution causes the solvent to evaporate into the air much more quickly.",
+        "Heating makes the salt melt into a gas and react with nitrogen.",
+        "Heating slows down liquid particles so they turn into solid crystals immediately.",
+        "Heating prevents any solvent from escaping the container."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "A recycling plant needs to separate iron cans and steel beams from aluminum cans and plastic containers. Which property allows this separation?",
+      "options": [
+        "Magnets attract iron and steel, but not aluminum or plastic.",
+        "Iron and steel float on water while aluminum sinks.",
+        "Plastic and aluminum are magnetic, so they stick to the conveyor belt.",
+        "Iron and steel have lower boiling points than aluminum."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A mixture contains chalk powder suspended in water. Which process and equipment are best suited to collect the solid chalk?",
+      "options": [
+        "Filtration using filter paper, because chalk is an insoluble solid.",
+        "Simple distillation, vaporising the chalk and condensing it in a tube.",
+        "Magnetic separation, using a magnet to pull the chalk out of water.",
+        "Chromatography, letting the chalk travel up paper strips."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "When setting up filter paper in a glass filter funnel, why is a drop of water often applied to the paper cone?",
+      "options": [
+        "It helps keep the filter paper cone open for easy filtering.",
+        "It dissolves fine particles so they pass through the filter paper faster.",
+        "It cools down the funnel so the liquid boils immediately upon contact.",
+        "It reacts with the filter paper to form an airtight plastic seal."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Vegetable oil and water are poured into the same beaker. After standing for 10 minutes, two distinct layers form with oil on top. How can these two liquids be separated?",
+      "options": [
+        "By using a separating funnel or decanting, because immiscible liquids can be separated this way.",
+        "By paper chromatography, because immiscible liquids travel at identical speeds.",
+        "By magnetisation, because oil responds to magnetic fields.",
+        "By simple filtration, because oil becomes trapped on filter paper like a solid."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Ethanol and water mix completely and do not separate into layers over time. How can ethanol be separated from water?",
+      "options": [
+        "By using their different boiling points to separate the miscible liquids by changing states.",
+        "By leaving the mixture to settle overnight so ethanol floats to the top layer.",
+        "By filtration, because ethanol particles are larger than filter paper pores.",
+        "By using a separating funnel to pour off the lower layer."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "When designing a process to separate a complex liquid and solid mixture, what primarily determines the best choice of techniques?",
+      "options": [
+        "The physical and chemical properties of the substances in the mixture.",
+        "The color of the laboratory glassware used.",
+        "The speed at which the mixture is stirred.",
+        "The shape of the container holding the mixture."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "Rock salt is a naturally occurring mixture of insoluble sand/rock and soluble salt. What sequence of steps is required to separate pure salt from rock salt?",
+      "options": [
+        "Making a solution, filtration, and crystallisation.",
+        "Direct filtration of dry rock salt, distillation, and magnetisation.",
+        "Decanting dry rock salt, fractional distillation, and chromatography.",
+        "Boiling dry rock salt, magnetisation, and decanting."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "A solid mixture contains iron filings, sand, and salt. Why is adding water to the mixture a useful step prior to filtration?",
+      "options": [
+        "Creating a solution of the salt allows filtration to separate it from the remaining insoluble sand and iron.",
+        "Water dissolves the iron filings so they can pass through the filter paper.",
+        "Water turns the sand into a gas so it can be condensed.",
+        "Adding water converts all three components into miscible liquids."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "During distillation, salt water is heated in a flask to recover pure water. Why is cold water passed through the condenser jacket?",
+      "options": [
+        "A condenser should be kept cold to speed up condensation of the steam.",
+        "Cold water mixes with the steam inside the inner tube to dilute the distillate.",
+        "Cold water heats the vapor so that it evaporates faster.",
+        "Cold water prevents the salt from dissolving inside the boiling flask."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "A student distils a solution of blue copper sulfate dissolved in water. What will be true about the liquid collected in the receiving flask at the end of the condenser?",
+      "options": [
+        "The distillate collected is pure water.",
+        "The distillate collected is a concentrated blue solution.",
+        "The distillate collected is an immiscible oil layer.",
+        "The distillate collected is a mixture of solid copper and sulfur gas."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 29
     }
   ]
 }

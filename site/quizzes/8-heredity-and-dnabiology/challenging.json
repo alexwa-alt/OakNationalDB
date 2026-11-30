@@ -1,6 +1,6 @@
 {
   "unitKey": "8Heredity and DNABiology",
-  "generatedAt": "2026-09-10T13:00:31.186492+00:00",
+  "generatedAt": "2026-11-30T21:36:41.990930+00:00",
   "questions": [
     {
       "question": "DNA is described as a long chemical molecule made of two chains of smaller units. If a scientist breaks all the chemical bonds holding the two chains together but leaves the bonds within each chain intact, what would they observe?",
@@ -878,6 +878,226 @@
         "They used X-ray picture evidence produced by Rosalind Franklin's team to complete their physical model.",
         "They isolated DNA from fruit cells and watched it spiral under a magnifying glass.",
         "They proposed the double helix structure purely by guessing, without any experimental or visual evidence."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "A scientist analyzes a single molecule of DNA. Which statement best describes the basic chemical structure of this molecule?",
+      "options": [
+        "A single continuous chain of protein units coiled into a dense sphere.",
+        "Two long chemical chains made of smaller units joined together and linked across the middle.",
+        "Multiple isolated units floating independently within the cellular cytoplasm.",
+        "Three interconnected strands formed from carbohydrates and lipids."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "A researcher sequences every single piece of DNA inside a typical plant cell nucleus. What term correctly describes this complete set of genetic material?",
+      "options": [
+        "The chromosome count",
+        "The gene pool",
+        "The genome",
+        "The protein sequence"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "If a molecular model represents DNA as a flexible rope ladder, which structural feature corresponds to the steps (rungs) of the ladder?",
+      "options": [
+        "The outer membrane holding the nucleus together.",
+        "The spiral twists along the length of a single strand.",
+        "The chemical links connecting the two outer chains across the middle.",
+        "The tightly packed bundles called non-coding regions."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Why is a single DNA molecule invisible to the naked eye during a laboratory experiment, whereas a white stringy substance becomes visible at the end of an extraction?",
+      "options": [
+        "Individual DNA molecules are too thin to be seen, but extracting a large quantity causes them to clump together into a visible mass.",
+        "DNA changes from a liquid to a solid state when exposed to room temperature air.",
+        "Single DNA molecules absorb light, but extracted DNA reflects light only after reacting with dish soap.",
+        "The extraction process converts non-coding DNA into visible proteins."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "During a fruit DNA extraction, mashed kiwi tissue is mixed with a soapy salt solution and then passed through a fine filter. What is the main purpose of the filtration step?",
+      "options": [
+        "To break open the nuclear membranes using mechanical pressure.",
+        "To separate solid cell debris and insoluble wall fragments from the liquid containing DNA.",
+        "To chemically unwind the double helix into single strands.",
+        "To precipitate the DNA so it floats to the top of the liquid."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "When comparing the total genetic material of a human cell, a mushroom cell, and an oak tree cell, which conclusion is correct?",
+      "options": [
+        "Only animal cells possess a genome, whereas plants and fungi store instructions as proteins.",
+        "All three organisms possess a genome, showing both similarities and differences in their DNA.",
+        "Their genomes are identical because all living organisms share the exact same traits.",
+        "Fungi and plants lack genomes because their genetic material is not made of DNA."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "How is a large amount of long DNA molecules organized so that it fits efficiently inside a microscopic cell structure?",
+      "options": [
+        "It is broken down into individual amino acids that float freely.",
+        "It is wound up tightly into compact structures known as chromosomes.",
+        "It is converted into small lipid droplets attached to the cell membrane.",
+        "It is dissolved into the fluid cytoplasm as single nucleotides."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A microscopic analysis compares a human liver cell to an E. coli bacterial cell. Which contrast regarding their chromosome organization is accurate?",
+      "options": [
+        "The human cell has 23 pairs of chromosomes in a nucleus, whereas the bacterium has one chromosome in its cytoplasm.",
+        "The human cell has a single circular chromosome, while the bacterium has 46 paired chromosomes in a nucleus.",
+        "Both cells contain 23 pairs of chromosomes, but only the human cell stores them in cytoplasm.",
+        "Human cells lack chromosomes, whereas bacteria store 23 pairs inside a nucleus."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "What is the specific role of a gene within a chromosome?",
+      "options": [
+        "It acts as a structural lipid barrier protecting the nucleus.",
+        "It is a section of DNA that stores instructions for specific inherited features and life processes.",
+        "It is a protein enzyme that dissolves unneeded cell walls during division.",
+        "It is an external shell that holds two DNA strands together in a double helix."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "A scientist identifies a section of DNA that does not provide code for building a structural protein, but instead regulates when a neighboring gene is activated. How is this section categorized?",
+      "options": [
+        "A non-coding region of DNA",
+        "A chromosome pair",
+        "An environmental trait",
+        "A structural gene"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which group of organisms shares the cellular feature of storing their genetic material inside a distinct nucleus?",
+      "options": [
+        "Bacteria only",
+        "Plants, animals, and fungi",
+        "Bacteria and fungi only",
+        "Plants and bacteria only"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A student claims that all micro-organisms possess a cell nucleus to hold their DNA. Why is this claim incorrect for bacteria?",
+      "options": [
+        "Bacteria are micro-organisms that lack a nucleus, so their genetic material is stored directly in the cytoplasm.",
+        "Bacteria store their genetic material inside chloroplasts rather than a nucleus.",
+        "Bacteria do not contain genetic material or DNA at all.",
+        "Bacteria store their DNA inside a thick cell wall outside the cytoplasm."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Which best explains how the chemical structure of DNA determines an organism's traits?",
+      "options": [
+        "The arrangement of molecules in DNA forms a chemical code that acts as instructions to build inherited features.",
+        "The thickness of the double helix physically shapes the outer membrane of every cell.",
+        "DNA acts as a fuel source that directly provides energy for cell movement.",
+        "The total mass of DNA determines whether an organism is a plant or an animal."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "When two domestic cats reproduce, they consistently produce kittens rather than puppies or rabbits. What biological concept explains this observation?",
+      "options": [
+        "Environmental adaptation",
+        "Non-coding regulation",
+        "Species resemblance through reproduction",
+        "Acquired lifestyle transfer"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Which statement provides the precise definition of heredity in biology?",
+      "options": [
+        "The process of cell division that repairs damaged tissue in mature organisms.",
+        "The passage of features from parents to their offspring through genetic material.",
+        "The change in organism behavior caused by changing environmental temperatures.",
+        "The extraction of DNA from fruit tissue using chemical solvents."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A litter of puppies from the same biological parents shows variations in coat pattern and size. None of the puppies are identical to each other or to their parents. What is the general rule regarding offspring variation?",
+      "options": [
+        "Offspring are always exact genetic clones of the female parent.",
+        "Offspring inherit features from both parents, resulting in variation so they are usually not identical (except identical twins).",
+        "Variation only occurs if offspring are raised in different physical environments.",
+        "Offspring vary because genetic material is only inherited from one parent at random."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "A dog owner claims that training their dog to fetch a ball will cause the dog's future puppies to be born already knowing how to fetch. Why is this claim scientifically incorrect?",
+      "options": [
+        "Only features determined by instructions in the genetic material can be inherited by offspring.",
+        "Learned behaviors are stored in non-coding DNA, which cannot be passed on.",
+        "Puppies only inherit traits from the mother, not the father.",
+        "Physical skills change the double helix structure permanently, blocking reproduction."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "A person develops strong arm muscles by lifting weights every day. Will their future children automatically be born with enlarged arm muscles?",
+      "options": [
+        "Yes, because muscle growth alters the chromosome count in human body cells.",
+        "No, because features caused by lifestyle and environment are not encoded in genetic material and cannot be inherited.",
+        "Yes, because physical exertion rewrites genes in body cells.",
+        "No, because physical features can only be inherited from grandparents."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "Which pair correctly categorizes one genetic feature and one environmental feature in humans?",
+      "options": [
+        "Natural eye color (genetic) and a surgical scar (environmental)",
+        "Dyeing hair blue (genetic) and blood group (environmental)",
+        "Having a scar (genetic) and natural skin pigmentation (environmental)",
+        "Speaking French (genetic) and shape of earlobes (environmental)"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "How did James Watson and Francis Crick determine the double helix structure of DNA in 1953?",
+      "options": [
+        "They performed the very first DNA extraction from kiwi fruit in 1869.",
+        "They used X-ray image evidence produced by Rosalind Franklin's team to complete their double helix model.",
+        "They observed live bacterial chromosomes dividing under a simple light microscope.",
+        "They proved that non-coding DNA does not exist in human body cells."
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 34
