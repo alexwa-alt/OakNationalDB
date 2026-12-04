@@ -1,6 +1,6 @@
 {
   "unitKey": "12DiffusionBiology",
-  "generatedAt": "2026-09-13T13:24:04.138265+00:00",
+  "generatedAt": "2026-12-04T17:12:01.022532+00:00",
   "questions": [
     {
       "question": "A scientist places a dye on top of two different solid blocks, Block A and Block B. The dye penetrates deep into Block A but remains entirely on the surface of Block B. What is the most accurate conclusion about these blocks?",
@@ -661,6 +661,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 13
+    },
+    {
+      "question": "A student places a gel block in a dye solution. The dye enters block A but cannot enter block B. What does this reveal about the two materials?",
+      "options": [
+        "Block A is permeable so liquid particles move through it by diffusion, while block B is impermeable.",
+        "Block B is permeable, which blocks liquid particles from moving through it by diffusion.",
+        "Both blocks are impermeable, but block A dissolved the liquid particles completely.",
+        "Block A actively transports the particles while block B uses diffusion."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A clear agar jelly cube containing universal indicator is submerged in hydrochloric acid. What visual change indicates that acid particles are diffusing into the jelly?",
+      "options": [
+        "The cube shrinks rapidly while remaining completely clear.",
+        "A colour change begins at the outer surface and moves inwards towards the centre.",
+        "The centre of the cube changes colour instantly while the outer edges stay clear.",
+        "Gas bubbles form on the outside and prevent any colour change inside."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Two identical agar cubes are placed into acid solutions of equal concentration, one at 10°C and one at 40°C. Which prediction correctly explains the difference in diffusion rate?",
+      "options": [
+        "Diffusion is faster at 10°C because particles are packed closer together.",
+        "Diffusion is faster at 40°C because particles gain kinetic energy and move faster.",
+        "Diffusion happens at the exact same rate because temperature only affects gases.",
+        "Diffusion is slower at 40°C because heat destroys the acid particles."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Three cube-shaped jelly blocks (1 cm³, 2 cm³, and 3 cm³) are soaked in blue dye for 10 minutes. Which statement correctly compares the depth of dye penetration and the proportion of the cube volume dyed?",
+      "options": [
+        "The dye penetrates deeper into the 3 cm³ cube than the 1 cm³ cube.",
+        "The depth of dye penetration is the same for all cubes, but a greater percentage of the 1 cm³ cube is dyed.",
+        "The 3 cm³ cube becomes 100% blue first because it attracts more dye particles.",
+        "None of the 1 cm³ cube gets dyed because smaller objects resist diffusion."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Why does a smaller jelly cube become completely penetrated by diffusing liquid faster than a larger jelly cube in the same timeframe?",
+      "options": [
+        "Particles inside smaller cubes move significantly faster than particles in larger cubes.",
+        "Smaller cubes have a larger surface area to volume ratio, so particles reach the centre across a shorter distance relative to volume.",
+        "Larger cubes have smaller pores that block liquid particles from diffusing.",
+        "Liquid particles are repelled by the outer surface of larger cubes."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A mixture of small glucose molecules and large starch molecules is placed inside a membrane bag with tiny pores, which is placed in water. What will be detected in the surrounding water after several hours?",
+      "options": [
+        "Both starch and glucose because the membrane dissolves in water.",
+        "Only glucose because its particles are small enough to fit through the membrane holes.",
+        "Only starch because large molecules are pushed out by water pressure.",
+        "Neither substance because membranes prevent all particle movement."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A membrane bag containing a 5% salt solution is placed in a beaker of 5% salt solution. Which statement best describes the movement of salt particles across the selectively-permeable membrane?",
+      "options": [
+        "Salt particles stop moving completely across the membrane.",
+        "Salt particles continue to move through the membrane in both directions at equal rates.",
+        "Salt particles move only out of the bag into the beaker.",
+        "Salt particles move only into the bag from the beaker."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Solution X has 800 solute particles per cm³ and Solution Y has 200 solute particles per cm³, separated by a membrane permeable to the solute. What is the predicted net movement of solute particles?",
+      "options": [
+        "Net movement is from Solution Y to Solution X.",
+        "Net movement is from Solution X to Solution Y until concentrations equalise.",
+        "Solute particles will move in equal amounts from Y to X only.",
+        "Solute particles will stop moving entirely immediately upon contact."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Visking tubing filled with starch solution is suspended in iodine solution. Iodine particles are small; starch particles are large. What will be observed after 20 minutes?",
+      "options": [
+        "The liquid inside the tubing turns blue-black, while the liquid outside remains orange-brown.",
+        "The liquid outside the tubing turns blue-black, while the inside remains clear.",
+        "Both inside and outside turn blue-black simultaneously at the start.",
+        "No colour change occurs anywhere because Visking tubing is impermeable to iodine."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "In a Visking tubing experiment, glucose diffuses out into the surrounding water, but starch remains inside. How can this observation be explained?",
+      "options": [
+        "Starch particles are destroyed by the water, whereas glucose is preserved.",
+        "Glucose particles are smaller than the pores in the Visking tubing, whereas starch particles are larger than the pores.",
+        "Visking tubing actively pumps glucose out and draws starch in.",
+        "Starch is insoluble in water, so its particles cannot move at all."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which statement fundamental to cell biology accurately describes the structure of cytoplasm and the dissolved solutes inside it?",
+      "options": [
+        "Cytoplasm is a continuous non-particle fluid containing solid organelles.",
+        "Cytoplasm and all dissolved substances inside it are composed of moving particles.",
+        "Cytoplasm is made of particles, but dissolved nutrients are non-particle waves.",
+        "Only the outer cell wall is made of particles; internal cytoplasm is empty space."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "How do essential small molecules, such as oxygen, enter a living animal cell from the surrounding fluid?",
+      "options": [
+        "By diffusing through small holes in the cell membrane.",
+        "By being swallowed whole when the cell membrane completely breaks open.",
+        "By dissolving the cell membrane and turning it into liquid.",
+        "By moving along micro-tubes that bypass the membrane entirely."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Protein molecules synthesized inside a cell do not freely diffuse out through the cell membrane under normal conditions. What is the primary reason for this?",
+      "options": [
+        "Protein particles carry a strong electric charge that repels membrane lipids.",
+        "Protein particles are too large to pass through the small holes in the cell membrane.",
+        "Proteins are fixed permanently to the nucleus and cannot move inside the cytoplasm.",
+        "The cell membrane destroys any protein particle that approaches it."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Why is the cell membrane described as 'selectively-permeable' rather than fully permeable or completely impermeable?",
+      "options": [
+        "It allows all substances to pass through freely without any restriction.",
+        "It allows certain substances to diffuse through while blocking others based on particle size or properties.",
+        "It prevents all particles from moving in or out under any conditions.",
+        "It changes from solid to liquid whenever substances touch it."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "If the concentration of oxygen particles is higher in the blood plasma than inside a red blood cell cytoplasm, what will happen?",
+      "options": [
+        "Oxygen particles will have a net movement out of the cell against the gradient.",
+        "Oxygen particles will have a net movement into the cell down the concentration gradient.",
+        "Oxygen particles will stop moving across the membrane entirely.",
+        "Oxygen particles will change into carbon dioxide before entering."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which statement best describes the underlying motion of particles undergoing diffusion in a biological fluid?",
+      "options": [
+        "Particles move in straight, predetermined paths towards low concentration areas without colliding.",
+        "Particles move in random directions, constantly colliding with each other and water molecules.",
+        "Particles move only when pulled by gravitational forces inside the cell.",
+        "Particles remain stationary until an electrical charge pushes them in one direction."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Container A holds 500 sugar particles in 100 cm³ of water. Container B holds 500 sugar particles in 500 cm³ of water. How do their concentrations compare?",
+      "options": [
+        "Container A has a higher concentration because it has more particles per unit volume.",
+        "Container B has a higher concentration because it has a larger total volume of liquid.",
+        "Both containers have the exact same concentration because they contain equal numbers of particles.",
+        "Container A has a lower concentration because less liquid is present to hold particles."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "When ink is dropped into a beaker of pure water, what does 'net movement down a concentration gradient' mean?",
+      "options": [
+        "Ink particles move exclusively downwards towards the bottom of the beaker due to gravity.",
+        "More ink particles move from the high concentration region (the drop) to low concentration regions than in the opposite direction.",
+        "Equal numbers of ink particles move back into the drop as leave it from the very first second.",
+        "Ink particles assemble into high concentration clusters throughout the water."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Why is diffusion classified as a 'passive' process in living organisms?",
+      "options": [
+        "It requires energy released from cellular respiration to move particles.",
+        "It occurs naturally driven by kinetic energy, requiring no input of energy from the cell.",
+        "It only happens when a cell is inactive or dead.",
+        "It requires motor proteins to actively transport particles across membranes."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A researcher places identical indicator jelly cubes into acid at 20°C, 30°C, and 50°C. After 5 minutes, which cube will show the greatest depth of colour change from its outer surface?",
+      "options": [
+        "The cube at 20°C because cold temperatures expand the pores in the jelly.",
+        "The cube at 50°C because higher temperature increases the kinetic energy and speed of diffusing particles.",
+        "The cube at 30°C because diffusion only occurs at human body temperature.",
+        "All three cubes will show identical depth of colour change regardless of temperature."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
     }
   ]
 }

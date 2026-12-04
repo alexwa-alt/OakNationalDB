@@ -1,6 +1,6 @@
 {
   "unitKey": "11Heating and coolingPhysics",
-  "generatedAt": "2026-10-22T14:03:23.909278+00:00",
+  "generatedAt": "2026-12-04T17:11:35.230021+00:00",
   "questions": [
     {
       "question": "A metal spoon, a wooden block, and a woollen glove are placed on a table in a sealed room maintained at exactly 20 °C. After 48 hours, a student measures the temperature of each object using a contact thermometer. What will the thermometer readings show?",
@@ -1100,6 +1100,226 @@
         "Yes, because the insulator converts cold thermal energy into hot thermal energy automatically."
       ],
       "correctAnswerIndex": 2,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "A wooden chair and a metal lamp have been in a room kept at 20°C all day. When touched, the metal lamp feels colder than the wooden chair. What are their actual temperatures?",
+      "options": [
+        "The metal lamp is lower than 20°C while the wooden chair is at 20°C.",
+        "Both the wooden chair and the metal lamp are at 20°C.",
+        "The wooden chair is higher than 20°C while the metal lamp is at 20°C.",
+        "Both objects are below 20°C because room air cools solid surfaces."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "What happens to the microscopic structure of a solid copper bar as it is heated from 20°C to 80°C without melting?",
+      "options": [
+        "The distance between neighbouring copper particles increases slightly on average.",
+        "The particles get larger in size while their average separation remains unchanged.",
+        "New particles are created between existing ones to fill the extra volume.",
+        "The copper particles move closer together because they vibrate faster."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "An iron ring is slightly too small to fit over an iron rod. How could heating be used to fit the ring onto the rod?",
+      "options": [
+        "Heat the rod so that it contracts, allowing the ring to slide over it easily.",
+        "Heat both the ring and rod equally so both expand at completely different rates.",
+        "Heat the ring so that it expands, increasing its inner diameter to slide over the rod.",
+        "Heat the ring so its particles shrink in size, leaving more space inside the ring."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A mug of hot tea is left sitting on a kitchen table. What change occurs at the particle level in the tea as energy is transferred to the surrounding air?",
+      "options": [
+        "The tea particles shrink in mass while maintaining their original speed.",
+        "The tea particles stop moving completely once energy transfer begins.",
+        "The tea particles absorb energy from air particles, moving faster over time.",
+        "The tea particles start moving less quickly as they transfer energy to air particles."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Tea A is at 90°C and Tea B is at 50°C in identical mugs in a room at 20°C. Which statement correctly compares their initial rates of cooling?",
+      "options": [
+        "Both teas cool down at the exact same rate because they are in identical mugs.",
+        "Tea A cools down faster initially because the temperature difference with the air is greater.",
+        "Tea B cools down faster initially because it is closer to the room's temperature.",
+        "Tea A cools down slower initially because hotter liquids retain thermal energy better."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Why do two different solid substances react differently when heated by the exact same amount of energy?",
+      "options": [
+        "The particles in one substance disappear faster than in the other substance.",
+        "One substance contains stationary particles while the other contains moving particles.",
+        "The mass of their particles and the forces of attraction between them differ across substances.",
+        "All solid substances have identical particle masses but differ in particle count."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Block X has a higher specific heat capacity than Block Y. Both have a mass of 1 kg and are at a temperature of 50°C. Which block has more energy in its thermal store?",
+      "options": [
+        "Block X, because a higher specific heat capacity means more energy per kilogram at that temperature.",
+        "Block Y, because lower specific heat capacity materials store thermal energy more densely.",
+        "Both blocks have the exact same amount of energy because their mass and temperature are equal.",
+        "Neither block has energy in its thermal store because they are both below boiling point."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which statement correctly describes the direction of motion or vibration of particles in solids, liquids, and gases?",
+      "options": [
+        "Particles in solids move only horizontally, while gas particles move vertically.",
+        "Liquid particles move in orderly circles, whereas gas particles move randomly.",
+        "Solid particles vibrate in fixed parallel lines toward the centre of the material.",
+        "Particle movement or vibration occurs in random directions in solids, liquids, and gases."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Two identical iron nails, Nail 1 and Nail 2, are placed on a bench. Nail 1 is at 80°C and Nail 2 is at 30°C. How do their thermal energy stores compare?",
+      "options": [
+        "Nail 2 has more energy in its thermal store than Nail 1 because lower temperatures store energy more efficiently.",
+        "Nail 1 has more energy in its thermal store than Nail 2 because it is at a higher temperature.",
+        "Both nails contain identical thermal energy because they have the exact same mass and material.",
+        "Neither nail stores thermal energy unless it is actively being heated by a flame."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Container A has 500 g of water at 60°C, and Container B has 100 g of water at 60°C. Which container's water has more energy in its thermal store?",
+      "options": [
+        "Container B, because having fewer particles allows each particle to carry vastly more energy.",
+        "Both containers have equal thermal energy because their temperatures are identical.",
+        "Container A, because it contains more particles of the same substance at the same temperature.",
+        "Container B, because smaller masses conduct and retain energy much more effectively."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A student reads a glass thermometer while looking down at an angle from above the level of the liquid column. Why is this reading inaccurate?",
+      "options": [
+        "To accurately read the scale, the eye must be horizontally level with the top of the coloured liquid.",
+        "Looking from above causes the liquid inside the glass tube to expand rapidly.",
+        "Glass thermometers can only be read accurately when held completely horizontally.",
+        "Looking from above reflects extra room light into the liquid, altering its real color."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "A scientist measures the temperature of pure melting ice and pure boiling water at standard atmospheric pressure. What temperatures should be observed?",
+      "options": [
+        "Pure ice melts at 10°C and pure water boils at 90°C.",
+        "Pure ice melts at -5°C and pure water boils at 105°C.",
+        "Pure ice melts at 0°C and pure water boils at 100°C.",
+        "Pure ice melts at 0°C and pure water boils at 80°C."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A student mixes 400 cm³ of water at 80°C with 100 cm³ of water at 20°C in an insulated beaker. What can be predicted about the final mixture temperature?",
+      "options": [
+        "It will be between 20°C and 80°C, but closer to 80°C because there was more hot water.",
+        "It will be exactly 50°C because the temperatures average out regardless of volumes.",
+        "It will be between 20°C and 80°C, but closer to 20°C because cold water cools hot water faster.",
+        "It will remain at 80°C because the larger volume of hot water destroys the cold water."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "A cold steel spoon at 5°C is placed into a bowl of soup at 80°C. What happens to the speed of the particles in the spoon and in the soup?",
+      "options": [
+        "Both spoon particles and soup particles start moving more quickly.",
+        "Spoon particles move more slowly while soup particles move more quickly.",
+        "Soup particles move more slowly while spoon particles move more quickly.",
+        "Both spoon particles and soup particles start moving more slowly."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "A hot copper block at 90°C is dropped into a beaker of cold water at 15°C. How does this interaction affect particle motion in both materials?",
+      "options": [
+        "Water particles begin moving more slowly and copper particles move more quickly.",
+        "Water particles begin moving more quickly and copper particles move more slowly.",
+        "Both water particles and copper particles begin moving much more quickly.",
+        "Copper particles stop moving entirely while water particles double their speed."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "Why does heat travel quickly along a metal rod when one end is heated?",
+      "options": [
+        "Vibrating particles in the metal quickly cause nearby particles to vibrate as well.",
+        "The particles at the heated end flow along the rod to the cold end.",
+        "The metal particles shrink and allow heat rays to travel freely through empty gaps.",
+        "Thermal energy attracts air particles into the metal which push energy forward."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "Why is wood a poor thermal conductor compared to copper?",
+      "options": [
+        "Wood particles move completely freely throughout the material, absorbing all vibrations.",
+        "Wood particles do not vibrate at all even when their temperature increases.",
+        "In wood, it is difficult for vibrating particles to cause neighbouring particles to vibrate as well.",
+        "The particles in wood vibrate so rapidly that they block heat from passing through."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "A hot metal block is placed in contact with Object A (a conductor) and an identical hot block is placed in contact with Object B (an insulator). How are particle vibrations passed on?",
+      "options": [
+        "Vibrations pass more quickly between the hot block and Object B than between the hot block and Object A.",
+        "Vibrations pass more quickly between the hot block and Object A than between the hot block and Object B.",
+        "Vibrations pass at the exact same rate into both Object A and Object B.",
+        "No vibrations are passed to Object A because conductors reflect thermal energy."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "Why is a winter coat filled with fluffy feathers (down) effective at keeping a person warm?",
+      "options": [
+        "Trapped air inside the feathers acts as a good insulator because gases are very poor thermal conductors.",
+        "Feathers generate their own thermal energy continuously when squeezed.",
+        "Trapped air reacts chemically with body heat to produce extra heat energy.",
+        "Feathers are dense solid conductors that quickly absorb heat from the surrounding environment."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "An insulator is wrapped around a hot flask of soup and another identical insulator is wrapped around a cold block of ice. What effect does the insulator have on each object?",
+      "options": [
+        "It warms up both the hot soup and the cold ice simultaneously.",
+        "It cools down the hot soup and warms up the cold ice faster than if unwrapped.",
+        "It keeps the hot soup warm but melts the cold ice more quickly.",
+        "It helps keep the hot soup warm and helps keep the cold ice cool."
+      ],
+      "correctAnswerIndex": 3,
       "learningPointIndex": 34
     }
   ]

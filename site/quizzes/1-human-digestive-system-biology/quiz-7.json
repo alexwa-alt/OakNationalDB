@@ -1,0 +1,226 @@
+{
+  "unitKey": "1Human digestive systemBiology",
+  "generatedAt": "2026-12-04T17:12:51.095184+00:00",
+  "questions": [
+    {
+      "question": "What is the primary purpose of breaking down large food molecules during digestion?",
+      "options": [
+        "To make the food taste sweeter",
+        "To turn all food into gases for respiration",
+        "To convert them into smaller molecules so they can be absorbed",
+        "To store them in the stomach permanently"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "How are absorbed nutrients delivered to cells throughout the human body?",
+      "options": [
+        "They travel through nerve fibers",
+        "They are carried in the bloodstream",
+        "They pass through air pathways in lungs",
+        "They are pumped through lymphatic tubes only"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Small nutrient molecules move across the digestive tract lining into the blood down a concentration gradient. What is this process called?",
+      "options": [
+        "Active filtration",
+        "Osmosis",
+        "Diffusion",
+        "Mechanical churning"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Which feature of the small intestine increases its surface area to speed up nutrient absorption?",
+      "options": [
+        "A thick layer of hard enamel",
+        "Millions of tiny finger-like projections called villi",
+        "Smooth and flat inner walls",
+        "Dense cartilage rings along its length"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Which statement accurately describes a single bacterium?",
+      "options": [
+        "It is a non-living particle made only of protein",
+        "It is a multicellular organism with tissue layers",
+        "It is a microscopic organism made of a single living cell",
+        "It is a complex fungus made of many specialized cells"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Which statement is true regarding bacteria?",
+      "options": [
+        "All bacteria are pathogens that cause serious disease",
+        "Bacteria cannot survive inside the human body",
+        "Some bacteria are pathogens, but many are harmless or helpful",
+        "Bacteria are only found in non-living environments"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Where in the human body do large populations of helpful bacteria naturally live to aid digestion?",
+      "options": [
+        "Inside the red blood cells",
+        "Inside the stomach acid pool",
+        "Inside the digestive system",
+        "Inside the air sacs of the lungs"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "How do helpful gut bacteria assist in digesting foods that human enzymes cannot break down?",
+      "options": [
+        "They release enzymes that break down these tough food substances",
+        "They grind food mechanically using microscopic teeth",
+        "They produce stomach acid to dissolve food completely",
+        "They absorb the food whole without breaking it down"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How do harmless gut bacteria help protect the human body against invading pathogens?",
+      "options": [
+        "By producing white blood cells directly in the intestine",
+        "By competing with pathogens for space and resources",
+        "By heating up the digestive tract to destroy viruses",
+        "By filtering the blood as it passes through the liver"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "How does mechanical digestion differ from chemical digestion?",
+      "options": [
+        "Mechanical digestion uses enzymes, while chemical digestion uses teeth",
+        "Mechanical digestion breaks food physically into smaller pieces, while chemical digestion uses enzymes to break chemical bonds",
+        "Mechanical digestion occurs only in the intestine, while chemical digestion occurs only in the mouth",
+        "Mechanical digestion produces new chemical compounds, while chemical digestion only mashes food"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which three main categories of nutrients make up the bulk of the food humans consume?",
+      "options": [
+        "Carbohydrates, proteins, and fats",
+        "Minerals, vitamins, and water only",
+        "Starch, glucose, and sugar only",
+        "Fiber, enzymes, and gastric juices"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "What is the main function of digestive enzymes in the human body?",
+      "options": [
+        "They act as biological catalysts to speed up chemical digestion",
+        "They provide structural support to stomach muscles",
+        "They transport oxygen through the intestinal walls",
+        "They absorb water from indigestible waste material"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "When proteins are chemically digested by enzymes, which smaller building blocks are produced?",
+      "options": [
+        "Fatty acids and glycerol",
+        "Starch molecules",
+        "Amino acids",
+        "Simple sugars like glucose"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "What are fats broken down into during chemical digestion?",
+      "options": [
+        "Amino acids and proteins",
+        "Fatty acids and glycerol",
+        "Starch and simple sugars",
+        "Water and carbon dioxide"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Which reagent produces a blue-black color change when added to a substance containing starch?",
+      "options": [
+        "Benedict's solution",
+        "Biuret reagent",
+        "Iodine solution",
+        "Ethanol"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which chemical reagent is used to test for small sugar molecules like glucose, requiring heating to show a color change?",
+      "options": [
+        "Iodine solution",
+        "Benedict's solution",
+        "Biuret reagent",
+        "Litmus indicator"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A food sample turns purple when Biuret solution is added. What qualitative conclusion can be drawn?",
+      "options": [
+        "Starch is present",
+        "Protein is present",
+        "Reducing sugar is present",
+        "Fat is absent and sugar is high"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which list shows the correct order of organs through which food passes in the human digestive system?",
+      "options": [
+        "Mouth -> esophagus -> stomach -> small intestine -> large intestine",
+        "Mouth -> stomach -> esophagus -> large intestine -> small intestine",
+        "Esophagus -> mouth -> stomach -> small intestine -> large intestine",
+        "Mouth -> small intestine -> stomach -> esophagus -> large intestine"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "How is the stomach adapted to help break down food both mechanically and chemically?",
+      "options": [
+        "It has villi to absorb proteins and strong bones to grind food",
+        "It has muscular walls to churn food and produces acid and enzymes",
+        "It has cilia to sweep food forward and releases bile to neutralize acid",
+        "It is a dry organ that absorbs all water immediately"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "What happens to undigested food material that cannot be absorbed by the body?",
+      "options": [
+        "It is stored in the liver permanently",
+        "It is converted into glucose in the kidneys",
+        "It passes out of the body through the anus as faeces",
+        "It is dissolved directly into the bloodstream"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    }
+  ]
+}

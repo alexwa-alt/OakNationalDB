@@ -1,6 +1,6 @@
 {
   "unitKey": "13Climate change and living sustainablyBiologyChemistryPhysics",
-  "generatedAt": "2026-10-26T15:27:18.758948+00:00",
+  "generatedAt": "2026-12-04T17:12:29.793534+00:00",
   "questions": [
     {
       "question": "Which of the following observations is an example of climate rather than weather?",
@@ -878,6 +878,226 @@
         "Sustainable use of resources helps ensure that they are available for future generations.",
         "To eliminate all manufacturing costs within commercial supply chains.",
         "To replace all natural materials with synthetic petroleum derivatives."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "A scientist records daily rainfall and temperature in a city for two weeks in July and compares it to a 30-year record of July weather data for the same city. Which option correctly identifies what represents climate?",
+      "options": [
+        "The two-week record, because short-term observations accurately define daily weather patterns.",
+        "The 30-year average weather conditions for July, because climate refers to long-term average conditions.",
+        "Both records equally, as climate and weather both refer to short-term atmospheric variations.",
+        "Neither record, because climate only refers to global average temperatures, not local weather."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Which statement best describes how global climate change affects severe weather patterns?",
+      "options": [
+        "It causes a uniform decrease in rainfall and wind speeds across all continents.",
+        "It leads to an increased frequency of extreme weather events such as floods, storms, and droughts.",
+        "It prevents extreme weather events by stabilizing atmospheric conditions over time.",
+        "It alters day-to-day weather without changing the overall frequency of severe storms or droughts."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A school cafeteria wants to lower the carbon footprint of its food supply. Which action directly targets the packaging and transport stages of the food supply chain?",
+      "options": [
+        "Switching from synthetic fertilisers to organic compost during crop cultivation.",
+        "Sourcing locally grown produce wrapped in minimal recyclable materials instead of importing plastic-wrapped food.",
+        "Converting unused field space into a greenhouse to grow out-of-season fruits.",
+        "Cooking meals using electric stoves powered by rooftop solar panels."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "When comparing meat-based products with plant-based products, why do their carbon footprints typically differ?",
+      "options": [
+        "Meat products always require less land and water to produce than plant-based crops.",
+        "Livestock farming and meat processing generally release more greenhouse gases per kilogram than growing plant crops.",
+        "Plant-based foods release more carbon dioxide during digestion than farm animals do.",
+        "Processing plant crops always produces more emissions than raising animals on open pasture."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How does reducing household food waste directly contribute to sustainable living?",
+      "options": [
+        "It decreases greenhouse gas emissions associated with producing, transporting, and decaying unconsumed food.",
+        "It increases the total amount of agricultural land required to feed the population.",
+        "It reduces the need for residential buildings to install thermal insulation.",
+        "It eliminates the natural greenhouse effect entirely by stopping organic decay."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "What do surface temperature data over the last century reveal about global climate trends?",
+      "options": [
+        "A steady, gradual decline in average temperature due to decreased solar activity.",
+        "An unusual, rapid increase in the Earth's average surface temperature.",
+        "Random short-term fluctuations with no clear overall trend over the past hundred years.",
+        "A constant surface temperature that has remained completely unchanged since industrialization."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Historical data show that as human emissions of greenhouse gases have increased over the past century, global surface temperatures have also risen. What type of relationship does this data demonstrate?",
+      "options": [
+        "A negative correlation, showing temperatures fall when emissions rise.",
+        "A direct correlation between increasing greenhouse gas emissions and increasing temperatures.",
+        "No statistical connection between atmospheric gas composition and global temperature.",
+        "An inverse relationship where higher emissions prevent global temperature changes."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "What is the scientific consensus regarding recent global warming?",
+      "options": [
+        "It is caused exclusively by natural variations in the Earth's orbit around the Sun.",
+        "Most scientists agree that emissions from human activities are increasing the greenhouse effect, causing global warming.",
+        "Global warming is an unverified hypothesis unsupported by empirical temperature records.",
+        "Human emissions have reduced the overall strength of the greenhouse effect in the atmosphere."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Why does installing effective thermal insulation in a house lower the amount of energy required to heat it?",
+      "options": [
+        "It generates extra heat energy without using any external fuel source.",
+        "It reduces the rate of thermal energy transfer out of the building.",
+        "It traps incoming solar radiation inside wall cavities to heat room air.",
+        "It completely prevents air inside the building from expanding when warmed."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Why does improving a building's thermal insulation make it easier to heat using only renewable energy sources?",
+      "options": [
+        "Insulation converts ambient noise directly into thermal energy inside rooms.",
+        "Reducing heat loss lowers total energy demand, making low-capacity renewable heating systems sufficient.",
+        "Insulation eliminates the need for any heating system during winter months.",
+        "Renewable energy systems can only operate when connected to insulated fiberglass panels."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How do room thermostats help reduce unnecessary energy consumption in a home heating system?",
+      "options": [
+        "They continuously increase heating output regardless of room temperature.",
+        "They automatically adjust or turn off heating when a room reaches a set temperature.",
+        "They replace physical thermal insulation by actively absorbing cold air.",
+        "They ensure all rooms remain at maximum heating capacity continuously."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "On a cold winter day (-5 deg C outside), House A is maintained at 22 deg C and House B is maintained at 12 deg C. If heating is turned off in both houses, how will their initial cooling rates compare?",
+      "options": [
+        "House A will cool down faster initially because of the greater temperature difference between inside and outside.",
+        "House B will cool down faster initially because lower internal temperatures attract cold air faster.",
+        "Both houses will cool down at the exact same rate because the outside temperature is identical.",
+        "Neither house will lose heat until the outdoor temperature drops below -10 deg C."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "How does planting trees and shrubs close to a house affect the outdoor air temperature near the building during extreme seasons?",
+      "options": [
+        "It lowers the outside temperature on cold days and raises it on hot days.",
+        "It increases the outside temperature on cold days and decreases it on hot days.",
+        "It maintains a constant freezing temperature around the outer walls all year round.",
+        "It has no measurable effect on local microclimate temperatures around the structure."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Which statement correctly explains why solar power and wind power are classified as renewable energy resources?",
+      "options": [
+        "They can be stored indefinitely without any loss of energy.",
+        "They are replenished faster than they are used up.",
+        "They produce zero thermal radiation when harnessed.",
+        "They are created by burning plant matter that regrows over several decades."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Wood is often considered a renewable resource. Under which circumstance does wood fail to act as a renewable resource?",
+      "options": [
+        "When trees are harvested faster than new trees can grow to replace them.",
+        "When wood is burned for heating instead of being used for construction.",
+        "When trees absorb carbon dioxide during their growth cycle.",
+        "When wood is harvested from planted forestry farms rather than wild forests."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Why can a transport system relying on petrol or diesel vehicles never be classified as sustainable?",
+      "options": [
+        "Petrol and diesel are finite fossil fuels that release greenhouse gases during combustion.",
+        "Internal combustion engines generate too much noise for urban areas.",
+        "Liquid fuels cannot be safely distributed across standard road networks.",
+        "Petrol engines convert all fuel energy directly into sound rather than motion."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "What is the primary role of Earth's natural greenhouse effect?",
+      "options": [
+        "It causes global temperatures to continuously rise without any limit.",
+        "It maintains an optimal temperature range on Earth that supports life.",
+        "It blocks all solar radiation from reaching the planet's surface.",
+        "It cools the planet by reflecting all sunlight back into space."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "How do human activities such as burning fossil fuels impact the Earth's natural greenhouse effect?",
+      "options": [
+        "They destroy atmospheric gases, eliminating the greenhouse effect completely.",
+        "They increase the amount of greenhouse gases in the atmosphere, increasing the greenhouse effect.",
+        "They decrease global surface temperatures by creating dense cloud layers.",
+        "They prevent thermal energy from entering the upper atmosphere."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "Why does sending waste to landfill sites or incinerators contribute to global climate change?",
+      "options": [
+        "Landfills and incinerators act as major sources of greenhouse gases such as methane and carbon dioxide.",
+        "Landfills absorb oxygen from the air, preventing cloud formation.",
+        "Incinerators cool surrounding air so rapidly that regional precipitation stops.",
+        "Buried waste permanently traps heat deep inside the Earth's core."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "Why is the sustainable use of resources essential for environmental management?",
+      "options": [
+        "It ensures resources are used up as quickly as possible.",
+        "It helps ensure that resources remain available for future generations.",
+        "It prevents any transfer of energy during manufacturing processes.",
+        "It replaces the need for renewable energy by relying entirely on fossil reserves."
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 31
