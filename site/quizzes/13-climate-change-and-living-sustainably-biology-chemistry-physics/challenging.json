@@ -1,6 +1,6 @@
 {
   "unitKey": "13Climate change and living sustainablyBiologyChemistryPhysics",
-  "generatedAt": "2026-12-04T17:12:29.793534+00:00",
+  "generatedAt": "2026-12-05T17:20:56.422650+00:00",
   "questions": [
     {
       "question": "Which of the following observations is an example of climate rather than weather?",
@@ -1100,6 +1100,226 @@
         "It replaces the need for renewable energy by relying entirely on fossil reserves."
       ],
       "correctAnswerIndex": 1,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "A student claims that an unusually warm week in November proves climate change is occurring. Why is this claim scientifically flawed?",
+      "options": [
+        "Climate refers to average weather conditions over a long period, not short-term weather events.",
+        "November temperatures are completely independent of atmospheric carbon dioxide levels.",
+        "Climate only describes global rainfall patterns rather than local air temperature variations.",
+        "Extreme weather during autumn is always caused by natural solar cycles rather than climate."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Scientists use computer models to study atmospheric trends. What trend do these models project as global temperatures continue to increase?",
+      "options": [
+        "A steady decrease in global rainfall accompanied by complete stabilization of ocean storms.",
+        "An increase in the frequency of extreme weather events such as floods, storms, and droughts.",
+        "A sudden stop to all severe storm formation due to reduced atmospheric temperature gradients.",
+        "An increased frequency of mild weather days with a complete elimination of droughts."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "When assessing the total carbon footprint of an imported food item, which stages of its lifecycle must be evaluated?",
+      "options": [
+        "Only the fossil fuel burned during international transport across ocean routes.",
+        "Only the synthetic fertilizers applied to the farm soil during crop cultivation.",
+        "Land-use change, farming, processing, transport, retail, and packaging combined.",
+        "Only the plastic wrapping and cardboard packaging used when sold in supermarkets."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Why do meat-based products generally have a different carbon footprint compared to plant-based food products?",
+      "options": [
+        "Meat products absorb carbon dioxide while plant crops produce methane gas.",
+        "Plant-based diets require more land transformation per kilogram of protein than cattle farming.",
+        "Meat and plant-based products have different carbon footprints due to resource requirements and farming processes.",
+        "Meat and plant-based products have identical carbon footprints because both require farmland."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How does throwing away edible food at home contribute to increased atmospheric greenhouse gas emissions?",
+      "options": [
+        "Wasted food absorbs thermal energy directly from landfills, raising atmospheric temperatures.",
+        "The energy and resources used to produce, process, and transport that unconsumed food are wasted.",
+        "Decaying food on kitchen surfaces converts atmospheric nitrogen directly into nitrous oxide.",
+        "Uneaten food chemically reacts in household dust to release ozone into room air."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "What primary feature is shown by global instrumental temperature records collected over the last century?",
+      "options": [
+        "A predictable, cyclical cooling trend observed across all continents.",
+        "An unusual, rapid increase in the Earth's average surface temperature.",
+        "Constant surface temperatures alongside minor daily atmospheric pressure changes.",
+        "A gradual, steady decrease in average surface temperatures worldwide."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "What pattern emerges when global surface temperature records are analyzed alongside historical data for greenhouse gas emissions?",
+      "options": [
+        "A correlation between data showing increasing temperature and data showing increasing greenhouse gas emissions.",
+        "An inverse correlation where rising greenhouse gas emissions lead to immediate surface cooling.",
+        "No statistical relationship between atmospheric gas levels and surface temperature trends.",
+        "A lag where greenhouse gas emissions decrease rapidly whenever global temperature increases."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A householder fits thick fiberglass insulation in the loft space of their home. How does this action reduce the energy needed to heat the house?",
+      "options": [
+        "It generates extra heat energy to raise room air temperatures automatically.",
+        "It completely stops all air particle collisions inside the ceiling structures.",
+        "It acts as a thermal insulator, reducing the rate of heat energy transfer out of the building.",
+        "It converts outgoing thermal radiation directly into low-voltage electricity."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Why does retrofitting effective thermal insulation in a building make it easier to heat the structure using only renewable resources?",
+      "options": [
+        "Renewable heating systems only operate when total thermal loss from walls is zero.",
+        "Improving insulation reduces the building's overall heat demand to match renewable heating capacities.",
+        "Thermal insulators generate renewable electrical energy when hidden inside cavity walls.",
+        "Insulation modifies local outdoor climate patterns so less heating energy is required overall."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How do thermostatic radiator valves in individual rooms help make a home's heating system more energy-efficient?",
+      "options": [
+        "They control temperature automatically room by room, avoiding unnecessary heating in unused areas.",
+        "They turn excess heat energy from hot water pipes into electrical energy for domestic lights.",
+        "They force every radiator to operate at maximum thermal output regardless of room conditions.",
+        "They rapidly cool the central boiler to freezing point every hour to conserve fuel."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "On a very cold winter evening (-5 °C outside), a warm living room (20 °C) loses heat much faster than on a mild autumn evening (12 °C outside). What physical principle accounts for this?",
+      "options": [
+        "Thermal energy moves faster through dense outdoor air than through warmer indoor air.",
+        "The greater the temperature difference between inside and outside, the faster the house cools down.",
+        "Smaller temperature differences create stronger air currents that accelerate overall cooling.",
+        "Thermal transfer completely ceases as soon as external air drops below freezing point."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "How can strategically planting vegetation near the exterior walls of a house affect surrounding outdoor air temperatures?",
+      "options": [
+        "Planting near a house increases the outside temperature on cold days and decreases it on hot days.",
+        "Vegetation absorbs all solar radiation in winter and emits thermal energy in summer.",
+        "Leaves reflect all cosmic radiation back into space during hot summer afternoons.",
+        "Plant roots draw all thermal energy out of the groundwater to warm the foundation walls."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Why are energy sources such as wind, solar, and wave power classified as renewable resources?",
+      "options": [
+        "They store infinite chemical energy within their internal molecular bonds.",
+        "They are replenished faster than, or at the same rate as, they are used up.",
+        "They produce electricity without undergoing any energy transfers.",
+        "They emit oxygen gas back into the atmosphere whenever they generate electrical power."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Under what condition is timber (wood) classified as a renewable energy or building resource?",
+      "options": [
+        "Wood is non-renewable because combustion always releases carbon dioxide gas.",
+        "Wood is only renewable if forests are harvested sustainably and replanted at a sufficient rate.",
+        "Wood becomes non-renewable as soon as it is processed into commercial furniture.",
+        "Wood can only be renewed if converted into gaseous fuel under high pressure underground."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "A city fleet replaces its older cars with modern vehicles running on diesel fuel and advertises them as 'sustainable transport'. Why is this description inaccurate?",
+      "options": [
+        "Sustainable transport cannot use petrol or diesel fuel because fossil fuels are finite and release greenhouse gases.",
+        "Diesel engines produce zero carbon dioxide, causing localized thermal cooling in city centers.",
+        "Transport can only be sustainable if all citizen travel is performed on foot or by bicycle.",
+        "Diesel fuel is refined from crops, which directly destroys food supplies needed for livestock."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "An architect includes large south-facing windows and high-density thermal mass materials in a building plan. How does altering building design enhance sustainability?",
+      "options": [
+        "It eliminates the requirement for any external building insulation or double glazing.",
+        "Altering building design can reduce energy demands for heating, cooling, and lighting, making it more sustainable.",
+        "It allows the building to generate fossil fuels internally during power outages.",
+        "It prevents greenhouse gases in the atmosphere from contacting the exterior walls."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "How does a glass greenhouse assist a gardener in cultivating delicate plant species in cold climates?",
+      "options": [
+        "It blocks incoming sunlight to keep the interior space cool and shaded.",
+        "It maintains the optimal temperature range needed for plant growth and survival.",
+        "It increases atmospheric pressure inside to force water into plant stems.",
+        "It converts nitrogen gas into oxygen gas to accelerate plant respiration."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "What vital role does the Earth's natural greenhouse effect play for global ecosystems?",
+      "options": [
+        "It reflects all incoming solar radiation back into deep space before it reaches the surface.",
+        "It maintains an optimal temperature range on Earth that supports and sustains life.",
+        "It removes all water vapor from the troposphere to prevent cloud formation.",
+        "It completely prevents heat energy from ever escaping the atmosphere into space."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "Why does sending biodegradable municipal waste to landfill sites contribute to global warming?",
+      "options": [
+        "Landfill sites absorb geothermal heat from the Earth's core, releasing intense radiation.",
+        "Landfill sites act as significant sources of atmospheric greenhouse gases such as methane as waste decomposes.",
+        "Landfills reflect visible light into the upper atmosphere, causing friction in the air.",
+        "Decomposing waste absorbs atmospheric moisture, preventing normal cloud formation."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "Why is the sustainable management of natural resources essential for the long-term well-being of human society?",
+      "options": [
+        "Sustainable use of resources helps ensure that they remain available for future generations.",
+        "Using resources sustainably guarantees that global energy consumption will drop to zero.",
+        "It encourages industries to extract all finite minerals within the next decade.",
+        "It converts non-renewable materials into renewable resources automatically over time."
+      ],
+      "correctAnswerIndex": 0,
       "learningPointIndex": 31
     }
   ]

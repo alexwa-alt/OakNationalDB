@@ -1,0 +1,226 @@
+{
+  "unitKey": "2Atoms, elements and compoundsChemistry",
+  "generatedAt": "2026-12-05T17:25:25.575814+00:00",
+  "questions": [
+    {
+      "question": "What name is given to the starting chemicals that undergo a change in a chemical reaction?",
+      "options": [
+        "Reactants",
+        "Products",
+        "Catalysts",
+        "Solvents"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Which term describes the new substances formed at the end of a chemical reaction?",
+      "options": [
+        "Reactants",
+        "Elements",
+        "Products",
+        "Mixtures"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "What is true about the atoms present before and after a chemical reaction?",
+      "options": [
+        "New atoms are created during the reaction",
+        "The products contain fewer atoms than the reactants",
+        "Some atoms are permanently destroyed",
+        "The products contain exactly the same atoms as the reactants"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "How do the atoms in the products of a chemical reaction differ from those in the reactants?",
+      "options": [
+        "They change into different elements",
+        "They are bonded differently",
+        "They become larger in size",
+        "They lose all their mass"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "How did John Dalton describe the atom in his early atomic model?",
+      "options": [
+        "A sphere that cannot be broken up",
+        "A positive liquid containing negative electrons",
+        "A central nucleus surrounded by orbiting electrons",
+        "A hollow shell filled with light energy"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Which statement correctly defines an element?",
+      "options": [
+        "A substance containing two types of atoms mixed together",
+        "A substance made of only one type of atom",
+        "A liquid made of different molecules bonded together",
+        "A mixture of metals and non-metals"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "What do the chemical symbols in a chemical formula tell you about a substance?",
+      "options": [
+        "The total mass of the substance",
+        "The temperature at which it melts",
+        "Which elements or types of atoms it contains",
+        "The speed at which it reacts"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "In a chemical formula, what is the purpose of the small subscript numbers next to element symbols?",
+      "options": [
+        "They show the number of each type of atom in a compound",
+        "They show how many electrons were gained",
+        "They show the order in which elements react",
+        "They show the overall charge of the substance"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Carbon dioxide (CO₂) and carbon monoxide (CO) both contain carbon and oxygen. Why are they different compounds?",
+      "options": [
+        "They contain different elements altogether",
+        "They contain the same elements combined in a different ratio",
+        "One is an element while the other is a mixture",
+        "One contains metal atoms while the other does not"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "What is a characteristic feature of metalloid elements?",
+      "options": [
+        "They only exist as diatomic gases at room temperature",
+        "They have some properties of metals and some of non-metals",
+        "They are completely unreactive noble gases",
+        "They are all liquids that conduct electricity perfectly"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "What is a compound?",
+      "options": [
+        "A physical mixture of elements that can be separated by filtering",
+        "A substance made of two or more different elements chemically bonded through a chemical reaction",
+        "A single atom that has split into smaller parts",
+        "A pure substance containing only one specific type of atom"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How do the properties of a compound compare to the properties of the individual elements it is made from?",
+      "options": [
+        "A compound always has identical properties to its constituent elements",
+        "A compound may have different properties to each of the elements that it is made from",
+        "A compound is always a gas, regardless of its elements",
+        "A compound is always magnetic, unlike its constituent elements"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Which set of physical properties is typically associated with metals?",
+      "options": [
+        "Dull appearance, brittle, and poor conductors",
+        "Gaseous state, low density, and brittle",
+        "Good thermal and electrical conductors, strong, shiny, malleable and ductile",
+        "Soft, transparent, and non-conductive"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Which of the following physical properties is typical of non-metals?",
+      "options": [
+        "Good electrical conductivity and malleability",
+        "High ductility and shiny surface",
+        "High strength and high density",
+        "Poor thermal and electrical conductors, not strong, dull and brittle"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Which non-metal is an exception to the general rule because it is a good electrical and thermal conductor?",
+      "options": [
+        "Sulfur",
+        "Graphite",
+        "Oxygen",
+        "Helium"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Where are non-metals situated in the periodic table?",
+      "options": [
+        "On the left side and in the middle",
+        "Only along the bottom row",
+        "On the right side",
+        "In the exact center column"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What is meant by a diatomic molecule formed by some non-metals, such as oxygen (O₂)?",
+      "options": [
+        "A molecule that contains two atoms",
+        "A molecule containing ten atoms of different elements",
+        "An atom that cannot bond with any other atom",
+        "A molecule with zero chemical bonds"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "Which group of non-metal elements is monatomic and listed in the right-hand column of the periodic table?",
+      "options": [
+        "Halogens",
+        "Alkali metals",
+        "Transition metals",
+        "Noble gases"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "What suffix is added to the end of the name of a simple metal–non-metal compound to show bonding has occurred?",
+      "options": [
+        "-ate",
+        "-ide",
+        "-ite",
+        "-ic"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "What name is given to compounds of metal atoms bonded to -CO₃?",
+      "options": [
+        "Metal sulfates",
+        "Metal nitrates",
+        "Metal carbonates",
+        "Metal oxides"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 27
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "unitKey": "1Human digestive systemBiology",
-  "generatedAt": "2026-10-26T15:36:17.439382+00:00",
+  "generatedAt": "2026-12-05T17:21:59.740813+00:00",
   "questions": [
     {
       "question": "Why must large molecules like proteins and fats be broken down during digestion?",
@@ -881,6 +881,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 12
+    },
+    {
+      "question": "Why must large molecules like starch and proteins be digested into smaller units before the body can use them?",
+      "options": [
+        "Large molecules cannot pass across the lining of the digestive tract into blood capillaries.",
+        "Large molecules react violently with blood serum if absorbed whole.",
+        "Digestive enzymes can only interact with small dissolved molecules in the stomach.",
+        "The liver requires small units to manufacture gut bacteria."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "What happens to nutrient molecules after they pass into the blood capillaries surrounding the small intestine?",
+      "options": [
+        "They are immediately converted into insoluble waste stored in muscles.",
+        "They are transported throughout the circulatory system to cells that require them.",
+        "They are filtered out by the lungs and exhaled during respiration.",
+        "They travel directly into digestive glands to be converted into enzymes."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "By which transport process do small soluble nutrients move from the lumen of the intestine across the cell membranes into the blood stream down a concentration gradient?",
+      "options": [
+        "Filtration",
+        "Diffusion",
+        "Osmosis",
+        "Evaporation"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Which structural feature of the small intestine lining directly increases its surface area to maximize nutrient absorption rate?",
+      "options": [
+        "A thick waterproof layer of keratin",
+        "Numerous tiny projections called villi",
+        "A smooth, highly polished epithelial surface",
+        "A network of voluntary skeletal muscles"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "If a disease causes the villi of the small intestine to become flattened and reduced in number, what is the primary consequence?",
+      "options": [
+        "Mechanical digestion in the mouth stops completely.",
+        "The absorption rate of digested food into the blood decreases significantly.",
+        "Hydrochloric acid production in the stomach quadruples.",
+        "The liver stops producing bile."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Which statement accurately describes the biological structure of gut bacteria?",
+      "options": [
+        "They are non-living chemical droplets produced by the pancreas.",
+        "They are multicellular organisms containing specialized complex organs.",
+        "They are living single-celled microscopic organisms.",
+        "They are viral particles that replicate only inside human red blood cells."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A student claims that all bacteria inside the human body are dangerous pathogens. Why is this claim incorrect?",
+      "options": [
+        "Bacteria only become living when they infect plant cells, not human cells.",
+        "Human digestive enzymes destroy all bacteria as soon as they enter the gut.",
+        "Many bacteria species are harmless or play beneficial roles in human digestion.",
+        "Pathogenic bacteria can only survive outside the human body."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Where in the human digestive system is the highest density of beneficial resident bacteria found?",
+      "options": [
+        "Inside the stomach acid",
+        "In the esophagus",
+        "In the large intestine",
+        "Inside the gall bladder"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Humans cannot produce enzymes to break down certain plant fibers such as cellulose. How do helpful gut bacteria assist with this?",
+      "options": [
+        "They absorb fiber whole and transform it into mechanical peristalsis.",
+        "They secrete specific enzymes that break down these complex carbohydrates.",
+        "They neutralize stomach acid so cellulose dissolves in water.",
+        "They convert non-digestible fiber into blood plasma directly."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How do beneficial gut bacteria protect the human host from disease-causing pathogenic microorganisms?",
+      "options": [
+        "They produce antibodies that enter the bloodstream.",
+        "They engulf pathogens using mechanical peristalsis in the esophagus.",
+        "They outcompete incoming pathogens for limited nutrients and space.",
+        "They dissolve pathogens by lowering the body's core temperature."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which option correctly pairs an event with its correct type of digestion?",
+      "options": [
+        "Teeth grinding food in the mouth is chemical digestion.",
+        "Stomach wall churning food is mechanical digestion.",
+        "Amylase breaking down starch into sugar is mechanical digestion.",
+        "Bile physically emulsifying fat droplets is chemical digestion."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A lunch consists of boiled potatoes, grilled chicken breast, and olive oil. Which primary nutrient group corresponds to each item in order?",
+      "options": [
+        "Potatoes = Protein; Chicken = Carbohydrate; Olive oil = Fat",
+        "Potatoes = Carbohydrate; Chicken = Protein; Olive oil = Fat",
+        "Potatoes = Fat; Chicken = Protein; Olive oil = Carbohydrate",
+        "Potatoes = Carbohydrate; Chicken = Fat; Olive oil = Protein"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "What is the specific role of enzymes during the chemical digestion of food?",
+      "options": [
+        "They act as biological catalysts to speed up the chemical breakdown of nutrients without being used up.",
+        "They provide energy directly to food particles to force them apart.",
+        "They bind food particles permanently to increase their overall size.",
+        "They act as mechanical grinders inside the small intestine lining."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "When dietary fats (lipids) are completely digested chemically, which smaller product molecules are formed?",
+      "options": [
+        "Glucose and starch",
+        "Amino acids and nucleic acids",
+        "Fatty acids and glycerol",
+        "Simple sugars and proteins"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Which pair correctly matches a nutrient to its smaller end-product after complete enzymatic digestion?",
+      "options": [
+        "Proteins -> Amino acids",
+        "Fats -> Glucose",
+        "Starch -> Fatty acids",
+        "Proteins -> Glycerol"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A student adds Iodine solution to a crushed food sample. The solution turns from orange-brown to dark blue-black. What does this result show?",
+      "options": [
+        "Reducing sugars are present.",
+        "Protein is present.",
+        "Starch is present.",
+        "Lipid is absent."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which chemical reagent and condition should be used to test for simple reducing sugars produced by the breakdown of starch?",
+      "options": [
+        "Biuret reagent, kept cold",
+        "Iodine solution, heated in a warm water bath",
+        "Ethanol, shaken with cold water",
+        "Benedict's solution, heated in a water bath"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A liquid food test yields a purple colour with Biuret reagent and a brick-red precipitate when heated with Benedict's reagent. What nutrients are present?",
+      "options": [
+        "Protein and reducing sugar",
+        "Starch and fat",
+        "Starch and protein",
+        "Fat and reducing sugar"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which sequence correctly traces the main pathway of ingested food through the digestive tract?",
+      "options": [
+        "Mouth -> Stomach -> Esophagus -> Large Intestine -> Small Intestine",
+        "Mouth -> Esophagus -> Stomach -> Small Intestine -> Large Intestine",
+        "Mouth -> Esophagus -> Small Intestine -> Stomach -> Large Intestine",
+        "Esophagus -> Mouth -> Stomach -> Large Intestine -> Small Intestine"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "How is the stomach adapted to perform both chemical breakdown and pathogen defense during digestion?",
+      "options": [
+        "It secretes alkaline bile and contains villi to absorb fat.",
+        "It produces hydrochloric acid and protease enzymes while churning food.",
+        "It releases amylase and absorbs water back into the bloodstream.",
+        "It stores glycogen and mechanically grinds food with hard calcified plates."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
     }
   ]
 }

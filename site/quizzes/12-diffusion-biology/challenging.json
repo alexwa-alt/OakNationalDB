@@ -1,6 +1,6 @@
 {
   "unitKey": "12DiffusionBiology",
-  "generatedAt": "2026-12-04T17:12:01.022532+00:00",
+  "generatedAt": "2026-12-05T17:20:20.405388+00:00",
   "questions": [
     {
       "question": "A scientist places a dye on top of two different solid blocks, Block A and Block B. The dye penetrates deep into Block A but remains entirely on the surface of Block B. What is the most accurate conclusion about these blocks?",
@@ -881,6 +881,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 2
+    },
+    {
+      "question": "A student places a solid plastic block and a gel block into a blue dye solution. The dye enters the gel block but does not enter the plastic block. What property does the gel possess that allows this to happen?",
+      "options": [
+        "It actively pumps dye into its center.",
+        "It is permeable to the dye particles.",
+        "It is completely impermeable to liquids.",
+        "It dissolves the plastic block."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "An agar jelly cube containing universal indicator is placed in dilute acid. After 5 minutes, a red layer is visible on the outside of the cube while the center remains green. What does this observation demonstrate?",
+      "options": [
+        "Indicator particles are moving out faster than acid moves in.",
+        "Acid particles can only exist on the outer surface of jelly.",
+        "Acid particles move inwards from the liquid into the jelly structure.",
+        "The jelly cube is actively destroying the acid particles."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Two identical jelly cubes soaked in indicator are placed into identical acid solutions: one at 10°C and one at 40°C. Why does the cube at 40°C change color to its center faster?",
+      "options": [
+        "Acid particles have more kinetic energy and move faster at higher temperatures.",
+        "Heat destroys the jelly structure completely, allowing gravity to pull acid in.",
+        "At 40°C, the acid particles shrink so they fit into smaller gaps.",
+        "The acid concentration increases automatically when heated."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Three jelly cubes of side lengths 1 cm, 2 cm, and 3 cm are submerged in dye for 10 minutes. Which cube will have the largest percentage of its total volume penetrated by the dye?",
+      "options": [
+        "The 3 cm cube, because larger cubes attract dye particles more strongly.",
+        "All cubes will have the exact same percentage of volume penetrated.",
+        "The 2 cm cube, because it balances size and particle absorption perfectly.",
+        "The 1 cm cube, because it has the largest surface area to volume ratio."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A student notices that dye diffuses into a jelly cube until the entire cube is evenly colored. Which particle explanation best accounts for why the dye stops changing color intensity after a long time?",
+      "options": [
+        "All dye particles stop moving completely once they enter the jelly.",
+        "Dye particles continue moving randomly, but particle concentrations inside and outside the cube become equal.",
+        "The jelly repels any further dye particles after reaching maximum density.",
+        "Dye particles are converted into jelly particles over time."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A mixture of small glucose molecules and large starch molecules is placed inside a tube made of a selectively-permeable membrane. The tube is placed in water. What will be detected in the surrounding water after 1 hour?",
+      "options": [
+        "Only glucose molecules, because they are small enough to pass through microscopic holes in the membrane.",
+        "Only starch molecules, because large molecules push through membrane pores more easily.",
+        "Both glucose and starch molecules in equal amounts.",
+        "Neither glucose nor starch, because no molecules can pass through a membrane."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Small dye molecules are placed inside a Visking tubing bag submerged in pure water. Which statement correctly describes the movement of individual dye molecules across the selectively-permeable membrane?",
+      "options": [
+        "Dye molecules only move when water molecules stop moving.",
+        "Dye molecules move exclusively out of the bag and never cross back inside.",
+        "Dye molecules move across the membrane in both directions, but more move out of the bag than into it.",
+        "Dye molecules collide with the membrane and bounce back without ever passing through."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Side A of a selectively-permeable membrane contains a high concentration of small solute particles, while Side B contains a low concentration of the same small solute particles. What is the predicted direction of net movement of these particles?",
+      "options": [
+        "From Side B to Side A.",
+        "From Side A to Side B.",
+        "No movement will occur in either direction.",
+        "Alternating back and forth in cycles every minute."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A Visking tubing bag filled with iodine solution is placed in a beaker containing starch solution. The starch solution turns blue-black, but the solution inside the bag stays brown. What does this observation prove?",
+      "options": [
+        "Iodine particles move out of the bag into the beaker, but starch particles cannot enter the bag.",
+        "Starch particles move into the bag and react with iodine inside.",
+        "Water moves out of the bag, concentrating the starch outside.",
+        "Iodine and starch both pass freely in opposite directions."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "In an experiment with Visking tubing containing a sucrose and glucose mixture placed in water, glucose is later detected in the water but sucrose is not. How is this observation explained using particle theory?",
+      "options": [
+        "Sucrose particles are destroyed by water molecules outside the tubing.",
+        "Glucose is actively transported while sucrose is repelled by the membrane.",
+        "Glucose particles are small enough to pass through the tubing pores, whereas sucrose particles are too large.",
+        "The pores in Visking tubing contract when they touch sucrose particles."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which statement accurately describes the microscopic composition of a plant cell's cytoplasm according to particle theory?",
+      "options": [
+        "It is a continuous solid material that contains no individual particles.",
+        "It consists of liquid with no particulate structure unless frozen.",
+        "It contains particles only when substances are actively diffusing through it.",
+        "It is made entirely of moving particles, including water and dissolved substances."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Oxygen gas moves from the blood into a muscle cell across the cell membrane. How do oxygen particles cross this barrier?",
+      "options": [
+        "They pass directly through solid protein blocks without using any membrane openings.",
+        "They pass through small holes in the selectively-permeable cell membrane.",
+        "They dissolve the cell membrane permanently to create large gaps.",
+        "They are carried across only inside tiny jelly droplets."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Why can small molecules like water and oxygen diffuse across a cell membrane while large protein molecules cannot?",
+      "options": [
+        "Protein molecules are too large to fit through the microscopic pores in the cell membrane.",
+        "Protein molecules move too fast to enter the cell membrane pores.",
+        "Cell membranes actively destroy large protein molecules on contact.",
+        "Small molecules are attracted to cell membranes while large proteins are electrically repelled."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Why is a cell membrane described as 'selectively-permeable'?",
+      "options": [
+        "It completely prevents any particle from entering or leaving the cell.",
+        "It allows all liquids and solids to pass through without any restriction.",
+        "It allows only certain substances to pass through based on particle size or properties while stopping others.",
+        "It allows movement into the cell but never allows any movement out."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Inside a cell, carbon dioxide is continuously produced by respiration, creating a higher concentration inside than outside. What will be the net movement of carbon dioxide?",
+      "options": [
+        "Into the cell, against its concentration gradient.",
+        "Equal movement in both directions with no overall net change in location.",
+        "Into the nucleus, away from the cell membrane.",
+        "Out of the cell, down its concentration gradient."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which statement best describes the motion of solute particles in a liquid solution at room temperature?",
+      "options": [
+        "They move in random directions continuously, colliding with each other and solvent particles.",
+        "They move in straight lines towards areas of lower concentration without colliding.",
+        "They remain completely still until an external force acts on the solution.",
+        "They vibrate in fixed positions, moving only when heated above boiling point."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Sample A contains 500 sugar particles in 100 mL of water. Sample B contains 200 sugar particles in 100 mL of water. Which statement correctly compares their concentrations?",
+      "options": [
+        "Sample B has a higher concentration because there is more space between particles.",
+        "Sample A has a higher concentration because it has more particles in the same volume.",
+        "Both samples have the same concentration because the volume of water is identical.",
+        "Concentration cannot be determined without knowing the temperature of the liquid."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "What does it mean when particles move 'down a concentration gradient'?",
+      "options": [
+        "Particles are pulled downwards toward the bottom of a container by gravity.",
+        "Particles move from a region of lower concentration to a region of higher concentration.",
+        "The net movement of particles is from a region of higher concentration to a region of lower concentration.",
+        "Particles stop moving once the gradient becomes steep."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "A drop of ink is added to a beaker of still water. After several hours, the water is uniformly colored without stirring. Why is this process classified as passive?",
+      "options": [
+        "It requires energy provided by light absorbing into the beaker.",
+        "It occurs naturally due to random particle motion without requiring energy input.",
+        "The ink particles are actively forced apart by water pressure.",
+        "It only occurs when the liquid is actively shaken or heated."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A cell has 1,000 glucose particles per unit volume inside and 200 glucose particles per unit volume outside. If glucose can pass through the membrane, what is the net movement of glucose particles?",
+      "options": [
+        "Out of the cell, because net movement occurs from higher to lower concentration.",
+        "Into the cell, because cells naturally pull in all available glucose.",
+        "No net movement, because glucose particles move too slowly inside cells.",
+        "Equal net movement in both directions continuously increasing internal concentration."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
     }
   ]
 }
