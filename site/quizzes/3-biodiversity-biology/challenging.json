@@ -1,6 +1,6 @@
 {
   "unitKey": "3BiodiversityBiology",
-  "generatedAt": "2026-09-17T13:38:00.130452+00:00",
+  "generatedAt": "2026-12-08T20:40:08.964525+00:00",
   "questions": [
     {
       "question": "A scientist measures the biodiversity of two different fields. Field A has 100 dandelions and 1 poppy. Field B has 10 different wildflower species, with 10 individuals of each species. Which field has higher biodiversity, and why?",
@@ -661,6 +661,226 @@
       ],
       "correctAnswerIndex": 2,
       "learningPointIndex": 32
+    },
+    {
+      "question": "An Arctic fox has thick fur and small ears, while a Fennec fox living in the desert has very large ears and thin fur. What type of adaptation do these physical structures represent?",
+      "options": [
+        "Physical adaptations that assist in body temperature regulation",
+        "Behavioural adaptations for hunting prey at night",
+        "Ecosystem adaptations caused by decomposers in the soil",
+        "Biomass adaptations for storing excess body fat"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Desert kangaroos remain inside deep underground burrows during the hottest hours of the day and emerge to forage only after sunset. How is this survival strategy classified?",
+      "options": [
+        "A physical adaptation to prevent moisture loss through skin",
+        "A behavioural adaptation to avoid extreme environmental heat",
+        "A reproductive adaptation to increase offspring growth rate",
+        "A physiological adaptation to synthesize cellular water"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A prolonged drought severely reduces water flow in a woodland stream system. Which outcome directly illustrates how an environmental change impacts animal biodiversity?",
+      "options": [
+        "Every animal species instantly mutates to survive without water",
+        "The food web remains unaffected because animals adjust their diet requirements",
+        "Species reliant on aquatic habitats decline or disappear, reducing overall species diversity",
+        "The biomass of top predators increases to compensate for lower water levels"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A rare mountain goat population declines to just twenty individuals, reducing genetic variation. What term describes the total range of DNA present within this species?",
+      "options": [
+        "Trophic level",
+        "Gene pool",
+        "Biomass index",
+        "Ecological community"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "To safeguard a rare wild crop species from extinction caused by crop diseases, scientists collect and store seeds under controlled conditions. How does this maintain biodiversity?",
+      "options": [
+        "It increases the immediate biomass of producers in the wild",
+        "It establishes a gene bank to preserve the species' genetic material",
+        "It eliminates the need for natural seed dispersal in forests",
+        "It forces the wild crop to adapt physically to cold conditions"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Ecologists need to estimate the population size of clover plants across a 50-hectare field. Why do they use sampling rather than direct counting?",
+      "options": [
+        "Sampling provides precise totals whereas direct counting gives rough estimates",
+        "Counting every individual plant across such a vast area would be practically impossible",
+        "Sampling changes plant DNA to make individuals easier to spot",
+        "Quadrats only work when fewer than ten plants exist in total"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A group of students wants to measure the population density of limpets attached to a rocky shore. Why is a quadrat appropriate for this investigation?",
+      "options": [
+        "Limpets move rapidly across rocks, requiring a trap frame",
+        "Limpets are stationary or slow-moving, making square frame counting effective",
+        "Quadrats automatically weigh the total mass of seaweeds and animals",
+        "Quadrats convert counts directly into food web diagrams"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "When investigating plant species distribution using quadrats, why should coordinates be chosen using a random number generator?",
+      "options": [
+        "To ensure quadrats are placed only in areas with high plant abundance",
+        "To avoid researcher bias when deciding where to sample",
+        "To guarantee that every quadrat contains an identical number of plants",
+        "To artificially double the estimated plant population density"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A student finds an unfamiliar beetle in a forest leaf litter sample. Which tool should be used to systematically identify its exact species?",
+      "options": [
+        "A pyramid of biomass",
+        "A classification key",
+        "A gene bank database",
+        "A quadrat sampling grid"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which option best describes the components that form an ecosystem?",
+      "options": [
+        "A single species of plant competing for light in a meadow",
+        "A community of organisms interacting with one another and their physical surroundings",
+        "All animal species in a forest, excluding plants, microbes, and abiotic factors",
+        "The non-living features of a habitat, such as rocks and water, without biological life"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "In a woodland, caterpillars eat oak leaves, and blue tits feed on caterpillars. If a plant disease reduces the oak tree population, why might blue tit numbers also fall?",
+      "options": [
+        "Blue tits depend directly on sunlight rather than living organisms",
+        "Organisms are interdependent, so fewer oak leaves mean fewer caterpillars for blue tits to eat",
+        "Blue tits will transform into producers to make their own energy",
+        "Oak tree loss increases the number of top predators in the woodland"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Why are green plants classified as producers, and why do all consumers depend upon them?",
+      "options": [
+        "They break down dead matter to provide energy directly to carnivores",
+        "They synthesize food using sunlight energy, forming the foundation of food chains",
+        "They absorb consumer waste products to store energy at top trophic levels",
+        "They control predator populations by removing excess nutrients from soil"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "What vital ecosystem function is performed by decomposers such as bacteria and fungi?",
+      "options": [
+        "They generate new solar energy for green plants to absorb",
+        "They break down dead organisms and recycle mineral nutrients back into the environment",
+        "They act as primary consumers to reduce plant population sizes",
+        "They alter the physical shape of quadrats during population sampling"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "What is meant by the term 'biodiversity' when describing a natural habitat?",
+      "options": [
+        "The total weight of living matter contained within a single predator",
+        "The variety and range of different living organisms present in an area",
+        "The speed at which producers convert carbon dioxide into sugar",
+        "The total volume of non-living resources available in an ecosystem"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "A cacti species in a dry habitat features deep taproots and sharp spines. What primary survival roles do these physical adaptations serve?",
+      "options": [
+        "Spines capture light energy while roots store extra oxygen from air",
+        "Roots access deep groundwater supplies while spines deter herbivores from eating the plant",
+        "Roots absorb carbon dioxide from rock while spines release excess water into soil",
+        "Spines act as decomposers while roots build ecological pyramids"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A potted plant placed on a windowsill slowly bends its stem over several days toward the window. How is this plant response classified?",
+      "options": [
+        "A physical adaptation for storing extra water in stems",
+        "A behavioural adaptation of growing toward light to maximize photosynthesis",
+        "A genetic error caused by ecological sampling techniques",
+        "A decomposer process that releases mineral nutrients into the air"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "What does the term 'biomass' represent when analyzing a food chain?",
+      "options": [
+        "The total volume of liquid contained inside an animal",
+        "The total mass of living biological material in organisms at a stage in a food chain",
+        "The total number of distinct species counted inside a quadrat frame",
+        "The time taken for solar energy to travel from plants to top predators"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "How are pyramids of biomass constructed to accurately depict energy relationships in a habitat?",
+      "options": [
+        "They use horizontal scaled bars where bar width represents total biomass at each level",
+        "They use vertical bars of identical length regardless of total organism mass",
+        "They position apex predators on the bottom bar because predators have large body sizes",
+        "They display only non-living chemical elements found in soil and water samples"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "In a marine food chain consisting of microscopic algae, small crustaceans, fish, and seals, where must the algae be positioned in a pyramid of biomass?",
+      "options": [
+        "At the top bar, because algae have the highest population count",
+        "In the middle bar, because algae are eaten by fish",
+        "At the bottom bar, because producers are always located at the base of the pyramid",
+        "Outside the pyramid, because non-animal organisms are excluded"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "A single oak tree provides food for 2,000 caterpillars, which are eaten by 40 robins, which are eaten by 2 hawks. Which diagram uses scaled bars to show the count of individual organisms at each stage?",
+      "options": [
+        "Pyramid of biomass",
+        "Pyramid of numbers",
+        "Gene pool matrix",
+        "Classification flowchart"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 31
     }
   ]
 }

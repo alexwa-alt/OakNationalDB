@@ -1,6 +1,6 @@
 {
   "unitKey": "2Atoms, elements and compoundsChemistry",
-  "generatedAt": "2026-10-26T15:36:45.206959+00:00",
+  "generatedAt": "2026-12-08T20:38:47.222921+00:00",
   "questions": [
     {
       "question": "During a reaction, methane gas burns in oxygen to form carbon dioxide and water. If we analyze the atoms before and after the reaction, what must be true about the total collection of atoms?",
@@ -1101,6 +1101,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 18
+    },
+    {
+      "question": "In the chemical reaction between hydrochloric acid and sodium hydroxide, sodium chloride and water are produced. Which substances are the reactants in this process?",
+      "options": [
+        "Hydrochloric acid and sodium hydroxide",
+        "Sodium chloride and water",
+        "Sodium hydroxide and sodium chloride",
+        "Hydrochloric acid and water"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A scientist heats copper powder in air, causing a black powder called copper oxide to form in the test tube. How should copper oxide be classified in this reaction?",
+      "options": [
+        "As a product, because it is formed during the chemical reaction",
+        "As a reactant, because it was present before heating",
+        "As a catalyst, because it speeds up the reaction",
+        "As an unreacted element, because it contains copper"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "A reaction occurs in a sealed container between 12 g of carbon and 32 g of oxygen gas, forming carbon dioxide. What can be deduced about the atoms present before and after the reaction?",
+      "options": [
+        "The total number and types of atoms remain identical",
+        "New carbon atoms are created from oxygen atoms",
+        "Atoms are destroyed as heat energy is released",
+        "The atoms increase in mass as carbon dioxide forms"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "During the combustion of methane gas in oxygen to produce carbon dioxide and water, what fundamental change occurs at the atomic level?",
+      "options": [
+        "The original atoms are rearranged with different chemical bonds",
+        "Carbon atoms transform into hydrogen atoms",
+        "Atoms lose mass to form lighter molecules",
+        "Additional atoms are created to increase total volume"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Which representation best aligns with John Dalton's historical model of an atom?",
+      "options": [
+        "A solid sphere that cannot be broken down into smaller pieces",
+        "A central nucleus surrounded by orbiting electrons",
+        "A positively charged sphere filled with embedded negative charges",
+        "A hollow shell containing smaller subatomic particles"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "The chemical formula for sulfuric acid is H2SO4. What does the subscript '4' specifically indicate in this formula?",
+      "options": [
+        "There are four oxygen atoms present for each sulfur atom and pair of hydrogen atoms",
+        "There are four total chemical elements combined in the formula",
+        "There are four sulfur atoms bonded directly together",
+        "The molecule carries a chemical charge of negative four"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Carbon monoxide (CO) is a toxic gas, while carbon dioxide (CO2) is a key atmospheric gas. Which statement correctly explains their structural difference?",
+      "options": [
+        "They contain the same elements but in a different ratio of atoms",
+        "They are composed of entirely different chemical elements",
+        "Carbon dioxide is a mixture, whereas carbon monoxide is a pure element",
+        "Carbon monoxide contains nitrogen atoms while carbon dioxide does not"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Silicon is shiny like a metal, but it is brittle and acts as a semiconductor rather than a typical conductor. How should silicon be classified?",
+      "options": [
+        "As a metalloid, because it has some properties of metals and some of non-metals",
+        "As a typical metal, because of its shiny surface appearance",
+        "As a standard non-metal, because it is brittle and breaks under pressure",
+        "As a compound, because it consists of two distinct physical phases"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which of the following describes the formation of a chemical compound?",
+      "options": [
+        "Two or more different elements chemically bonding together through a reaction",
+        "Two different elements physically mixed without forming chemical bonds",
+        "A single element breaking down into smaller identical atoms",
+        "Two identical non-metal molecules colliding without reacting"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Sodium is a highly reactive metal and chlorine is a toxic gas. When combined, they form sodium chloride (table salt), a safe edible solid. What does this demonstrate?",
+      "options": [
+        "A compound can have completely different properties to the elements it is made from",
+        "Compounds retain all physical and chemical properties of their reactant elements",
+        "Non-metals lose their chemical properties while metals keep theirs intact",
+        "Chemical reactions preserve the state of matter of the reacting elements"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "An engineer requires a material to manufacture electrical wiring that can be drawn into thin wires without snapping. Which set of properties must this material possess?",
+      "options": [
+        "Good electrical conductor, ductile, and strong",
+        "High electrical resistance, brittle, and dull",
+        "Low melting point, brittle, and flexible",
+        "Good thermal insulator, malleable, and dull"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "A solid substance shatters into powder when struck with a hammer and does not conduct electricity. What type of element is this substance most likely to be?",
+      "options": [
+        "A non-metal, because non-metals are typically brittle and electrical insulators",
+        "A metal, because metals fracture easily under mechanical stress",
+        "A metalloid, because metalloids never interact with physical forces",
+        "A noble gas, because noble gases do not conduct electrical current"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Graphite is widely used to make electrodes for electrical circuits. Why is graphite unusual compared to most other non-metal structures?",
+      "options": [
+        "It is a non-metal that is a good electrical and thermal conductor",
+        "It exists as a liquid state non-metal at room temperature",
+        "It reacts violently with noble gas elements under normal conditions",
+        "It is a non-metal made entirely from metallic atoms"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Where on the periodic table are elements that exhibit high electrical conductivity, high strength, and shiny appearances predominantly located?",
+      "options": [
+        "On the left side and in the middle",
+        "On the extreme right side in Group 0",
+        "Exclusively in the top right corner",
+        "Distributed randomly across all columns"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "Chlorine gas exists naturally as Cl2 molecules. Which term accurately describes this structural form?",
+      "options": [
+        "A diatomic molecule containing two bonded atoms",
+        "A monatomic element made of single unbonded atoms",
+        "A compound containing two different chemical elements",
+        "A triatomic molecule with high ionic charge"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "Argon gas is located in the right-hand column of the periodic table and exists as unbonded single atoms. How is argon classified?",
+      "options": [
+        "As a monatomic noble gas",
+        "As a diatomic non-metal",
+        "As a reactive metalloid",
+        "As a metallic gas"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "What is the correct chemical name for a simple compound formed from magnesium and oxygen atoms?",
+      "options": [
+        "Magnesium oxide",
+        "Magnesium oxygenate",
+        "Magnesium carbonate",
+        "Magnesium sulfate"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "Calcium carbonate (CaCO3) is a common compound in rocks. Which group of atoms bonded to the metal atom identifies it as a carbonate?",
+      "options": [
+        "The -CO3 group",
+        "The single calcium atom",
+        "The presence of hydrogen atoms",
+        "The -SO4 group"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "A chemical bottle is labeled Cu(NO3)2. Which specific group of atoms bonded to the metal atom classifies this compound as a nitrate?",
+      "options": [
+        "The -NO3 group",
+        "The -CO3 group",
+        "The -SO4 group",
+        "The single nitrogen atom"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "A piece of iron metal is magnetic and conducts thermal energy, whereas an isolated single atom of iron does not display bulk magnetism or thermal conduction. What explains this difference?",
+      "options": [
+        "The properties of elements depend on the combined structure of many atoms together",
+        "Single iron atoms belong to a completely different chemical element",
+        "An individual atom has a much greater density than a block of iron metal",
+        "Bulk properties are lost when atoms are brought close together"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 34
     }
   ]
 }

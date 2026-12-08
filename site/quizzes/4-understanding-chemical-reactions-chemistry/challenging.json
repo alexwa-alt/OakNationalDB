@@ -1,6 +1,6 @@
 {
   "unitKey": "4Understanding chemical reactionsChemistry",
-  "generatedAt": "2026-09-19T12:35:31.301541+00:00",
+  "generatedAt": "2026-12-08T20:40:21.462869+00:00",
   "questions": [
     {
       "question": "A student mixes two clear, colourless liquids in a flask. She notices that the flask becomes very cold to the touch, but there is no bubbling or visible colour change. Which statement best explains this observation?",
@@ -661,6 +661,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 23
+    },
+    {
+      "question": "A student mixes two clear liquid solutions at room temperature. Which observation provides direct evidence that a chemical reaction has occurred rather than a simple physical mixing?",
+      "options": [
+        "The total volume of the mixture is equal to the sum of the two original volumes.",
+        "The liquid mixture takes the shape of the container it is poured into.",
+        "A sudden temperature drop is measured without any external cooling applied.",
+        "The solution remains completely clear and transparent."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "During an experiment, a student notices gas bubbles rapidly forming when zinc metal is added to dilute acid. Why are bubbles observed during this process?",
+      "options": [
+        "The heat of the reaction is boiling the liquid water into steam.",
+        "A gas is being produced as a new product in the chemical reaction.",
+        "Trapped air inside the zinc metal is being released as it dissolves.",
+        "The acid is evaporating quickly due to a decrease in air pressure."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "When methane burns in oxygen, carbon dioxide and water are formed. What fundamentally happens to the particles during this transformation?",
+      "options": [
+        "Carbon and hydrogen atoms are destroyed and replaced by newly created oxygen atoms.",
+        "The original atoms rearrange their bonds with each other to produce different substances.",
+        "Atoms gain electrons to become entirely different elements with different atomic numbers.",
+        "Molecules melt into liquid forms while keeping the exact same chemical structure."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Why is baking a cake classified as a chemical reaction rather than a physical change?",
+      "options": [
+        "The original ingredients can easily be separated using a simple filter paper.",
+        "The cake expands in volume while maintaining the identical chemical properties of batter.",
+        "The process is generally irreversible, so you cannot easily regain the starting ingredients.",
+        "The mass of the baked cake increases significantly due to heat energy added."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A camp stove containing propane gas will not ignite on its own in open air. What necessary component of combustion is missing before a match is struck?",
+      "options": [
+        "An atmospheric supply of oxygen gas.",
+        "An initial source of energy to start the reaction.",
+        "A fuel source to react with the surrounding air.",
+        "A catalyst to prevent the gas from evaporating."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "When ethanol (containing carbon, hydrogen, and oxygen atoms) undergoes complete combustion in air, water droplets form on cool surfaces nearby. Why is water formed during this reaction?",
+      "options": [
+        "Hydrogen and oxygen atoms present in the reaction combine to form water molecules.",
+        "Ethanol molecules absorb moisture from the surrounding air when heated.",
+        "Carbon atoms decompose directly into liquid water molecules when burnt.",
+        "Nitrogen from the air combines with hydrogen atoms from the fuel."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "A scientist burns a sample of pure charcoal (carbon) in a sealed container filled with oxygen gas. Which gas will be generated as a primary product?",
+      "options": [
+        "Hydrogen gas, because heat splits oxygen atoms.",
+        "Carbon dioxide, because oxygen and carbon atoms combine.",
+        "Methane gas, because carbon combines with trapped nitrogen.",
+        "Water vapour, because carbon transforms directly into liquid droplets."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "In a thermal laboratory test, pure solid copper carbonate is strongly heated in a test tube, turning into black copper oxide solid and releasing a gas. How should this reaction be classified?",
+      "options": [
+        "A combustion reaction, because two elements join together.",
+        "A precipitation reaction, because a solid dissolved into liquid.",
+        "A decomposition reaction, because a single compound broke down into simpler substances.",
+        "An oxidation reaction where water is the only product formed."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Calcium carbonate remains stable in a dry bottle at room temperature for years. To break it down into calcium oxide and carbon dioxide, what external factor must typically be supplied?",
+      "options": [
+        "A continuous input of energy, such as heat.",
+        "High humidity and excess liquid water.",
+        "Complete isolation from light and electricity.",
+        "Cooling the substance down to freezing temperatures."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A student strongly heats green powder (zinc carbonate) in a dry test tube. What products will be formed when this metal carbonate decomposes?",
+      "options": [
+        "Zinc metal and pure oxygen gas.",
+        "Zinc oxide and carbon dioxide gas.",
+        "Zinc hydroxide and water vapour.",
+        "Zinc hydride and carbon monoxide gas."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A firefighter smothers a grease fire using a fire blanket. Which essential side of the fire triangle is directly cut off by applying the blanket?",
+      "options": [
+        "Fuel",
+        "Oxygen",
+        "Heat",
+        "Chemical catalyst"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "When magnesium ribbon is ignited, it reacts vigorously with air to produce a bright white flame and a white powder named magnesium oxide. What chemical process has taken place?",
+      "options": [
+        "Thermal decomposition",
+        "Oxidation",
+        "Precipitation",
+        "Evaporation"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which pair of chemical processes are both examples of oxidation reactions?",
+      "options": [
+        "Thermal decomposition of limestone and boiling of water",
+        "Combustion of wood and rusting of iron",
+        "Precipitation of lead iodide and freezing of liquid paraffin",
+        "Filtering muddy water and evaporating salt solution"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Two different oxidation reactions are carried out: burning sulfur in air and rusting an iron nail in moist air. What do the products of both reactions have in common?",
+      "options": [
+        "Both produce carbon dioxide as a secondary product.",
+        "At least one product in each reaction is an oxide.",
+        "Both reactions yield water as their main product.",
+        "The products formed in both reactions are identical in formula."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "A chemical technician pours two clear liquid solutions (barium chloride and sodium sulfate) together. Instantly, the clear liquid turns cloudy white as an insoluble solid forms and settles. What type of reaction has occurred?",
+      "options": [
+        "Thermal decomposition",
+        "Precipitation reaction",
+        "Combustion reaction",
+        "Neutralisation to form gas"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "How are precipitation reactions applied in industrial water treatment facilities?",
+      "options": [
+        "To heat water up so that all dissolved gases evaporate.",
+        "To convert dissolved, unwanted minerals into insoluble solids that can be filtered out.",
+        "To add dissolved oxygen so that water tastes better.",
+        "To break water molecules down into hydrogen and oxygen gas."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "In a chemistry lab, a student adds silver nitrate solution to an unknown clear liquid sample. A bright yellow precipitate instantly forms. What was the purpose of performing this precipitation reaction?",
+      "options": [
+        "To heat the liquid up rapidly without using a Bunsen burner.",
+        "To identify the presence of a specific substance in the solution through qualitative analysis.",
+        "To measure the total atmospheric pressure of the laboratory room.",
+        "To dissolve any solid crystals remaining at the bottom of the container."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A student seals 5.0 g of reactant A and 3.0 g of reactant B inside a sturdy glass flask. After a chemical reaction occurs, a solid and a gas are formed inside the sealed container. What is the total mass of the contents inside the flask after the reaction?",
+      "options": [
+        "Less than 8.0 g because gas has no measurable mass.",
+        "Exactly 8.0 g because mass is conserved in a chemical reaction.",
+        "More than 8.0 g because energy was converted into extra matter.",
+        "4.0 g because half of the atoms are destroyed during the reaction."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "The chemical formula for sulfuric acid is H2SO4. What information does this formula convey about one molecule of sulfuric acid?",
+      "options": [
+        "It contains 2 hydrogen atoms, 1 sulfur atom, and 4 oxygen atoms.",
+        "It contains 2 hydrogen atoms, 4 sulfur atoms, and 4 oxygen atoms.",
+        "It contains 2 units of water (H2O) and 4 sulfur molecules.",
+        "It contains 1 hydrogen atom, 2 sulfur atoms, and 4 oxygen atoms."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "In the chemical equation '2Mg + O2 -> 2MgO', what does the arrow ('->') explicitly represent?",
+      "options": [
+        "Is equal to",
+        "Changes into",
+        "Absorbs heat from",
+        "Reverses back into"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
     }
   ]
 }

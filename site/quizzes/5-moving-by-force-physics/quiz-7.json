@@ -1,0 +1,226 @@
+{
+  "unitKey": "5Moving by forcePhysics",
+  "generatedAt": "2026-12-08T20:40:35.673136+00:00",
+  "questions": [
+    {
+      "question": "Two cyclists travel the exact same distance of 10 km. What happens to the time taken as a cyclist's speed increases?",
+      "options": [
+        "The time taken decreases.",
+        "The time taken increases.",
+        "The time taken stays exactly the same.",
+        "The distance covered doubles."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "If a runner increases their speed during a 5-minute continuous run, what will happen to the distance they cover?",
+      "options": [
+        "They travel less distance in the 5 minutes.",
+        "They travel more distance in the 5 minutes.",
+        "The distance travelled remains completely unchanged.",
+        "The total time needed to run increases."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Which of the following is the correct formula to calculate speed?",
+      "options": [
+        "Speed = time ÷ distance",
+        "Speed = distance × time",
+        "Speed = distance ÷ time",
+        "Speed = distance + time"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "What does the unit of speed 'm/s' specifically represent?",
+      "options": [
+        "The total minutes spent per second",
+        "The number of metres travelled each second",
+        "The number of miles travelled per minute",
+        "The metres moved divided by total hours"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "What effect can a resultant force have on a moving object?",
+      "options": [
+        "It can change the speed of the object.",
+        "It prevents the object from ever changing direction.",
+        "It ensures the object's mass decreases.",
+        "It keeps the speed permanently constant."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "On a distance-time graph, what does a steeper gradient (a steeper line) represent?",
+      "options": [
+        "A stationary object",
+        "Slower movement",
+        "Faster movement",
+        "Movement in the opposite direction"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Which two factors determine the size of the drag force acting on a falling object?",
+      "options": [
+        "Its mass and temperature",
+        "Its speed and shape",
+        "Its volume and colour",
+        "Its age and density"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "When does a falling object in air reach terminal velocity?",
+      "options": [
+        "When the drag force is zero",
+        "When gravity stops acting on it",
+        "When the drag and gravitational forces are equal",
+        "When the drag force is twice the gravitational force"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "How does increasing the surface area of a parachute affect the drag force acting on it?",
+      "options": [
+        "It makes the drag force bigger.",
+        "It makes the drag force smaller.",
+        "It completely eliminates the drag force.",
+        "It leaves the drag force unchanged."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "When a skydiver reaches top speed with a parachute open, how does the force of drag compare to the force of gravity?",
+      "options": [
+        "Drag is larger than gravity.",
+        "Drag is smaller than gravity.",
+        "Drag is the same size as gravity.",
+        "Drag becomes zero."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "What does a flat level line indicate on a distance-time graph?",
+      "options": [
+        "An object accelerating rapidly",
+        "A stationary object",
+        "An object moving at top speed",
+        "An object changing direction"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "What do upward and downward sloping lines on a distance-time graph show?",
+      "options": [
+        "Movement at constant speed only",
+        "Movement in opposite directions",
+        "Objects with changing mass",
+        "Objects with zero forces acting"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "What is meant by the instantaneous speed of an object?",
+      "options": [
+        "The overall speed over an entire journey",
+        "The speed at a particular moment in time",
+        "The slowest speed recorded during a test",
+        "The total distance divided by total time"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What is the main benefit of taking repeat readings during an experiment?",
+      "options": [
+        "It guarantees zero measurement errors.",
+        "It increases systematic errors.",
+        "It can reduce the effect of random errors.",
+        "It changes the speed of the moving object."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "How should anomalous readings be handled when calculating an average speed?",
+      "options": [
+        "They should be doubled and added.",
+        "They should not be used in calculations of averages.",
+        "They should replace all other measured values.",
+        "They should always be included without changes."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "In which direction does friction act on a moving object?",
+      "options": [
+        "In the same direction as movement",
+        "Perpendicular to the surface",
+        "Against the direction of movement",
+        "Vertically upwards towards the sky"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "What will happen to an object moving in a straight line if no resultant force acts on it?",
+      "options": [
+        "It will gradually slow down and stop.",
+        "It will continue to move at a steady speed in a straight line.",
+        "It will speed up uncontrollably.",
+        "It will instantly change its direction."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "What effect does streamlining an object have on drag?",
+      "options": [
+        "It increases drag.",
+        "It reduces drag.",
+        "It doubles drag.",
+        "It has no effect on drag."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "What happens to the drag force on an object moving through a fluid as its speed increases?",
+      "options": [
+        "The drag force decreases.",
+        "The drag force increases.",
+        "The drag force remains constant.",
+        "The drag force drops to zero."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 37
+    },
+    {
+      "question": "Why might vehicle designers use streamlining on high-speed cars?",
+      "options": [
+        "To increase the vehicle's total mass",
+        "To increase the drag force at high speeds",
+        "To increase the top speed of the vehicle",
+        "To decrease the engine's power output"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 38
+    }
+  ]
+}
