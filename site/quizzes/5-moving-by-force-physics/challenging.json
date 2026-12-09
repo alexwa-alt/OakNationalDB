@@ -1,6 +1,6 @@
 {
   "unitKey": "5Moving by forcePhysics",
-  "generatedAt": "2026-10-31T14:41:20.090716+00:00",
+  "generatedAt": "2026-12-09T23:35:16.449506+00:00",
   "questions": [
     {
       "question": "Runner A runs at a speed of 8 m/s while Runner B runs at 5 m/s. Which statement correctly compares their journey over a fixed 100-metre distance?",
@@ -880,6 +880,226 @@
         "The drag force drops to zero once the boat reaches top speed."
       ],
       "correctAnswerIndex": 2,
+      "learningPointIndex": 37
+    },
+    {
+      "question": "Two cyclists, A and B, complete the exact same 10 km route. Cyclist A travels at a higher average speed than Cyclist B. Which statement correctly compares their journeys?",
+      "options": [
+        "Cyclist A takes less time than Cyclist B to cover the 10 km route.",
+        "Cyclist A takes more time than Cyclist B to cover the 10 km route.",
+        "Both cyclists complete the route in the exact same amount of time.",
+        "Cyclist A travels a shorter distance than Cyclist B."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A runner covers a distance of 800 metres in 200 seconds. What is the speed of the runner?",
+      "options": [
+        "0.25 m/s",
+        "4 m/s",
+        "1600 m/s",
+        "600 m/s"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A toy car moving across a floor experiences a constant resultant force in the direction of its motion for 5 seconds. What happens to the speed of the toy car during these 5 seconds?",
+      "options": [
+        "Its speed changes continuously throughout the entire 5 seconds.",
+        "Its speed changes instantly at the start and then remains constant.",
+        "Its speed remains completely unchanged throughout the 5 seconds.",
+        "Its speed decreases to zero immediately upon applying the force."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "On a distance-time graph showing two runners, Runner X has a steeper upward straight line than Runner Y. What does this indicate?",
+      "options": [
+        "Runner X is moving faster than Runner Y.",
+        "Runner X is moving slower than Runner Y.",
+        "Runner X is stationary while Runner Y is moving.",
+        "Runner X is returning to the starting point."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "As an apple falls from a tall tree towards the ground, how does the gravitational force acting on the falling apple behave during its descent?",
+      "options": [
+        "It increases as the apple gains speed.",
+        "It decreases as the apple gets closer to the ground.",
+        "It remains constant throughout the fall.",
+        "It drops to zero once the apple reaches its maximum speed."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "A skydiver reaches terminal velocity while falling through the air. What is the balance of forces acting on the skydiver at this point?",
+      "options": [
+        "The upward drag force is equal in size to the downward gravitational force.",
+        "The downward gravitational force is much larger than the upward drag force.",
+        "The upward drag force is much larger than the downward gravitational force.",
+        "The drag force has become zero while gravity remains active."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Two parachutists of equal weight fall from an aircraft. Parachutist A opens a parachute with a larger surface area than Parachutist B. How does the larger surface area affect drag at a given speed?",
+      "options": [
+        "It produces a smaller drag force.",
+        "It produces a larger drag force.",
+        "It eliminates drag force completely.",
+        "It has no effect on drag force."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "When a parachutist reaches top speed during descent, how does the drag force on the parachute compare to the force of gravity on the jumper?",
+      "options": [
+        "Drag force is greater than gravity.",
+        "Drag force is smaller than gravity.",
+        "Drag force is the exact same size as gravity.",
+        "Drag force is double the size of gravity."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A distance-time graph displays a flat, horizontal line for a period of 10 seconds. What is the object doing during this 10-second interval?",
+      "options": [
+        "Moving at a constant high speed.",
+        "Accelerating at a constant rate.",
+        "Remaining stationary with no movement.",
+        "Returning towards its starting location."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "A distance-time graph shows a line sloping upwards for 4 seconds, followed immediately by a line sloping downwards for 4 seconds. What does this change in slope represent?",
+      "options": [
+        "The object sped up and then stopped completely.",
+        "The object moved in one direction, then reversed and moved in the opposite direction.",
+        "The object moved at a steady speed, then sped up even faster.",
+        "The object fell under gravity and then reached terminal velocity."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A driver glances at the speedometer in a moving car and sees it reads 60 mph. What does this measurement represent?",
+      "options": [
+        "The average speed over the entire journey.",
+        "The instantaneous speed at that specific moment in time.",
+        "The total distance travelled divided by total time taken.",
+        "The maximum speed the car can achieve."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Students use manual stopwatches to measure the time taken for a trolley to roll down a track. Why might the measured times vary between different students?",
+      "options": [
+        "Manual timing is subject to human reaction time errors.",
+        "Stopwatches cannot measure intervals shorter than one minute.",
+        "The length of the track changes automatically during each test.",
+        "Gravity fluctuates randomly between consecutive tests."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "A student records four time trials for a trolley: 3.2 s, 3.1 s, 5.8 s, and 3.3 s. How should the student handle the 5.8 s measurement when calculating the average time?",
+      "options": [
+        "Include it because all data points must be averaged.",
+        "Exclude it as an anomalous reading before calculating the average.",
+        "Replace all other values with 5.8 s before calculating.",
+        "Double the 5.8 s value to balance the smaller numbers."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "To ensure a stopwatch is stopped at the exact moment a trolley crosses the finish line, where should the observer's eyes be positioned?",
+      "options": [
+        "High above the start of the ramp looking down diagonally.",
+        "Directly in line with the finish line.",
+        "Behind the trolley facing its rear wheels.",
+        "Anywhere, as position does not affect timing accuracy."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "A crate is being pushed across a concrete floor towards the east. In which direction does the friction force between the crate and floor act?",
+      "options": [
+        "Towards the east (same direction as movement)",
+        "Towards the west (opposite direction to movement)",
+        "Towards the north (perpendicular to movement)",
+        "Straight downwards into the floor"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "A probe is travelling through deep space far from any stars or planets. No resultant force acts on the probe. How will the probe move?",
+      "options": [
+        "It will gradually slow down and eventually stop.",
+        "It will continue moving at a steady speed in a straight line.",
+        "It will immediately change direction in a circle.",
+        "It will accelerate continuously without stopping."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "On a graph axis, a major grid division represents 10 units, and there are 5 small grid squares inside this major division. What is the value of each small division?",
+      "options": [
+        "50 units",
+        "2 units",
+        "0.5 units",
+        "5 units"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "What information does a single plotted point at (t = 4 s, d = 12 m) on a distance-time graph give directly?",
+      "options": [
+        "The exact speed of the object at all times.",
+        "The location of the object at that specific point in time.",
+        "The acceleration of the object between 0 and 4 seconds.",
+        "The total friction force acting on the object."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "How does streamlining the body of a high-speed train reduce the drag force acting on it?",
+      "options": [
+        "It increases the mass of the train so gravity pulls it faster.",
+        "It reduces how much fluid (air) needs to be pushed out of the way as it moves.",
+        "It eliminates all contact between the wheels and the track.",
+        "It increases the surface area exposed to oncoming air."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 36
+    },
+    {
+      "question": "As a boat accelerates from rest to a high speed in water, what happens to the drag force exerted by the water on the hull?",
+      "options": [
+        "The drag force increases as the speed increases.",
+        "The drag force decreases to zero at high speed.",
+        "The drag force remains constant regardless of speed.",
+        "The drag force turns into a forward thrust force."
+      ],
+      "correctAnswerIndex": 0,
       "learningPointIndex": 37
     }
   ]

@@ -1,0 +1,226 @@
+{
+  "unitKey": "6Species and classification (differences between species)Biology",
+  "generatedAt": "2026-12-09T23:36:02.790023+00:00",
+  "questions": [
+    {
+      "question": "How do scientists group organisms into smaller sub-groups within larger categories?",
+      "options": [
+        "By looking at similarities and differences in their features",
+        "By sorting them randomly based on where they live",
+        "By comparing their ages",
+        "By measuring how fast they can move"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Which of the following correctly shows the order of classification levels from broadest to most specific?",
+      "options": [
+        "Species down to Kingdom",
+        "Kingdom down to Species",
+        "Genus down to Kingdom",
+        "Species down to Genus"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "When scientists classify living things, which group is the most specific level of classification?",
+      "options": [
+        "Kingdom",
+        "Genus",
+        "Order",
+        "Species"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Compared to smaller groups like species, what is true about larger classification groups such as kingdoms?",
+      "options": [
+        "They contain fewer organisms that share many identical features",
+        "They contain more organisms with fewer similarities in their features",
+        "They contain organisms that are all exact clones of each other",
+        "They contain only organisms that live in aquatic environments"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Which statement best describes what defines a species?",
+      "options": [
+        "A group of organisms living in the same forest",
+        "A group of individuals with similar features and genes that can reproduce to make fertile offspring",
+        "A set of animals that eat the same type of food",
+        "Organisms that have identical body sizes and weights"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "If two organisms reproduce and produce offspring that are capable of reproducing themselves, what can be concluded?",
+      "options": [
+        "They belong to different kingdoms",
+        "They belong to the same species",
+        "They belong to different domains",
+        "They do not share any genes"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "What does the scientific binomial name of an organism identify?",
+      "options": [
+        "The kingdom and the domain",
+        "The genus and the species",
+        "The habitat and the diet",
+        "The family and the order"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Why do scientists use a binomial naming system for organisms?",
+      "options": [
+        "To give every species a two-part name that identifies its genus and species",
+        "To change the name of an organism depending on the country it is found in",
+        "To describe how many offspring an animal can produce",
+        "To record the exact physical weight of an individual"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Besides outward physical features, how else can organisms be classified into groups?",
+      "options": [
+        "Based on their microscopic, cellular level characteristics",
+        "Based on local common names",
+        "Based on how brightly colored they appear in sunlight",
+        "Based on the time of day they are active"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Scientists examine the common features of cells to distinguish between which major groups?",
+      "options": [
+        "Solid, liquid, and gas organisms",
+        "Animals, plants, fungi, and bacteria",
+        "Herbivores, carnivores, omnivores, and decomposers",
+        "Predators, prey, parasites, and hosts"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "How are cellular features used in scientific classification?",
+      "options": [
+        "To classify organisms into the kingdoms of animals, plants, fungi, and bacteria",
+        "To measure how quickly an animal can run across a field",
+        "To determine the age of an entire ecosystem",
+        "To predict the weather conditions of a habitat"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Which microscopic details are most useful for placing an organism into a specific kingdom?",
+      "options": [
+        "The color of the soil around the organism",
+        "The structure and features of its cells",
+        "The size of the rock it hides under",
+        "The total mass of food it consumes daily"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "What is the main purpose of using a classification key?",
+      "options": [
+        "To lock up specimens in a laboratory cupboard",
+        "To find out which groups organisms are classified into",
+        "To measure the exact speed of plant growth",
+        "To count the total number of stars in the night sky"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "What does a classification key consist of?",
+      "options": [
+        "A list of Latin definitions without choices",
+        "A series of questions about the features of organisms",
+        "A table of daily temperature measurements",
+        "A map showing country boundaries"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "When using a classification key, how do the questions help identify an organism?",
+      "options": [
+        "They ask about specific observable features to guide you to the correct group",
+        "They ask for the scientist's personal favorite color",
+        "They calculate the age of the planet",
+        "They guess the name based on random chance"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Why is classification important in biology?",
+      "options": [
+        "It helps us organise and make sense of biodiversity",
+        "It stops new species from evolving",
+        "It forces all animals to live in zoos",
+        "It reduces the total number of plants in an area"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "When studying living things outdoors, what step comes after making and recording observations of organisms in the field?",
+      "options": [
+        "Interpreting the observations",
+        "Ignoring the collected data",
+        "Destroying the field notes",
+        "Changing the physical traits of the organisms"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "How can a student identify an unfamiliar plant found during a fieldwork investigation?",
+      "options": [
+        "By using a classification key in the field",
+        "By picking all the flowers and throwing them away",
+        "By guessing its name without looking at its features",
+        "By waiting until winter to see if it changes color"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "What is an essential practice when carrying out field research on living organisms?",
+      "options": [
+        "Working safely to minimise harm to living organisms and disruption of ecosystems",
+        "Removing all wild plants from the habitat to take back to the classroom",
+        "Leaving litter behind after collecting samples",
+        "Handling animals roughly to test their strength"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Why should students carefully replace rocks and logs after looking for invertebrates underneath them?",
+      "options": [
+        "To minimise disruption to the ecosystem and protect living organisms",
+        "To hide their scientific work from other people",
+        "To prevent rocks from growing bigger",
+        "To make the ground completely flat"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "unitKey": "3BiodiversityBiology",
-  "generatedAt": "2026-12-08T20:40:08.964525+00:00",
+  "generatedAt": "2026-12-09T23:34:11.086803+00:00",
   "questions": [
     {
       "question": "A scientist measures the biodiversity of two different fields. Field A has 100 dandelions and 1 poppy. Field B has 10 different wildflower species, with 10 individuals of each species. Which field has higher biodiversity, and why?",
@@ -880,6 +880,226 @@
         "Classification flowchart"
       ],
       "correctAnswerIndex": 1,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "An Arctic fox has thick fur and a compact body shape with small ears, whereas a Fennec fox living in the desert has large ears and a thin coat. Which statement correctly explains why thick fur is classified as a physical adaptation rather than a behavioural one?",
+      "options": [
+        "Thick fur can be grown or shed depending on temperature, making it a temporary behavioural habit.",
+        "Thick fur directly alters the surrounding air temperature rather than protecting the animal.",
+        "Thick fur is an anatomical feature built into the body structure rather than an action performed by the animal.",
+        "Thick fur is learned from parent animals through observation during early life."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "A species of desert rodent sleeps deep underground during hot daylight hours and emerges at night to search for food. Why is this activity classified as a behavioural adaptation?",
+      "options": [
+        "It involves a specific action and routine that the organism carries out to survive extreme heat.",
+        "It alters the basic genetic code of the organism whenever the climate becomes too hot.",
+        "It is a permanent external body structure that prevents water loss through the skin.",
+        "It allows the rodent to manufacture its own body water internally without feeding."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Severe winter flooding causes a forest floor to remain submerged for several months, destroying leaf litter habitats. How is this environmental change most likely to affect local animal biodiversity?",
+      "options": [
+        "It increases animal biodiversity because land animals will quickly develop gills.",
+        "It reduces animal biodiversity because species reliant on leaf litter shelter may die or migrate away.",
+        "It has no effect on animal biodiversity because species adapt instantly to habitat loss.",
+        "It increases animal biodiversity by encouraging all land animals to lay aquatic eggs."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Why does a meadow with high plant and animal biodiversity tend to recover faster from a drought than a grassy field containing only one crop species?",
+      "options": [
+        "High biodiversity prevents any water from evaporating from the soil surface during drought.",
+        "Species in biodiverse areas stop reproducing so that water reserves are conserved.",
+        "High biodiversity causes local rainfall to increase automatically whenever a drought starts.",
+        "Different species have varied tolerance levels and ecological roles, maintaining habitat function during stress."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A population of wild salmon is isolated in a lake, and over time its gene pool becomes very small. What does having a small gene pool mean for this population?",
+      "options": [
+        "There is a limited range of genetic variation among individuals in the population.",
+        "The salmon have lost all their DNA and can no longer produce viable offspring.",
+        "The lake ecosystem contains a vast variety of different animal species.",
+        "The salmon population can adapt instantly to any new environmental disease."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A rare plant species in a rainforest is threatened by habitat destruction. Scientists collect and freeze its seeds in a seed bank while setting up a protected natural reserve. How do these combined actions help maintain biodiversity?",
+      "options": [
+        "The seed bank creates new plant species while the reserve eliminates all wild herbivores.",
+        "The seed bank forces wild plants to mutate faster to survive in damaged habitats.",
+        "The reserve protects the living population in its habitat while the seed bank preserves genetic material for future restoration.",
+        "The reserve converts the wild plant into a crop species that no longer needs water."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Ecological researchers need to estimate the number of dandelion plants in a 100-hectare field. Why do they use sampling rather than counting every individual dandelion?",
+      "options": [
+        "Sampling gives an exact count of every plant without any estimation error.",
+        "Counting every single plant over such a large area would be far too time-consuming and impractical.",
+        "Counting individual plants damages the soil and kills the entire dandelion population.",
+        "Dandelions move constantly around the field, making direct counting impossible."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Which of the following organisms would be most appropriately sampled using a 1m x 1m quadrat frame?",
+      "options": [
+        "Limpets attached to rocks on a seashore.",
+        "Fast-swimming trout in a river.",
+        "Birds nesting in high forest canopy tops.",
+        "Flying dragonflies over a pond."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A student wants to find the population density of daisies in a school field. Why should they place quadrats using random coordinates rather than placing them where daisies look most obvious?",
+      "options": [
+        "Random sampling ensures that every single daisy on the field is counted.",
+        "Placing quadrats where daisies are visible prevents damage to the quadrat frame.",
+        "Non-random placement takes much longer than generating random coordinates.",
+        "Selecting obvious patches introduces bias and leads to an overestimation of the population."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A student finds a small invertebrate in pond water and uses a paired-statement classification key. What is the main purpose of using a key like this?",
+      "options": [
+        "To calculate the total biomass of the pond invertebrate population.",
+        "To systematically narrow down features until the correct species is identified.",
+        "To measure the rate of energy transfer through the aquatic food web.",
+        "To preserve the organism's DNA in a gene bank automatically."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Ecological sampling in a forest reveals that native red squirrel numbers have dropped by 60 percent over five years while grey squirrel numbers increased. How can conservationists best use these sampling results?",
+      "options": [
+        "To target conservation actions, such as protecting red squirrel habitats and controlling grey squirrel competition.",
+        "To alter the mathematical formula used for calculating tree growth rates.",
+        "To prove that ecological sampling is no longer needed in that forest.",
+        "To declare the red squirrel completely extinct without further checking."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which set of components best describes a complete pond ecosystem?",
+      "options": [
+        "Only the different species of fish swimming in the open water.",
+        "All the living plants and animals in the pond, excluding non-living factors.",
+        "All the interacting plants, animals, microorganisms, water, dissolved oxygen, and mud substrate.",
+        "The total mass of dead organic material accumulating at the bottom of the pond."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Bees visit flowering plants to feed on nectar, and in doing so they transfer pollen that enables the plants to reproduce. If bee populations crash, plant reproduction falls dramatically. What concept does this show?",
+      "options": [
+        "Interdependence among organisms in an ecosystem.",
+        "Genetic engineering within a natural gene pool.",
+        "Random quadrat sampling in ecological survey.",
+        "Decomposer activity within a biomass pyramid."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Why are green plants classified as producers, and why is every consumer ultimately dependent upon them?",
+      "options": [
+        "Plants consume primary consumers to release carbon back into the air.",
+        "Plants break down dead matter to provide mineral nutrients directly to carnivores.",
+        "Plants produce glucose and biomass using sunlight, providing the original food source for all consumers.",
+        "Plants absorb heat energy from soil to warm up herbivores during cold winter months."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "What vital role do fungi and bacteria play when they break down fallen autumn leaves in a deciduous woodland?",
+      "options": [
+        "They prevent sunlight from reaching the forest floor during winter months.",
+        "They recycle nutrients and minerals into the soil so plants can absorb and re-use them.",
+        "They convert dead leaf material directly into animal biomass without plant involvement.",
+        "They trap carbon dioxide permanently so that it can never enter the atmosphere again."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Two nature reserves are the same size. Reserve A contains 40 distinct species of plants, insects, and birds. Reserve B contains 5 distinct species. Which statement correctly compares their biodiversity?",
+      "options": [
+        "Reserve B has higher biodiversity because fewer species means less competition for space.",
+        "Both reserves have equal biodiversity because they cover identical surface areas.",
+        "Reserve A has lower biodiversity because having more species reduces total population size.",
+        "Reserve A has higher biodiversity because it contains a wider range of living organisms."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "A cactus species in an arid desert features deep taproots and sharp spines instead of wide leaves. How do these physical adaptations help it survive?",
+      "options": [
+        "Deep roots access deep groundwater, while sharp spines deter herbivores from eating stem tissues.",
+        "Deep roots capture sunlight beneath the soil surface, while spines trap falling dew drops.",
+        "Deep roots absorb dissolved oxygen, while spines convert plant sugars into liquid water.",
+        "Deep roots prevent wind damage, while spines attract pollinators during hot afternoon hours."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A young sunflower seedling placed near a window bends its stem over several days so that its leaves face the glass. What type of adaptation is this growth response?",
+      "options": [
+        "A physical adaptation that permanently changes the plant's body structure.",
+        "A structural adaptation designed to deter herbivores from reaching the stem.",
+        "A behavioural adaptation that maximises light absorption for photosynthesis.",
+        "A sampling technique used by the seedling to measure surrounding light levels."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "An oak tree supports 10,000 caterpillars, which are eaten by 50 blue tits, which are eaten by 1 sparrowhawk. A pyramid of numbers for this food chain is inverted at the base, but its pyramid of biomass is upright. Why?",
+      "options": [
+        "Biomass increases at higher trophic levels because energy accumulates up the food chain.",
+        "The single oak tree has a vastly greater total mass of living material than all the caterpillars combined.",
+        "Sparrowhawks weigh more in total than the entire population of oak trees.",
+        "Caterpillars convert 100 percent of wood into animal tissue without any waste."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "What specific information is represented by the width of each bar in a pyramid of numbers for a garden food chain?",
+      "options": [
+        "The total count of individual organisms present at that trophic level.",
+        "The total dry mass of all organisms present at that trophic level.",
+        "The percentage of energy lost as heat at that trophic level.",
+        "The total rate of reproduction for organisms at that trophic level."
+      ],
+      "correctAnswerIndex": 0,
       "learningPointIndex": 31
     }
   ]

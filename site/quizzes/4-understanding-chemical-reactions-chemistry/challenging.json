@@ -1,6 +1,6 @@
 {
   "unitKey": "4Understanding chemical reactionsChemistry",
-  "generatedAt": "2026-12-08T20:40:21.462869+00:00",
+  "generatedAt": "2026-12-09T23:34:34.255371+00:00",
   "questions": [
     {
       "question": "A student mixes two clear, colourless liquids in a flask. She notices that the flask becomes very cold to the touch, but there is no bubbling or visible colour change. Which statement best explains this observation?",
@@ -881,6 +881,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 24
+    },
+    {
+      "question": "A student mixes two clear liquid solutions at room temperature. They observe a bright yellow colour change and a temperature rise from 20°C to 28°C, but no bubbles form. Why is this considered evidence of a chemical reaction?",
+      "options": [
+        "A gas was trapped inside the liquid, causing the temperature rise.",
+        "Colour change and temperature change indicate new substances with different properties formed.",
+        "Mixing liquids always changes their chemical structure regardless of temperature or colour.",
+        "The absence of bubbling proves that a physical state change occurred instead."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "When baking soda is added to vinegar in a beaker, vigorous effervescence is observed. What microscopic event directly accounts for the appearance of these bubbles?",
+      "options": [
+        "Gas molecules produced during the reaction are escaping from the liquid mixture.",
+        "The vinegar is boiling due to heat produced during the chemical reaction.",
+        "Air trapped between baking soda particles is rapidly expanding as it dissolves.",
+        "Liquid vinegar molecules are splitting apart to form water vapour bubbles."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "During the reaction between methane and oxygen, carbon dioxide and water are produced. What happens to the atoms present in the original reactants?",
+      "options": [
+        "Some atoms disappear and completely new types of atoms are created in the products.",
+        "The atoms melt together into a continuous solid matrix without altering their bonds.",
+        "The original atoms separate from each other and re-bond in different arrangements.",
+        "Reactant atoms convert into energy, which then condenses into product molecules."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Why is freezing liquid water into ice considered a physical change, whereas burning wood is considered a chemical reaction?",
+      "options": [
+        "Freezing releases heat, while burning absorbs energy from the surrounding air.",
+        "Ice cannot be melted back into water, whereas wood ash can easily be turned back into timber.",
+        "Burning forms new chemical substances and is generally irreversible, unlike freezing.",
+        "Physical changes alter the types of atoms involved, while chemical changes leave atoms unchanged."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A pile of dry wood logs sits in an open forest filled with oxygen, but it does not catch fire on its own. What essential component of combustion is missing?",
+      "options": [
+        "Additional carbon atoms to act as a catalyst.",
+        "An initial input of energy, such as heat, to start the reaction.",
+        "A vacuum environment to force the reaction to occur.",
+        "Water vapour to react with the carbon in the wood."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A hydrocarbon compound containing hydrogen and carbon undergoes complete combustion in excess oxygen. Why is water formed as one of the products?",
+      "options": [
+        "Hydrogen atoms from the hydrocarbon combine with oxygen atoms supplied during the reaction.",
+        "Oxygen atoms decay into hydrogen atoms under high combustion temperatures.",
+        "Hydrogen atoms act as a catalyst to transform carbon dioxide into liquid water.",
+        "Nitrogen in the surrounding air supplies hydrogen atoms that react with oxygen."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "When coal, which is primarily carbon, burns in air, a colourless gas turns limewater cloudy. Which chemical explanation accounts for the formation of this gas?",
+      "options": [
+        "Carbon atoms from the coal react with hydrogen atoms in the air to make methane.",
+        "Carbon atoms in coal combine with oxygen from the air to form carbon dioxide.",
+        "Carbon atoms break down into nitrogen and oxygen atoms under heat.",
+        "Coal absorbs carbon dioxide from the atmosphere and releases it as a vapour."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Why are carbon dioxide and water frequently produced as stable products in many chemical reactions?",
+      "options": [
+        "They form large polymer networks that store immense heat.",
+        "They consist of small molecules that form easily due to their strong chemical bonds.",
+        "They are unstable compounds that easily break down into pure elements.",
+        "Their atoms do not require chemical bonds to stay joined together."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "When pure copper carbonate is heated in a test tube, it breaks down into solid copper oxide and carbon dioxide gas. Which term best classifies this type of reaction?",
+      "options": [
+        "A precipitation reaction, because a gas and a solid are produced together.",
+        "A synthesis reaction, because two reactants join to form a single complex product.",
+        "A decomposition reaction, because a single compound breaks down into multiple products.",
+        "A combustion reaction, because heat is given off when carbon dioxide forms."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A sealed glass container of calcium carbonate sits in a room for weeks with no change. However, when heated strongly with a Bunsen burner, it reacts. Why is energy input needed?",
+      "options": [
+        "Heat is needed to convert calcium carbonate into a liquid so it can evaporate.",
+        "Energy such as heat, light, or electricity is typically required to break bonds in decomposition.",
+        "Heat acts as a reactant that adds mass to the final products.",
+        "Decomposition cannot occur in the presence of oxygen without extreme pressure."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A student strongly heats green nickel carbonate in a test tube. What products should they expect to obtain from this thermal decomposition?",
+      "options": [
+        "Pure nickel metal, carbon monoxide, and water vapour.",
+        "Nickel metal and pure oxygen gas.",
+        "Nickel oxide solid and carbon dioxide gas.",
+        "Nickel hydride solid and carbon dioxide gas."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "To extinguish a grease fire in a pan, placing a tight metal lid on top stops the burning. Which side of the fire triangle does this action directly eliminate?",
+      "options": [
+        "Heat, by absorbing thermal energy into the metal lid.",
+        "Fuel, by burning up the grease completely.",
+        "Oxygen, by cutting off the supply of air to the fuel.",
+        "Ignition energy, by cooling the flames instantly."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "When magnesium wire is burned in air, a bright white ash called magnesium oxide is formed. Why is this reaction classified as an oxidation?",
+      "options": [
+        "Magnesium splits into simpler elements when exposed to heat.",
+        "Oxygen gas is destroyed and removed from the universe.",
+        "Magnesium combines chemically with oxygen to form a compound.",
+        "Water is produced along with light energy."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which of the following paired processes are both accurate examples of oxidation reactions?",
+      "options": [
+        "Thermal decomposition of limestone and melting of ice.",
+        "Rusting of an iron nail and combustion of natural gas.",
+        "Evaporation of alcohol and neutralization of acid.",
+        "Dissolving sugar in water and freezing liquid nitrogen."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A scientist observes two different oxidation reactions: magnesium reacting with oxygen, and methane reacting with oxygen. What statement is true regarding the products of both reactions?",
+      "options": [
+        "Both reactions yield identical products with the exact same properties.",
+        "Both reactions form an oxide as a product, but their other products differ depending on the starting elements.",
+        "Oxidation of methane produces an oxide, but burning magnesium does not.",
+        "Neither reaction produces an oxide unless water is added as a reactant."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "When clear solutions of sodium chloride and silver nitrate are mixed together, a cloudy white solid forms and settles at the bottom. What defines this type of process?",
+      "options": [
+        "A decomposition reaction producing a gaseous solid.",
+        "A precipitation reaction where two solutions react to form an insoluble solid.",
+        "An oxidation reaction where nitrogen gas turns into a solid.",
+        "A physical mixture where dissolved solutes evaporate instantly."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A student mixes two clear liquid solutions and immediately observes a dense white cloudiness forming throughout the liquid. What does the appearance of this precipitate prove?",
+      "options": [
+        "The liquid has frozen into ice crystals due to a drop in temperature.",
+        "A chemical reaction has taken place to produce a new, insoluble product.",
+        "The water in the solution has completely evaporated into solid dust.",
+        "No chemical change occurred because no bubbles of gas were released."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "In water treatment plants, specific chemical solutions are added to raw river water to remove dissolved toxic heavy metals. How do precipitation reactions achieve this?",
+      "options": [
+        "They boil the toxic metals away as heavy gases.",
+        "They convert dissolved toxic ions into insoluble solids that can be filtered out.",
+        "They neutralize the metals into pure water molecules.",
+        "They add heat to decompose the metals into harmless oxygen."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A chemist adds a few drops of barium chloride solution to an unknown clear liquid, and an immediate white solid forms. How is this precipitation reaction being used?",
+      "options": [
+        "In thermal analysis to measure the boiling point of the solution.",
+        "In qualitative analysis to identify the presence of specific ions in the solution.",
+        "To produce energy on an industrial scale.",
+        "To reverse an unwanted oxidation process."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A student measures the mass of a sealed flask containing vinegar and baking soda (150 g). After mixing them inside the sealed flask, a reaction occurs and bubbles fill the top of the flask. What will the mass reading on the balance be after the reaction finishes?",
+      "options": [
+        "Less than 150 g, because gases have no mass.",
+        "Exactly 150 g, because total mass of products equals total mass of reactants.",
+        "Greater than 150 g, because bubbles add extra weight.",
+        "0 g, because energy destroyed all the matter present."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
     }
   ]
 }
