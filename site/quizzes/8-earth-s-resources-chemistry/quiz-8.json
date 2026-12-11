@@ -1,0 +1,226 @@
+{
+  "unitKey": "8Earth's resourcesChemistry",
+  "generatedAt": "2026-12-11T01:44:42.521004+00:00",
+  "questions": [
+    {
+      "question": "Why does rock remain solid across most of Earth's surface under normal environmental conditions?",
+      "options": [
+        "Rock has a very high melting point.",
+        "Rock contains high amounts of trapped liquid water.",
+        "Rock freezes rapidly whenever air blows over it.",
+        "Rock is protected from solar heat by the atmosphere."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "What is molten rock called when it flows out onto Earth's surface?",
+      "options": [
+        "Magma",
+        "Sediment",
+        "Lava",
+        "Mineral"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Where does an intrusive igneous rock form?",
+      "options": [
+        "Outside Earth's crust on the surface",
+        "Inside Earth's crust",
+        "At the top of atmospheric clouds",
+        "On the ocean bed from washed-off sediment"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Which factor directly determines the size of crystals formed in a cooling igneous rock?",
+      "options": [
+        "The color of the surrounding air",
+        "The rate at which the melted rock cools",
+        "The depth of the ocean above the rock",
+        "The amount of wind on the surface"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "What two main grain arrangements are found within rock structures?",
+      "options": [
+        "Square and triangular",
+        "Round and interlocking",
+        "Hollow and metallic",
+        "Flexible and fibrous"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Which statement correctly describes the arrangement of atoms inside a crystal?",
+      "options": [
+        "Atoms are arranged in a very regular pattern.",
+        "Atoms float randomly without fixed positions.",
+        "Atoms form soft liquid layers that slide easily.",
+        "Atoms are clumped together in completely random clusters."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Under what conditions do metamorphic rocks form from existing rocks?",
+      "options": [
+        "Low pressure and rapid freezing in liquid nitrogen",
+        "Extreme pressure and high temperature",
+        "Constant sunlight exposure and evaporation",
+        "Gentle weathering by river water over time"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Why can slate be easily split into thin sheets for roofing?",
+      "options": [
+        "Its crystals are randomly scattered without order.",
+        "Its crystals are aligned due to high pressure during formation.",
+        "It contains high amounts of trapped gas bubbles.",
+        "It is held together by weak organic plant matter."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "How is a mineral scientifically defined?",
+      "options": [
+        "A man-made plastic material with high density",
+        "A mixture of organic remains and decaying plant material",
+        "A naturally occurring pure substance with a crystal structure",
+        "Any rock that absorbs large quantities of water easily"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which group of characteristics is used by geologists to identify specific minerals?",
+      "options": [
+        "Price, location of purchase, and age of discovery",
+        "Crystal structure, composition, and physical properties",
+        "Mass, volume, and state of matter at absolute zero",
+        "Temperature, taste, and magnetic charge"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Which description accurately summarizes the planet Earth?",
+      "options": [
+        "A flat gas giant surrounded by ice rings",
+        "A spherical, rocky planet with a thin crust partially covered in water",
+        "A hollow metallic sphere covered entirely in thick molten rock",
+        "A cube-shaped rocky body with a thick outer crust"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "What is the name of the dense rocky layer located directly underneath Earth's crust?",
+      "options": [
+        "Atmosphere",
+        "Inner core",
+        "Mantle",
+        "Hydrosphere"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What lies at the very centre of Earth?",
+      "options": [
+        "A liquid core of pure water",
+        "A solid metallic core surrounded by a liquid outer core",
+        "A hollow cavern filled with magma gases",
+        "A dense rocky layer made entirely of sedimentary grains"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Why is Earth's inner core solid despite being extremely hot?",
+      "options": [
+        "Tremendous pressure deep inside Earth prevents it from melting",
+        "Cold water from oceans cools the center constantly",
+        "The inner core is made of compressed gas that cannot melt",
+        "There is no heat present at the centre of Earth"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What do natural events like earthquakes and volcanic eruptions indicate about Earth's layers?",
+      "options": [
+        "Earth's interior is completely static and unchanging",
+        "Earth's layers interact with each other rather than remaining static",
+        "The crust is shrinking rapidly every year",
+        "Oceans are preventing all underground movement"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "What are the large, slowly moving pieces of Earth's crust called?",
+      "options": [
+        "Sedimentary layers",
+        "Tectonic plates",
+        "Mantle plumes",
+        "Igneous sheets"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "Which features are commonly found inside sedimentary rocks?",
+      "options": [
+        "Large interlocking crystals pointing in all directions",
+        "Fossils, shell fragments, or pebbles cemented together",
+        "Metallic veins formed directly from liquid outer core",
+        "Perfectly aligned crystals formed at extreme temperature"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "How do crystal orientations generally compare between igneous and metamorphic rocks?",
+      "options": [
+        "Igneous crystals line up in parallel, while metamorphic crystals point randomly.",
+        "Igneous crystals point in many directions, while metamorphic crystals mostly line up.",
+        "Both rock types have crystals pointing in exactly the same direction.",
+        "Neither igneous nor metamorphic rocks contain any visible crystals."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "Why are rocks with interlocking crystals considered non-porous?",
+      "options": [
+        "Water can easily soak through interlocking spaces.",
+        "Interlocking crystals leave no open gaps for water to pass through.",
+        "Interlocking crystals dissolve as soon as water touches them.",
+        "They absorb water into chemical bonds instantly."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "What determines how a specific type of rock can be used in construction or industry?",
+      "options": [
+        "Its physical and chemical properties",
+        "The name given to it by ancient geologists",
+        "The distance it was transported from a store",
+        "The color of the sky when it was collected"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 31
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "unitKey": "7Variation (differences within species)Biology",
-  "generatedAt": "2026-11-02T18:35:35.379777+00:00",
+  "generatedAt": "2026-12-11T01:44:26.947063+00:00",
   "questions": [
     {
       "question": "A student monitors a population of snails and groups them based on whether they have a banded shell or an unbanded shell. What type of variation is this, and what is its defining characteristic?",
@@ -1540,6 +1540,226 @@
         "The kittens' immune systems automatically repaired their ears before birth."
       ],
       "correctAnswerIndex": 0,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Which statement best describes a feature that shows discontinuous variation?",
+      "options": [
+        "It can measure any numerical value across a continuous sliding scale.",
+        "It changes constantly depending on daily weather and environmental changes.",
+        "It falls into distinct, separate categories with no intermediate values.",
+        "It always shows a bell-shaped curve when measured across a large population."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A researcher measures the total leaf length of 100 oak trees in a forest. Which characteristic of continuous variation will this dataset display?",
+      "options": [
+        "The leaf lengths can take any numerical value within a range.",
+        "The leaves will strictly fall into three fixed length categories: small, medium, and large.",
+        "The leaf length is entirely determined by a single gene with no environmental effect.",
+        "The data can only be represented visually using a bar chart with spaces between bars."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Students record traits across different organisms: human ABO blood group, tiger stripe pattern, pea plant seed shape (wrinkled or smooth), and sunflower stem height. Which pair contains one discontinuous feature and one continuous feature?",
+      "options": [
+        "Human ABO blood group and pea plant seed shape",
+        "Tiger stripe pattern and human ABO blood group",
+        "Human ABO blood group and sunflower stem height",
+        "Sunflower stem height and human body height"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A student wants to collect primary data to investigate continuous variation in a garden patch. Which investigation provides suitable data for this purpose?",
+      "options": [
+        "Counting the number of red, yellow, and white flowers on rose bushes",
+        "Measuring the exact mass in grams of individual ripe tomatoes",
+        "Recording whether pea pods are smooth or constricted",
+        "Classifying ivy leaves as either variegated or non-variegated"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Why is a histogram used instead of a bar chart to display data on human foot lengths in a school?",
+      "options": [
+        "Foot length is categorical data with no natural numerical order.",
+        "Foot length is continuous data where intervals touch to represent an uninterrupted range.",
+        "Histograms are used only when traits are caused solely by genetic factors.",
+        "Bar charts cannot display data collected from more than ten individuals."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "When plotting continuous height data of 200 pine saplings on a histogram, how should the horizontal axis be constructed?",
+      "options": [
+        "As separate named categories with distinct gaps between bars",
+        "As continuous numerical class intervals with bars touching each other",
+        "As individual tree location codes arranged alphabetically",
+        "As arbitrary points scattered across the scale without set ranges"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A histogram showing adult body mass in a deer population has its highest bar in the central interval (60-65 kg) and smaller bars at the outer intervals (40 kg and 85 kg). What does this graph show?",
+      "options": [
+        "Deer body mass is a discontinuous variable controlled by one gene.",
+        "Most deer in the population have extreme body masses far from the average.",
+        "Most deer have a body mass near the population average, with fewer individuals at the extremes.",
+        "The graph was drawn incorrectly because continuous data must have equal height bars."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Two genetically identical twin cows receive different daily feed amounts. Over time, one cow reaches a significantly larger body mass than the other. What does this demonstrate about continuous variation?",
+      "options": [
+        "Continuous features are not affected by genetic inheritance.",
+        "Continuous features are influenced by environmental factors such as diet alongside genetics.",
+        "Identical twins lose their shared DNA as they grow older.",
+        "Body mass is a discontinuous trait because it changes over time."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A student surveys classmates on hand-clasping preference (left thumb on top or right thumb on top). Why must this data be displayed on a bar chart with gaps between the bars?",
+      "options": [
+        "Hand-clasping preference is measured on a continuous numerical scale.",
+        "Hand-clasping preference falls into distinct, separate categories.",
+        "Bar charts with gaps are used only for features determined by lifestyle.",
+        "Data gathered from humans cannot be plotted on histograms."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "A researcher collects data on earlobe attachment (attached or unattached) in a group of 80 people. How should this discontinuous data be plotted on a graph?",
+      "options": [
+        "As a line graph connecting data points with a trendline",
+        "As a histogram where horizontal bar widths represent age categories",
+        "As separate bars with spaces between them for each distinct category",
+        "As continuous values distributed along a decimal axis"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A bar chart displaying bird feather color morphs shows 120 grey birds, 45 black birds, and 15 white birds. Which conclusion is correct based on interpreting this chart?",
+      "options": [
+        "Feather color is a continuous variable ranging smoothly from white to black.",
+        "Grey feather color is the most frequent category in this sample population.",
+        "Environmental temperature caused white birds to turn grey over time.",
+        "White birds will eventually change into black birds as they mature."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Human ABO blood group is an example of discontinuous variation. Which statement accurately describes what determines a person's blood group?",
+      "options": [
+        "It is determined entirely by inherited genetic factors and unaffected by environment or lifestyle.",
+        "It changes continuously according to physical activity levels and exercise.",
+        "It is caused by exposure to climate and sunlight during infancy.",
+        "It depends equally on inherited DNA and daily dietary habits."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "When two domestic cats reproduce, their offspring are always cats rather than another feline species such as tigers. Which concept explains this?",
+      "options": [
+        "Organisms produce offspring of the same kind, demonstrating species resemblance.",
+        "Environmental conditions force offspring to mimic the appearance of their parents.",
+        "Continuous variation prevents any genetic changes from occurring.",
+        "Offspring inherit physical traits exclusively from their female parent."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A puppy has facial shape similar to its mother and a coat color similar to its father. What accounts for this family resemblance?",
+      "options": [
+        "The puppy learned to match its parents' traits after birth.",
+        "The puppy inherited genetic features from both parents during reproduction.",
+        "The puppy altered its coat color to match its living conditions.",
+        "Paternal genes control coat color while maternal genes control face shape exclusively."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "How are inherited features passed from parents to biological offspring during reproduction?",
+      "options": [
+        "Through chemical signals carried in the surrounding air",
+        "Through DNA transferred from parents to offspring in reproductive cells",
+        "Through direct absorption of nutrient molecules during feeding",
+        "Through behavioral conditioning learned during early development"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A bonsai tree is kept small by regular trimming of its branches and roots. If seeds from this bonsai tree are grown naturally in open soil, how will the new trees grow?",
+      "options": [
+        "They will remain miniature because trimmed shapes are passed on genetically.",
+        "They will grow to normal full size because the miniature height was caused by environmental trimming.",
+        "They will fail to grow because trimmed plants produce non-viable seeds.",
+        "They will grow sideways because acquired traits alter seed DNA."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Four non-identical puppy siblings from the same parents have different coat patterns and sizes. Why is there variation between these siblings?",
+      "options": [
+        "Offspring inherit unique combinations of genetic material, so they are not usually identical to parents or each other.",
+        "Each offspring receives DNA from only one parent in a rotating order.",
+        "Differences between siblings are caused entirely by differing food intake during their first week.",
+        "Genetic material changes randomly so that siblings belong to different species."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A biologist compares variations within a pack of wolves to variations between wolves and red foxes. What relationship will be observed?",
+      "options": [
+        "Differences within a species are much larger than differences between different species.",
+        "Differences between species are greater than differences between individuals of the same species.",
+        "Variations within a species and between species are equal in degree.",
+        "Differences between species exist only in plants, not in animal groups."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "In a flock of flamingos, individual birds differ slightly in beak length and leg length. What term refers to these differences between individuals of the same species?",
+      "options": [
+        "Speciation",
+        "Classification",
+        "Variation",
+        "Discontinuity"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A fox loses part of its tail in a trap accident. How is this physical variation classified?",
+      "options": [
+        "Variation caused only by inherited genetic factors",
+        "Variation caused only by the environment",
+        "Discontinuous variation caused by gene mutations",
+        "Variation caused equally by DNA and lifestyle factors"
+      ],
+      "correctAnswerIndex": 1,
       "learningPointIndex": 19
     }
   ]

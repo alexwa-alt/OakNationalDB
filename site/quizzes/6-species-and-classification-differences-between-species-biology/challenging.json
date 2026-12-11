@@ -1,6 +1,6 @@
 {
   "unitKey": "6Species and classification (differences between species)Biology",
-  "generatedAt": "2026-11-01T15:20:04.061483+00:00",
+  "generatedAt": "2026-12-11T01:43:58.351104+00:00",
   "questions": [
     {
       "question": "When scientists classify organisms into a hierarchy of groups within larger groups, what is their primary basis for grouping?",
@@ -1101,6 +1101,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 7
+    },
+    {
+      "question": "A scientist groups several newly discovered insects by looking at shared structural features and placing them into smaller sub-groups within a broader group. Which principle of classification is being applied?",
+      "options": [
+        "Grouping organisms by placing them into nested groups based on similarities and differences in their features",
+        "Organizing organisms solely by the geographical location where they were discovered",
+        "Grouping organisms randomly regardless of physical or structural traits",
+        "Sorting organisms based only on their age and size at the time of collection"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "When organizing living things from the broadest category down to the most specific individual group, which sequence correctly displays the hierarchical order of classification?",
+      "options": [
+        "Species down to Kingdom",
+        "Kingdom down to species",
+        "Genus down to Kingdom",
+        "Species down to Genus"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "How does the level of similarity among organisms compare between a kingdom and a species?",
+      "options": [
+        "A kingdom contains fewer organisms with many more shared similarities than a species",
+        "A kingdom contains more organisms, but they share fewer similarities in their features compared to a species",
+        "A species contains more organisms that have fewer similarities than a kingdom",
+        "Both a kingdom and a species contain the same number of organisms with identical features"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A male horse and a female donkey can mate to produce a mule. However, mules are sterile and cannot produce offspring. What does this reveal about horses and donkeys?",
+      "options": [
+        "They belong to the same species because they can successfully mate",
+        "They belong to different species because their offspring is not fertile",
+        "They belong to different kingdoms because they have different genes",
+        "They belong to the same species because they share identical cellular features"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "The scientific name for the wolf is Canis lupus. What information does this binomial name provide about the organism's classification?",
+      "options": [
+        "Canis identifies the species and lupus identifies the kingdom",
+        "Canis identifies the genus and lupus identifies the species",
+        "Canis identifies the order and lupus identifies the genus",
+        "Canis identifies the species and lupus identifies the genus"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Two organisms look nearly identical under a standard magnifying glass, but scientists classify them into completely different kingdoms after using an electron microscope. What basis was used for this decision?",
+      "options": [
+        "Differences in their macroscopic body shapes",
+        "Characteristics at the microscopic, cellular level",
+        "The exact diet consumed by each organism in the wild",
+        "The physical distance between their natural habitats"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "An unidentified microscopic sample contains cells with cell walls made of chitin and nuclei, but no chloroplasts. Which cell features are shared by both this organism and plant cells?",
+      "options": [
+        "The presence of chloroplasts for photosynthesis",
+        "The presence of a nucleus and a cell wall",
+        "The total absence of a cell membrane",
+        "The presence of circular DNA floating freely without a nucleus"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "A cell specimen is examined under a microscope. It has a cell wall and a defined nucleus, but lacks chloroplasts and cannot perform photosynthesis. To which kingdom does this organism belong?",
+      "options": [
+        "Animals",
+        "Plants",
+        "Fungi",
+        "Bacteria"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "What is the main function of a classification key in biological studies?",
+      "options": [
+        "To determine the exact age of a fossil sample",
+        "To find out which groups organisms are classified into",
+        "To measure the total population size of a species in a habitat",
+        "To alter the genetic traits of an organism in a laboratory"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which statement best describes the structure and design of a standard classification key?",
+      "options": [
+        "A continuous narrative describing the history of life on Earth",
+        "A series of questions about the features of organisms",
+        "A list of arbitrary numbers assigned to organisms based on weight",
+        "A map showing where different organisms migrate during the year"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Why is biological classification essential for scientists studying ecosystems worldwide?",
+      "options": [
+        "It guarantees that all organisms live in the same geographical region",
+        "It helps us organise and make sense of biodiversity",
+        "It prevents any new species from evolving in natural habitats",
+        "It allows scientists to change the scientific names of species daily"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Students are tasked with investigating plant species in a local woodland. Which action represents proper scientific procedure during field observations?",
+      "options": [
+        "Make, record and interpret observations of organisms in the field",
+        "Removing all plants from the soil to analyze them back in the classroom later",
+        "Guessing the names of plants without recording any physical traits or observations",
+        "Replacing native plant species with artificial plastic models before taking notes"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A field researcher finds an unknown wildflower in a nature reserve. Which approach should the researcher use directly in the field to accurately identify the plant without damaging it?",
+      "options": [
+        "Use a classification key to identify and classify organisms in the field",
+        "A balance scale to measure the total mass of the soil around the roots",
+        "A thermometer to measure the atmospheric temperature near the flower",
+        "Transporting the entire ecosystem into a remote research laboratory"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "While conducting field research in a sensitive pond ecosystem, which practice demonstrates proper environmental responsibility?",
+      "options": [
+        "Dumping chemical reagents into the pond after testing water samples",
+        "Work safely in a way that minimises harm to living organisms and disruption of ecosystems",
+        "Removing all aquatic plants to clear the water surface for easier observation",
+        "Introducing non-native fish into the pond to see how local species react"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Compare two levels of classification: Animal Kingdom and Mammal Class. Why does the Animal Kingdom contain a wider variety of organisms than the Mammal Class?",
+      "options": [
+        "In larger groups such as kingdoms, there are more organisms with fewer similarities in their features",
+        "Larger groups contain fewer organisms that share more similarities in their features",
+        "Smaller groups contain more total organisms with zero shared features",
+        "Group size has no relationship to the number of shared features"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Two birds look very similar and inhabit the same forest. Scientists observe that they can mate and produce live offspring, but those offspring are always infertile. Should these two birds be classified as the same species?",
+      "options": [
+        "Yes, because they live in the same habitat and look similar",
+        "Yes, because they can mate and produce living offspring",
+        "No, because a species must be able to reproduce to make fertile offspring",
+        "No, because birds of the same species never mate with each other"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "The daisy plant is known scientifically as Bellis perennis. If a newly discovered flower belongs to the same genus, what must its binomial name share?",
+      "options": [
+        "It must have perennis as its first word",
+        "It must have Bellis as its genus name",
+        "It must use Plantæ as its second word",
+        "It must be named Daisy perennis"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A microscopic organism is observed to have a cell wall and cell membrane, but lacks a membrane-bound nucleus. Which group of organisms shares these cell features?",
+      "options": [
+        "Animals",
+        "Plants",
+        "Fungi",
+        "Bacteria"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "You examine single cells under a microscope and observe chloroplasts, a large vacuole, and a cellulose cell wall. How should this organism be classified using these cell features?",
+      "options": [
+        "Into the animal kingdom",
+        "Into the plant kingdom",
+        "Into the fungi kingdom",
+        "Into the bacteria kingdom"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A student creates a question for a classification key: 'Is the organism friendly?' Why is this question unsuitable for a scientific classification key?",
+      "options": [
+        "A classification key is a series of questions specifically about the observable features of organisms",
+        "Classification keys can only contain questions about microscopic DNA sequences",
+        "Questions in a key must always have four possible choices instead of two options",
+        "Only questions about the age of an organism can be included in a key"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
     }
   ]
 }

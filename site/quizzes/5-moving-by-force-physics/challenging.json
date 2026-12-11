@@ -1,6 +1,6 @@
 {
   "unitKey": "5Moving by forcePhysics",
-  "generatedAt": "2026-12-09T23:35:16.449506+00:00",
+  "generatedAt": "2026-12-11T01:43:07.674584+00:00",
   "questions": [
     {
       "question": "Runner A runs at a speed of 8 m/s while Runner B runs at 5 m/s. Which statement correctly compares their journey over a fixed 100-metre distance?",
@@ -1100,6 +1100,226 @@
         "The drag force turns into a forward thrust force."
       ],
       "correctAnswerIndex": 0,
+      "learningPointIndex": 37
+    },
+    {
+      "question": "Two sprinters run a 100-metre race. Sprinter X runs at an average speed of 8 m/s, while Sprinter Y runs at 10 m/s. Which statement correctly explains the difference in their race times?",
+      "options": [
+        "Sprinter Y takes less time because higher speed means covering a fixed distance in a shorter time.",
+        "Sprinter X takes less time because lower speed allows for more energy conservation over the distance.",
+        "Both sprinters take the same time because the distance of the race is identical.",
+        "Sprinter Y takes more time because higher speed increases the total distance run."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A toy car travels down a straight track covering a distance of 45 metres in 15 seconds. What is the average speed of the toy car?",
+      "options": [
+        "675 m/s",
+        "3 m/s",
+        "0.33 m/s",
+        "30 m/s"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "If a cyclist is travelling at a constant speed of 8 m/s, what does this value explicitly represent?",
+      "options": [
+        "The cyclist takes 8 seconds to travel a total distance of 1 metre.",
+        "The force pushing the cyclist forward is equal to 8 newtons every second.",
+        "The distance travelled by the cyclist increases by 8 metres during each second of travel.",
+        "The cyclist accelerates by an extra 8 metres per second every second."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "An unpowered cart is pushed so that a continuous resultant force acts on it in the direction of motion. How does the cart's speed behave while this force acts?",
+      "options": [
+        "Its speed instantly jumps to a maximum value and then remains constant.",
+        "Its speed constantly changes for as long as the resultant force is acting on it.",
+        "Its speed remains unchanged until the resultant force stops acting.",
+        "Its speed decreases immediately to counteract the applied force."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "A graph plots distance on the vertical axis against time on the horizontal axis for two cyclists, A and B. Line A is steeper than Line B. What does this indicate about their movement?",
+      "options": [
+        "Cyclist A is moving faster than Cyclist B.",
+        "Cyclist B has travelled a greater total distance than Cyclist A.",
+        "Cyclist A is stationary while Cyclist B is accelerating.",
+        "Cyclist B is moving faster than Cyclist A."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A heavy steel ball is dropped from a high cliff. Assuming air resistance is present, how does the gravitational force acting on the falling ball change as it falls?",
+      "options": [
+        "It increases continuously as the ball speeds up.",
+        "It decreases as the ball gets closer to terminal velocity.",
+        "It remains constant throughout the drop.",
+        "It drops to zero once drag forces begin to act."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "A skydiver falls through the air and reaches terminal velocity. Which statement accurately describes the forces acting on the skydiver at this moment?",
+      "options": [
+        "The drag force has become zero while the gravitational force remains constant.",
+        "The drag force is larger than the gravitational force, causing upward acceleration.",
+        "The drag force and gravitational force are equal in size.",
+        "The gravitational force has decreased until it matches the small initial drag force."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Why does opening a parachute with a larger surface area reduce a skydiver's terminal velocity compared to a smaller parachute?",
+      "options": [
+        "The larger surface area decreases the force of gravity acting on the skydiver.",
+        "The larger surface area creates a bigger drag force at any given speed.",
+        "The larger surface area increases the overall mass of the skydiver.",
+        "The larger surface area eliminates air drag completely."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A parachutist falls at a constant top speed toward the ground. How does the magnitude of the upward drag force on the parachute compare to the downward force of gravity on the jumper?",
+      "options": [
+        "The drag force is greater than the gravitational force.",
+        "The drag force is equal to the gravitational force.",
+        "The drag force is smaller than the gravitational force.",
+        "The drag force is double the gravitational force."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Between 10 seconds and 20 seconds, a distance-time graph shows a completely horizontal (level) line at a distance of 50 metres. What is the object doing during this period?",
+      "options": [
+        "Moving forward at a steady speed of 5 m/s.",
+        "Moving backward toward the starting point.",
+        "Accelerating at a uniform rate.",
+        "Remaining stationary with no movement."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "On a distance-time graph, Section 1 slopes upward from left to right, while Section 2 slopes downward from left to right. What does this reveal about the motion?",
+      "options": [
+        "Section 1 represents accelerating motion, while Section 2 represents decelerating motion.",
+        "Section 1 and Section 2 represent movement in opposite directions.",
+        "Section 1 shows stationary position, while Section 2 shows motion.",
+        "Section 1 represents movement through air, while Section 2 represents movement through water."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A walker travels from a distance mark of 100 metres to 250 metres over a time period of 30 seconds. What is their average speed?",
+      "options": [
+        "5 m/s",
+        "8.33 m/s",
+        "3.33 m/s",
+        "150 m/s"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "A car completes a 60-mile trip in 2 hours, but its speedometer reads 45 mph at a specific traffic light. What does the 45 mph reading represent?",
+      "options": [
+        "The average speed of the car across the entire trip.",
+        "The total distance travelled divided by the time taken.",
+        "The instantaneous speed of the car at that exact moment.",
+        "The constant resultant force acting on the car."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Students timing a trolley rolling down a ramp perform three separate timing runs under identical conditions. Why do they take repeat readings?",
+      "options": [
+        "To ensure that systematic calibration errors are completely eliminated.",
+        "To change the resultant force acting on the trolley.",
+        "To reduce the effect of random timing errors on their final result.",
+        "To guarantee that the trolley reaches terminal velocity."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "In an experiment to measure the time taken for a ball to drop, a student records times of 1.2 s, 1.1 s, 3.8 s, and 1.2 s. How should the value of 3.8 s be handled?",
+      "options": [
+        "It should be included in the average to ensure all data is represented.",
+        "It should replace all other readings because it is the largest value.",
+        "It should be identified as anomalous and excluded from the calculation of the average.",
+        "It should be doubled to compensate for timing delay."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A wooden block is pulled to the left across a rough wooden table. In which direction does the friction force act on the block?",
+      "options": [
+        "To the right, opposing the direction of movement.",
+        "To the left, aiding the direction of movement.",
+        "Vertically downwards, toward the ground.",
+        "Vertically upwards, pushing away from the table."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "A probe is moving through deep space far from any planets or stars. Its thrusters are turned off so there is no resultant force acting on it. What will happen to the probe's motion?",
+      "options": [
+        "It will gradually slow down and eventually stop.",
+        "It will immediately come to a complete halt.",
+        "It will continue to move at a steady speed in a straight line.",
+        "It will begin to move in a circle at increasing speed."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "A single point is plotted on a distance-time graph at coordinates (4 seconds, 12 metres). What exact information does this single point provide?",
+      "options": [
+        "The object's instantaneous speed of 3 m/s.",
+        "The object's location of 12 metres at the specific time of 4 seconds.",
+        "The acceleration of the object over 4 seconds.",
+        "The total resultant force acting on the object at 4 seconds."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "High-speed trains are designed with a tapered, streamlined nose. How does streamlining reduce drag as the train moves?",
+      "options": [
+        "It reduces the amount of air fluid that needs to be pushed out of the way.",
+        "It eliminates the gravitational pull acting downward on the train.",
+        "It increases the friction between the wheels and the track.",
+        "It keeps the mass of the train constantly decreasing during travel."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 36
+    },
+    {
+      "question": "As a speedboat accelerates from 10 m/s to 25 m/s across a calm lake, what happens to the water drag force acting against the boat?",
+      "options": [
+        "The drag force decreases because the boat glides over the water faster.",
+        "The drag force remains completely unchanged.",
+        "The drag force increases as the speed of the boat increases.",
+        "The drag force drops to zero once maximum speed is reached."
+      ],
+      "correctAnswerIndex": 2,
       "learningPointIndex": 37
     }
   ]
