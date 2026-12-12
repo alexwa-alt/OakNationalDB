@@ -1,6 +1,6 @@
 {
   "unitKey": "6Species and classification (differences between species)Biology",
-  "generatedAt": "2026-12-11T01:43:58.351104+00:00",
+  "generatedAt": "2026-12-12T01:42:06.935495+00:00",
   "questions": [
     {
       "question": "When scientists classify organisms into a hierarchy of groups within larger groups, what is their primary basis for grouping?",
@@ -1321,6 +1321,226 @@
       ],
       "correctAnswerIndex": 0,
       "learningPointIndex": 9
+    },
+    {
+      "question": "A scientist groups several newly discovered organisms. She places organisms with broad shared traits into large groups, then divides these into smaller groups based on finer details. What principle of classification is being applied?",
+      "options": [
+        "Organisms are assigned to groups randomly to make them easier to count.",
+        "Broad groups contain identical individuals, while small groups contain different species.",
+        "Hierarchical grouping places smaller groups with more specific similarities inside larger groups.",
+        "Organisms are grouped only by their physical size rather than structural features."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Two organisms belong to the same small subgroup, while a third organism only shares the largest overall group with them. What can be inferred about their similarities?",
+      "options": [
+        "The first two organisms share more specific features with each other than with the third.",
+        "The third organism shares identical genes with the first two organisms.",
+        "The first two organisms must belong to completely different kingdoms.",
+        "All three organisms have no features in common."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Which option correctly lists the levels of biological classification in order from the broadest group down to the most specific group?",
+      "options": [
+        "Species, Genus, Family, Order, Class, Phylum, Kingdom",
+        "Kingdom, Phylum, Class, Order, Family, Genus, Species",
+        "Kingdom, Genus, Phylum, Class, Order, Family, Species",
+        "Genus, Species, Kingdom, Phylum, Class, Order, Family"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Comparing a kingdom to a genus, which statement accurately describes the differences in population diversity and feature similarity?",
+      "options": [
+        "A kingdom contains fewer organisms, but those organisms share more similarities.",
+        "A genus contains more organisms, and they share fewer similarities.",
+        "A kingdom contains more organisms, but those organisms share fewer similarities overall.",
+        "A genus contains more organisms with a wider range of structural differences."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A male donkey and a female horse can mate to produce a mule. However, mules are sterile and cannot produce offspring. Based on the biological definition of a species, what does this demonstrate?",
+      "options": [
+        "Horses and donkeys belong to the exact same species because they can mate.",
+        "Horses and donkeys are different species because their offspring is not fertile.",
+        "Mules represent a new species because they have unique combined traits.",
+        "Horses and donkeys are in different kingdoms because they live in different habitats."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Two populations of birds look almost identical and live in the same forest, but they never successfully produce fertile young together. Why are they classified as distinct species?",
+      "options": [
+        "Species classification depends only on physical appearance, so they must be the same species.",
+        "Members of the same species must be able to interbreed and produce fertile offspring.",
+        "Distinct species cannot occupy the same geographic region under any circumstances.",
+        "Birds that look similar automatically belong to the same genus and species."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "The scientific name for the wolf is Canis lupus, while the coyote is Canis latrans. What does the first word 'Canis' represent in this binomial naming system?",
+      "options": [
+        "The species name shared by both animals.",
+        "The kingdom to which all predatory mammals belong.",
+        "The genus name showing that both animals are closely related.",
+        "A descriptive adjective indicating where the animals live."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Why do scientists across the world use binomial names like Panthera leo instead of common names like 'lion'?",
+      "options": [
+        "Binomial names indicate the exact age and weight of the individual organism.",
+        "Common names change between languages and regions, causing confusion, whereas binomial names are unique standard names.",
+        "Binomial names are easier for non-scientists to remember than common names.",
+        "Common names only apply to extinct species, while binomial names apply to living ones."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "An unknown unicellular organism is found in pond water. Scientists analyze its cell structure under an electron microscope to classify it. Why is microscopic examination necessary here?",
+      "options": [
+        "Gross physical appearance alone is often insufficient to distinguish single-celled or microscopic organisms.",
+        "Microscopic examination changes the genetic structure so the organism can be named.",
+        "All organisms look identical at the macroscopic level regardless of their kingdom.",
+        "Classification keys cannot be used without measuring microscopic cell movement."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Which of the following cellular features is present in plant, fungal, and bacterial cells, but is absent in animal cells?",
+      "options": [
+        "Mitochondria",
+        "Nucleus",
+        "Cell wall",
+        "Cell membrane"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "A newly isolated organism has cell walls made of chitin, possesses a nucleus, and absorbs nutrients from dead matter rather than photosynthesising. Into which kingdom should it be classified?",
+      "options": [
+        "Animals",
+        "Plants",
+        "Fungi",
+        "Bacteria"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A microscopic organism is found to lack a true nucleus, and its DNA floats freely in the cytoplasm. To which kingdom does this organism belong?",
+      "options": [
+        "Bacteria",
+        "Fungi",
+        "Plants",
+        "Animals"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A student finds an unfamiliar insect in the school garden. How does using a biological classification key help the student?",
+      "options": [
+        "It allows the student to alter the organism's features to match a known species.",
+        "It guides the student through a sequence of choices to determine the organism's correct group.",
+        "It automatically measures the genetic sequence of the organism in real time.",
+        "It proves that the organism is a completely new species unknown to science."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which of the following best describes the structure and function of a dichotomous classification key?",
+      "options": [
+        "A paragraph summarizing the evolutionary history of all living organisms.",
+        "A list of random latin words used to name unknown plants.",
+        "A step-by-step series of paired, contrasting questions about observable features leading to identification.",
+        "A pie chart showing the percentage of different species living in a habitat."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "How does systematically classifying living organisms help scientists make sense of global biodiversity?",
+      "options": [
+        "It reduces the total number of living species on Earth to make them easier to count.",
+        "It organizes vast amounts of biological information, highlighting relationships and shared characteristics.",
+        "It guarantees that all organisms within a habitat will behave in exactly the same way.",
+        "It eliminates the need to study microscopic organisms in ecosystems."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "When carrying out field observations of organisms in a woodland, which approach ensures high-quality scientific data?",
+      "options": [
+        "Collecting as many specimens as possible by uprooting whole plants for lab display.",
+        "Making detailed, accurate records of observable features and habitats without altering observations to fit expectations.",
+        "Relying entirely on memory to write down observations several days after leaving the field.",
+        "Ignoring small or non-moving organisms to focus only on large mammals."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A student records that a field organism has 'six jointed legs, three body sections, and two pairs of wings.' How does this structured record assist in field identification?",
+      "options": [
+        "It allows immediate matching against known anatomical criteria of insect groups.",
+        "It proves the organism is a member of the plant kingdom.",
+        "It shows that the organism does not possess cells.",
+        "It replaces the need to check whether the organism can reproduce."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "While using a classification key in a meadow, a student reaches a step asking 'Does the organism have leaves with parallel veins?' What is the correct next step for the student?",
+      "options": [
+        "Guess the answer based on the color of the flowers nearby.",
+        "Observe the specimen's leaf vein pattern carefully and follow the specific path indicated by that answer.",
+        "Skip the question and jump directly to the final species name at the end of the key.",
+        "Stop using the key and assign a new binomial name immediately."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Students are sampling minnows and aquatic invertebrates in a small freshwater stream. Which practice demonstrates working safely while minimizing harm to organisms and the ecosystem?",
+      "options": [
+        "Leaving net traps unattended overnight in high heat so more organisms collect.",
+        "Keeping captured organisms in cool, oxygenated stream water and returning them promptly to their exact capture site.",
+        "Pouring bleach into the stream upstream to make the invertebrates float to the surface for easy counting.",
+        "Storing all captured animals together in a small dry bucket under direct sunlight."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Why is it important for field scientists to stay on designated paths and avoid trampling vegetation when searching for specimens to classify?",
+      "options": [
+        "Path walking prevents organisms from evolving into different species.",
+        "It prevents habitat destruction and minimizes disruption to fragile ecosystems.",
+        "It guarantees that all organisms in the field will walk onto the path to be counted.",
+        "It allows scientists to classify organisms without observing their physical features."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
     }
   ]
 }

@@ -1,0 +1,226 @@
+{
+  "unitKey": "9Series circuitsPhysics",
+  "generatedAt": "2026-12-12T01:43:19.234157+00:00",
+  "questions": [
+    {
+      "question": "What does the voltage of a battery indicate about its role in a circuit?",
+      "options": [
+        "How fast the electrons move inside the wire",
+        "The strength with which it pushes electric current around the circuit",
+        "The total amount of energy stored in the light bulb",
+        "The length of time the circuit can stay switched on"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "In a simple series circuit, how does the voltage across individual components relate to the total voltage of the power source?",
+      "options": [
+        "The total voltage of the cell equals the sum of the voltages across each component",
+        "Each component always receives double the voltage of the cell",
+        "The cell voltage is divided by the number of wires, not components",
+        "The component voltages are multiplied together to equal the battery voltage"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "If three 1.5 V cells are connected in series to form a battery, what is the overall voltage of the battery?",
+      "options": [
+        "1.5 V",
+        "3.0 V",
+        "4.5 V",
+        "6.0 V"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "In what direction does a battery move electric charge through a complete circuit?",
+      "options": [
+        "Backwards and forwards randomly",
+        "One way continuously around the circuit",
+        "From the middle of the circuit outwards to both terminals",
+        "Charges stay in place and do not travel through the circuit"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "What happens to the electrons in a circuit at the instant it is switched on?",
+      "options": [
+        "Electrons nearest the battery move first, followed by the rest one by one",
+        "Electrons everywhere in the circuit begin moving simultaneously",
+        "Electrons only start moving once the bulb heats up fully",
+        "Electrons move only inside the battery and not in the connecting wires"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "How fast do individual electrons typically drift through a wire in an electric circuit?",
+      "options": [
+        "Near the speed of light",
+        "A few metres every second",
+        "A few millimetres every second",
+        "They travel at one kilometre per hour"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Why does a faulty filament bulb stop working in a series circuit?",
+      "options": [
+        "The glass casing becomes conductive",
+        "The filament is broken, preventing current from flowing through",
+        "The battery reverses its polarity automatically",
+        "The bulb absorbs all the electrons from the wire"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "How can a series circuit with one broken component be restored to working order without replacing that component?",
+      "options": [
+        "By increasing the length of all existing wires",
+        "By turning the battery around upside down",
+        "By using a wire to bypass the faulty component",
+        "By adding another broken bulb next to it"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which statement best describes the basic arrangement of a series circuit?",
+      "options": [
+        "It contains multiple separate loops connected across each other",
+        "It forms a single complete loop from one terminal of a battery to the other",
+        "It requires at least two batteries connected in parallel to function",
+        "It has gaps designed to let static electricity escape into the air"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "When drawing wires in a circuit diagram, how should they be depicted?",
+      "options": [
+        "As curved, freehand lines with small gaps for switches",
+        "As straight lines drawn with a ruler and no gaps indicating breaks",
+        "As thick shaded blocks representing insulated metal cables",
+        "As dotted lines showing the path of individual electrons"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "What is the primary purpose of an ammeter in an electric circuit?",
+      "options": [
+        "To measure the resistance of a light bulb",
+        "To measure the size of an electric current",
+        "To measure the chemical energy remaining in a cell",
+        "To supply extra push to the moving charges"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What effect does a properly functioning ammeter have on the current in the circuit being tested?",
+      "options": [
+        "It doubles the current flowing through the circuit",
+        "It stops the current completely while taking a reading",
+        "It measures the current passing through it without altering the circuit's current",
+        "It reduces the current by half across all components"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "What unit is used to measure electric current, and what is its standard symbol?",
+      "options": [
+        "Volts (V)",
+        "Amps (A)",
+        "Ohms (Ω)",
+        "Joules (J)"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "If an ammeter reads 0.5 A near the positive terminal of a simple series circuit, what will an ammeter read near the negative terminal?",
+      "options": [
+        "0.0 A",
+        "0.25 A",
+        "0.5 A",
+        "1.0 A"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "What happens to the current throughout a series circuit when an extra lamp is added into the loop?",
+      "options": [
+        "The current changes everywhere in the circuit, on both sides of the new lamp",
+        "Current decreases only after passing through the new lamp",
+        "Current increases only between the battery and the new lamp",
+        "The current remains exactly the same at all points"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "Which instrument is used to measure the potential difference across a lamp in a circuit?",
+      "options": [
+        "An ammeter",
+        "A voltmeter",
+        "An ohmmeter",
+        "A thermometer"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "How must a voltmeter be connected to measure the voltage across a resistor in a circuit?",
+      "options": [
+        "Directly in line within the main series loop",
+        "Across the terminals of the resistor",
+        "Attached to only one side of the battery terminal",
+        "Wrapped tightly around the insulated wire"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "What force occurs between two objects that carry opposite electrostatic charges?",
+      "options": [
+        "They repel each other",
+        "They attract each other",
+        "No force is exerted between them",
+        "They neutralize each other instantly without touching"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "What happens when two negatively charged balloons are brought close to each other?",
+      "options": [
+        "They attract each other",
+        "They repel each other",
+        "They transfer all their electrons to the surrounding air",
+        "They lose their charge immediately"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "Why is it difficult to build up a static electric charge on a metal rod by rubbing it?",
+      "options": [
+        "Metals do not contain any electrons or protons",
+        "Electric charge flows easily through metals, preventing charge build-up",
+        "Friction destroys any charge created on metal surfaces",
+        "Metals absorb air moisture which neutralizes atoms instantly"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 38
+    }
+  ]
+}

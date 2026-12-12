@@ -1,6 +1,6 @@
 {
   "unitKey": "8Earth's resourcesChemistry",
-  "generatedAt": "2026-11-02T18:37:12.165518+00:00",
+  "generatedAt": "2026-12-12T01:43:02.330436+00:00",
   "questions": [
     {
       "question": "A geologist finds a specimen of rock that formed from liquid rock cooling within a deep fissure beneath a volcano. What was the liquid rock called before it solidified, and why?",
@@ -1321,6 +1321,226 @@
       ],
       "correctAnswerIndex": 3,
       "learningPointIndex": 5
+    },
+    {
+      "question": "Why does rock remain solid throughout most of Earth's crust despite temperatures reaching hundreds of degrees Celsius at depth?",
+      "options": [
+        "Rock is made entirely of non-reactive gases compressed into solid forms.",
+        "The melting point of rock is extremely high, requiring immense thermal energy to turn liquid.",
+        "Rocks do not absorb heat energy from their surrounding environments.",
+        "Thermal energy converts the minerals in rock into water rather than liquid rock."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A geologist collects two samples of melted rock: Sample A erupted from a fissure onto a valley floor, while Sample B was extracted from a deep chamber inside the crust. How should these samples be classified?",
+      "options": [
+        "Sample A is magma and Sample B is lava.",
+        "Both samples are classified as magma because they originated underground.",
+        "Sample A is lava and Sample B is magma.",
+        "Both samples are classified as lava because they are liquids."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "An inspection of a volcanic region reveals basalt on the surface and granite deep beneath a weathered volcano. Which statement correctly categorises these igneous rocks based on where they formed?",
+      "options": [
+        "Basalt is extrusive igneous rock; granite is intrusive igneous rock.",
+        "Granite is extrusive igneous rock; basalt is intrusive igneous rock.",
+        "Both basalt and granite are extrusive igneous rocks because both cooled from molten rock.",
+        "Both basalt and granite are intrusive igneous rocks because both are found within Earth's crust layers."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Two igneous rock samples formed from identical liquid magma compositions. Sample X has large, clearly visible crystals, whereas Sample Y has microscopic crystals. What can be inferred about their cooling histories?",
+      "options": [
+        "Sample X cooled slowly deep underground, allowing time for large crystals to grow, whereas Sample Y cooled rapidly near or on the surface.",
+        "Sample X cooled very rapidly on the surface, while Sample Y cooled slowly deep underground.",
+        "Sample Y was subjected to higher atmospheric pressure than Sample X during its formation.",
+        "Sample X contained more water, which dissolved the crystals to make them appear larger."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A student examines two rock textures under a lens. Rock 1 contains rounded particles with gaps between them, while Rock 2 features angular grains that fit tightly together like a jigsaw puzzle without gaps. How should these grain structures be described?",
+      "options": [
+        "Rock 1 has interlocking grains; Rock 2 has round grains.",
+        "Both rocks contain interlocking crystals.",
+        "Rock 1 has round grains; Rock 2 has interlocking grains.",
+        "Both rocks contain round, non-interlocking grains."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Which microstructural characteristic distinguishes a crystalline solid mineral from a non-crystalline amorphous substance at the atomic scale?",
+      "options": [
+        "Crystalline solids contain atoms randomly scattered without fixed geometric relationships.",
+        "Crystalline solids contain atoms arranged in a highly regular, repeating three-dimensional pattern.",
+        "Non-crystalline substances have fixed atomic spacing, whereas crystals have varying atomic spacing.",
+        "Crystalline solids contain only one single atom type arranged in loose layers."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Under what conditions can solid rock undergo structural changes to form new crystals without completely melting into liquid rock first?",
+      "options": [
+        "Under low pressure and sub-zero temperatures near Earth's surface.",
+        "Under zero atmospheric pressure when exposed to direct sunlight.",
+        "Under very high pressure combined with high temperature, which pushes particles close together.",
+        "When rapidly cooled in ice-cold ocean water at surface pressure."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "At deep boundary zones where tectonic plates collide, what environment enables large crystals to grow directly inside solid rock?",
+      "options": [
+        "Rapid cooling caused by ocean currents entering deep cracks.",
+        "High pressure and high temperature sustained over long periods within solid rock.",
+        "Total absence of heat combined with extreme gravitational vacuum.",
+        "Low temperature combined with intense chemical weathering by surface rain."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Shale, a sedimentary rock composed of clay layers, transforms into slate when subjected to intense tectonic forces. What category of rock is slate, and what process caused this transformation?",
+      "options": [
+        "It is an extrusive igneous rock formed by complete melting and rapid cooling.",
+        "It is a sedimentary rock formed by weathering and erosion.",
+        "It is an intrusive igneous rock formed by magma slowly crystallising underground.",
+        "It is a metamorphic rock formed under extreme pressure and temperature altering the original structure."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Slate is frequently chosen as a roofing material because it can easily be split into thin, flat, waterproof sheets. Which structural feature accounts for this physical property?",
+      "options": [
+        "Parallel alignment of mineral crystals produced under directional metamorphism.",
+        "Randomly oriented interlocking crystals that fracture in all directions equally.",
+        "Large, loosely bound round grains of sand held together by mud.",
+        "Trapped gas bubbles formed when lava erupted onto Earth's surface."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Quartz is classified as a mineral, whereas concrete is not. Why does quartz fit the scientific definition of a mineral while concrete does not?",
+      "options": [
+        "Quartz is synthetic and liquid, whereas concrete is natural and solid.",
+        "Quartz is a naturally occurring pure substance with a regular crystal structure, while concrete is man-made.",
+        "Quartz is formed exclusively from biological fossils, whereas concrete is formed from lava.",
+        "Quartz contains a mixture of unbonded organic molecules without a defined structure."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Two white mineral specimens look identical to the naked eye. Which combination of features should a mineralogist test to accurately identify and differentiate them?",
+      "options": [
+        "Their crystal structure, chemical composition, and physical properties like hardness.",
+        "Their mass, age of discovery, and location in the laboratory.",
+        "Their temperature, brightness under room light, and weight in water only.",
+        "Their ability to dissolve in pure water and their volume when crushed."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Directly beneath the thin outer crust of Earth lies a major structural region of Earth. How is this layer characterised?",
+      "options": [
+        "A solid metallic sphere composed entirely of pure nickel.",
+        "A liquid ocean of pure water extending thousands of kilometres deep.",
+        "A hollow atmospheric cavity filled with compressed carbon dioxide.",
+        "A dense, hot rocky layer known as the mantle."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Seismic wave analysis shows Earth's core has two distinct zones. Which option correctly describes the states and composition of these core zones?",
+      "options": [
+        "A liquid inner core surrounded by a solid gas outer core.",
+        "A rocky solid outer core surrounding a gaseous inner core.",
+        "A solid metallic inner core surrounded by a liquid outer core.",
+        "A liquid metallic inner core surrounded by a solid mantle core."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Despite being at temperatures high enough to melt any known metal at surface pressure, Earth's inner core remains solid. What explains this phenomenon?",
+      "options": [
+        "Atmospheric gases cool the inner core continuously.",
+        "The inner core contains no thermal energy whatsoever.",
+        "Water from the mantle circulates through the inner core to keep it frozen.",
+        "Immense pressure towards Earth's centre forces atoms into a solid structure despite extreme heat."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What major conclusion do geologists draw from the global distribution of earthquakes and active volcanoes?",
+      "options": [
+        "Earth's internal layers interact dynamically rather than remaining static.",
+        "Earth's layers are completely static and frozen in place forever.",
+        "Earthquakes are caused solely by wind patterns acting on Earth's surface.",
+        "Volcanic eruptions only occur in regions where Earth's crust is thickest and completely rigid."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "Identical fossils of the freshwater reptile Mesosaurus are found in matching rock layers in South America and Western Africa. What geological concept does this evidence support?",
+      "options": [
+        "Mesosaurus was capable of swimming thousands of miles across open oceans.",
+        "South America and Africa were formed from two entirely different planets.",
+        "Rock layers on different continents formed at completely different times in history.",
+        "The continents were once joined together in a single landmass."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "Which description accurately reflects the structure and behavior of Earth's crust?",
+      "options": [
+        "A single unbroken shell of rock that rotates independently of the mantle.",
+        "A liquid sheet of basalt that flows rapidly around the globe daily.",
+        "Broken into multiple tectonic plates that shift at extremely slow speeds over millions of years.",
+        "Fractured into millions of tiny pieces that collide and disintegrate every few years."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "A geologist examines two crystalline rock samples under a microscope. Sample 1 has crystals pointing randomly in all directions. Sample 2 has crystals mostly aligned in parallel bands. How should these rocks be classified?",
+      "options": [
+        "Sample 1 is metamorphic; Sample 2 is igneous.",
+        "Sample 1 is sedimentary; Sample 2 is extrusive igneous.",
+        "Sample 1 is igneous; Sample 2 is metamorphic.",
+        "Both samples are sedimentary rocks formed in rivers."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "Water is poured over two rock specimens. Rock A allows water to soak into tiny spaces between its rounded grains. Rock B prevents water penetration entirely because its crystals interlock tightly. Which statement correctly describes their porosity?",
+      "options": [
+        "Rock A is porous because its grains do not interlock; Rock B is non-porous because its crystals interlock.",
+        "Rock A is non-porous because it has rounded grains; Rock B is porous because it has interlocking crystals.",
+        "Both Rock A and Rock B are non-porous because all rocks exclude liquid water.",
+        "Rock A is non-porous because water soaks into it; Rock B is porous because water stays on its surface."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 30
     }
   ]
 }

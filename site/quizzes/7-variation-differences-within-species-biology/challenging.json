@@ -1,6 +1,6 @@
 {
   "unitKey": "7Variation (differences within species)Biology",
-  "generatedAt": "2026-12-11T01:44:26.947063+00:00",
+  "generatedAt": "2026-12-12T01:42:33.061887+00:00",
   "questions": [
     {
       "question": "A student monitors a population of snails and groups them based on whether they have a banded shell or an unbanded shell. What type of variation is this, and what is its defining characteristic?",
@@ -1761,6 +1761,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 19
+    },
+    {
+      "question": "A researcher records the presence or absence of a specific stripe pattern on a species of beetle. Each beetle either has the stripes or does not, with no intermediate forms. How should this feature be classified?",
+      "options": [
+        "As a continuous feature because it varies across a range of numerical values.",
+        "As a discontinuous feature because individuals fall into distinct, separate categories.",
+        "As an environmental feature because patterns are entirely caused by soil temperature.",
+        "As a non-varied feature because all offspring within a species must look identical."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Students measure the lengths of oak leaves collected from a forest floor. The measurements range from 4.2 cm to 14.8 cm, taking any real value in between. What type of variation is shown by leaf length?",
+      "options": [
+        "Discontinuous variation, because leaf size is grouped into discrete categories.",
+        "Environmental-only variation, because leaf length cannot be influenced by genes.",
+        "Continuous variation, because the values can take any numerical measurement within a continuum.",
+        "Species variation, because differences within a species are larger than between species."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Which group correctly pairs a human feature with its variation type and a plant feature with its variation type?",
+      "options": [
+        "Human ABO blood group (continuous); Plant leaf count (discontinuous)",
+        "Human height (discontinuous); Plant flower colour controlled by a single gene (continuous)",
+        "Human earlobe attachment (discontinuous); Plant stem height across a range (continuous)",
+        "Human mass (discontinuous); Plant root depth (discontinuous)"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A student collects primary data on human eye color and height among classmates. Which strategy provides appropriate primary data collection for both types of variation?",
+      "options": [
+        "Categorizing eye color into defined groups and measuring height with a tape measure to the nearest millimeter.",
+        "Recording height in fixed categories like 'tall' or 'short' while measuring eye color intensity on a continuous meter.",
+        "Estimating height using photograph background grids while assuming eye color is determined purely by sunlight exposure.",
+        "Collecting secondary data from a published textbook on national average height and eye color ratios."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A scientist measures the mass of 200 field mice to analyse population health. Why is a histogram chosen instead of a standard bar chart to present these data?",
+      "options": [
+        "Because field mouse mass is discontinuous data that requires spaces between bars to represent separate categories.",
+        "Because field mouse mass is continuous data where adjacent numerical intervals touch without gaps between bars.",
+        "Because field mouse mass is entirely determined by a single gene and has no environmental influence.",
+        "Because histograms can only display data from two distinct species rather than variation within one species."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A student plots data collected on plant heights ranging from 10 cm to 50 cm. Which method correctly sets up the x-axis for plotting a histogram of this continuous variation?",
+      "options": [
+        "Listing individual plant names along the x-axis with separate bars for each plant.",
+        "Creating separate non-touching bars labelled 'Short', 'Medium', and 'Tall'.",
+        "Dividing the measurement range into equal, continuous numerical intervals such as 10–19 cm, 20–29 cm, and 30–39 cm.",
+        "Plotting blood types along the x-axis and indicating average plant height for each blood type."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A histogram showing the distribution of human adult heights in a town displays a smooth bell-shaped curve centered around 170 cm. What interpretation is supported by this graph?",
+      "options": [
+        "Height is a discontinuous feature, with most adults falling into two extreme height categories.",
+        "Most adults have heights near the average of 170 cm, with frequency gradually decreasing towards extreme values.",
+        "Height is caused strictly by a single genetic mutation, resulting in identical measurements for offspring.",
+        "Height data cannot be represented continuously because environmental factors have no impact on growth."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Two twin seedlings with identical genetic code are grown in different conditions: one receives full sunlight and fertilizer, while the other is kept in shade without nutrients. The sunlit plant grows tall and lush, whereas the shaded plant remains short and pale. What does this demonstrate about continuous variation in height?",
+      "options": [
+        "Height is controlled solely by genetics, regardless of growing conditions.",
+        "Height is influenced only by sunlight, showing that genetics plays no role in continuous variation.",
+        "Continuous features like height are influenced by a combination of genetics and environmental factors.",
+        "Shading converts a continuous feature into a discontinuous feature with fixed categories."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Why should a bar chart displaying the frequency of different human ABO blood groups have gaps between the bars?",
+      "options": [
+        "Because blood group is continuous data with smooth transitions between values.",
+        "Because blood group is discontinuous data representing separate, distinct categories without intermediate values.",
+        "Because gaps are required only when plotting data that depends heavily on an individual's diet.",
+        "Because blood groups are caused by environmental injuries rather than inherited genes."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "An investigation records whether garden pea plants have smooth seeds or wrinkled seeds. Which approach correctly plots these results on a chart?",
+      "options": [
+        "Creating a line graph with time on the x-axis and seed smoothness on the y-axis.",
+        "Creating a bar chart with distinct bars labelled 'Smooth' and 'Wrinkled', separated by spaces.",
+        "Creating a histogram where intervals of seed smoothness touch each other without spaces.",
+        "Plotting a single continuous point to show that seed texture changes seamlessly across a scale."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A bar chart shows the distribution of tongue-rolling ability in a year group. The bar for 'Rollers' is 3 times taller than the bar for 'Non-rollers'. What conclusion can be correctly drawn from this bar chart?",
+      "options": [
+        "Tongue rolling is a continuous feature that changes gradually as students get older.",
+        "Students who practice tongue rolling can slowly shift from the 'Non-roller' bar to the 'Roller' bar over time.",
+        "Tongue rolling is a discontinuous feature, and the majority of students in this group possess the ability to roll their tongue.",
+        "Tongue rolling is determined by lifestyle choices such as diet and physical exercise."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A person spends many hours sunbathing, causing their skin tone to darken significantly. However, their natural blood type remains completely unchanged. Why is blood type unaffected by lifestyle or environment?",
+      "options": [
+        "Blood type is a continuous feature influenced by many genes and climate factors.",
+        "Blood type is a discontinuous feature determined purely by inherited genetic information.",
+        "Blood type is controlled by physical activity levels rather than UV radiation exposure.",
+        "Discontinuous features only change during extreme environmental stress."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "When two domestic cats reproduce, their offspring are clearly recognizable as kittens of the same species rather than puppies or rabbits. What basic biological principle does this observe?",
+      "options": [
+        "Offspring inherit features from unrelated species in the same habitat.",
+        "Environmental factors override genetic inheritance to determine species features.",
+        "Organisms reproduce to make offspring of the same kind, maintaining species resemblance.",
+        "Differences within a species are always larger than differences between different species."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A baby bird displays feather markings resembling its mother and a beak shape resembling its father. Why does the bird show family resemblance to both parents?",
+      "options": [
+        "Because offspring inherit genetic information from both parents during reproduction.",
+        "Because the bird learned its physical appearance by observing both parents after hatching.",
+        "Because environmental conditions in the nest force physical traits to split equally between parents.",
+        "Because offspring are exact genetic clones of both parents combined."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which statement correctly describes the mechanism by which inherited features are passed from parents to offspring during sexual reproduction?",
+      "options": [
+        "DNA molecules containing genetic code are passed from parents to offspring during reproduction.",
+        "Proteins accumulated through lifestyle choices are transferred directly into the offspring's blood.",
+        "Physical scars and injuries sustained by parents are stored in DNA and passed to offspring.",
+        "Environmental energy from the surroundings alters parental cells into new species traits."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A tree growing on a windy cliff top develops bent branches growing primarily in one direction, while a tree of the same species in a sheltered valley grows straight and symmetrical. What caused this difference?",
+      "options": [
+        "Mutations in the DNA caused by high light intensity in the valley.",
+        "The action of environmental forces (wind exposure) shaping the tree's growth.",
+        "Discontinuous genetic variation inherited directly from parent seeds.",
+        "Differences between species being smaller than differences within species."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Non-identical twin human siblings share the same mother and father and grow up in the same house, yet they have different hair colors, heights, and facial features. What principle does this demonstrate?",
+      "options": [
+        "Offspring of the same parents are usually identical to one another in every aspect.",
+        "There is usually variation between offspring; they are not identical to their parents or each other.",
+        "Siblings belong to different species because they look different from one another.",
+        "Family resemblance prevents any variation from occurring between brothers and sisters."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Compare the physical variation between a domestic dog and a red fox against the variation between two Golden Retrievers. Which statement accurately contrasts these differences?",
+      "options": [
+        "Differences within the Golden Retriever species are greater than differences between dogs and red foxes.",
+        "Differences between species (dog vs. fox) are greater than differences within a species (between Golden Retrievers).",
+        "There are no measurable differences between distinct species due to shared ancestral DNA.",
+        "Differences within a species only occur if the individuals live on separate continents."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "In a flock of sheep of the same breed, some sheep have thicker wool, slightly longer legs, or different face shapes. What term describes these differences among individuals of the same species?",
+      "options": [
+        "Speciation",
+        "Variation",
+        "Cloning",
+        "Classification"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Consider three human features: scars from surgery, ABO blood group, and overall body mass. Which option correctly identifies the cause of variation for each feature in order?",
+      "options": [
+        "Scars: environment only; Blood group: genetic only; Body mass: combination of genetic and environmental/lifestyle factors.",
+        "Scars: genetic only; Blood group: environment only; Body mass: combination of genetic and environmental/lifestyle factors.",
+        "Scars: combination of factors; Blood group: genetic only; Body mass: environment only.",
+        "Scars: environment only; Blood group: combination of factors; Body mass: genetic only."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 21
     }
   ]
 }
