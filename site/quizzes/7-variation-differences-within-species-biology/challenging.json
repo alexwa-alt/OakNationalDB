@@ -1,6 +1,6 @@
 {
   "unitKey": "7Variation (differences within species)Biology",
-  "generatedAt": "2026-12-13T00:19:06.308161+00:00",
+  "generatedAt": "2026-12-13T23:56:34.686725+00:00",
   "questions": [
     {
       "question": "A student monitors a population of snails and groups them based on whether they have a banded shell or an unbanded shell. What type of variation is this, and what is its defining characteristic?",
@@ -2201,6 +2201,226 @@
       ],
       "correctAnswerIndex": 2,
       "learningPointIndex": 21
+    },
+    {
+      "question": "A student notes that human tongue-rolling ability only falls into two clear groups: rollers and non-rollers. Which statement accurately describes a feature with discontinuous variation?",
+      "options": [
+        "It can take any numerical value across a smooth spectrum.",
+        "It falls into distinct categories with no intermediate values.",
+        "It changes continuously based on daily weather conditions.",
+        "It must be displayed on a line graph with a continuous curve."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A scientist measures the height of 100 adult sunflower plants, finding values ranging from 120.5 cm to 210.2 cm with every possible decimal value in between. How should this type of variation be classified?",
+      "options": [
+        "Discontinuous variation, because all sunflowers belong to the same species.",
+        "Environmental variation only, because plant height cannot be inherited.",
+        "Continuous variation, because the feature can take any value within a range.",
+        "Categorical variation, because plant heights form fixed non-numerical groups."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Which option correctly pairs a feature showing continuous variation with one showing discontinuous variation in organisms?",
+      "options": [
+        "Human blood group (continuous) and human height (discontinuous).",
+        "Tree trunk circumference (continuous) and flower colour in pea plants with distinct purple or white petals (discontinuous).",
+        "Dog tail length (discontinuous) and fur pattern categories (continuous).",
+        "Presence of thorns (continuous) and leaf surface area (discontinuous)."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A class collects primary data on variation within their year group. Which activity represents collecting primary data for continuous variation?",
+      "options": [
+        "Counting the number of students with attached versus detached earlobes.",
+        "Measuring and recording the exact height of each student in centimetres.",
+        "Reading a published table of average human heart rates from a textbook.",
+        "Sorting students into four separate groups based on ABO blood type."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A researcher measures the mass of 200 pine cones. Why is a histogram chosen to present this continuous data instead of a bar chart with gaps between bars?",
+      "options": [
+        "Mass measurements fall into discrete qualitative categories.",
+        "Mass is a continuous variable, so adjacent bars on a histogram touch to represent the continuous scale.",
+        "Histograms are only used when data is controlled by a single inherited gene.",
+        "Bar charts can only be drawn when there are fewer than ten total data points."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A student collects data on human foot length (ranging from 15.0 cm to 30.0 cm) to plot a histogram. Which rule must be followed when constructing this graph?",
+      "options": [
+        "Leave wide spaces between every bar to separate individual measurements.",
+        "Group the values into continuous numerical intervals along the horizontal axis with adjacent bars touching.",
+        "Place non-numerical labels on the x-axis for each unique individual tested.",
+        "Arrange the measurement categories in alphabetical order along the x-axis."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A histogram showing the distribution of leaf lengths in a forest sample forms a smooth bell-shaped curve peaking at 12 cm. What is the correct interpretation of this histogram?",
+      "options": [
+        "Most leaves are either extremely short or extremely long, with almost none at 12 cm.",
+        "Leaf length is controlled by a single gene and is completely unaffected by light levels.",
+        "Most leaves have a length near 12 cm, with frequency decreasing smoothly towards shorter and longer lengths.",
+        "The graph shows four distinct species of trees grouped into separate isolated bars."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Why does human height show continuous variation across a population rather than splitting into two distinct tall and short groups?",
+      "options": [
+        "Height is controlled by a single gene that mutates every year.",
+        "Height is determined solely by the amount of sunlight a person receives during childhood.",
+        "Height is influenced by multiple genes working together alongside environmental factors like diet.",
+        "Height is actually a discontinuous feature that only appears continuous due to measurement tools."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A study records the frequency of different human ABO blood groups (A, B, AB, O). Which graph type should be used to display this discontinuous data?",
+      "options": [
+        "A histogram, because blood groups represent a continuous numerical range.",
+        "A line graph, because blood group changes continuously as a person ages.",
+        "A bar chart with gaps between bars, because blood groups are discrete categories.",
+        "A scatter plot, because blood group depends directly on body height."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "When plotting primary data for feather colour categories (blue, green, grey, white) in a bird species on a bar chart, which convention must be followed?",
+      "options": [
+        "The bars must touch each other to show a gradual numerical transition between colours.",
+        "The horizontal axis must use continuous numerical ranges such as 0-10, 10-20.",
+        "Spaces must be left between the bars because the categories are separate and discontinuous.",
+        "The vertical axis must list the colour names in alphabetical order."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A bar chart displaying cat coat patterns (tabby, solid, tortoiseshell, calico) features four separate bars separated by spaces. What can be concluded from this bar chart?",
+      "options": [
+        "Cat coat pattern is a continuous variable that changes smoothly over time.",
+        "Coat pattern is a discontinuous feature, with each individual fitting into a distinct category.",
+        "The temperature of the cat's surroundings determines its coat pattern category.",
+        "Most cats change from solid to tabby patterns as they mature."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Hydrangea plants produce pink or blue flowers depending on soil pH, but their seed shape (smooth or wrinkled) remains unchanged regardless of soil conditions. Why is seed shape classed as discontinuous variation with a genetic cause?",
+      "options": [
+        "Seed shape changes continuously whenever fertilizer is added.",
+        "Seed shape is determined by inherited genetic information and is unaffected by environmental factors.",
+        "Seed shape is a continuous variable that requires a line graph to display.",
+        "Soil temperature alters the genetic code for seed shape every season."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "An oak tree drops acorns that germinate to produce new oak trees, never pine trees or apple trees. Which biological concept does this demonstrate?",
+      "options": [
+        "Environmental conditions force seeds to change species during germination.",
+        "When organisms reproduce, they make offspring of the same kind, maintaining species resemblance.",
+        "Discontinuous variation causes offspring to belong to a different species from parents.",
+        "Offspring inherit physical features from only one parent plant."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Two brown-eyed parents have three children who all have brown eyes and similar facial features, but are not identical twins. What explains this family resemblance?",
+      "options": [
+        "Offspring inherit genetic features from both parents, making them look similar to parents and siblings.",
+        "Sharing the same home environment converts children's physical features to match their parents.",
+        "Family resemblance occurs because children inherit traits exclusively from the father.",
+        "Physical injuries and scars acquired by parents are passed directly to their offspring."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "How are inherited features, such as natural hair colour or blood group, passed from biological parents to their offspring?",
+      "options": [
+        "Through physical contact and shared lifestyle habits after birth.",
+        "Via genetic information stored in DNA passed from parents to offspring during reproduction.",
+        "By nutrients absorbed through food during early embryonic development.",
+        "Through blood flowing directly between parent and offspring during birth."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A person develops strong muscles from regular weightlifting and a dark tan from exposure to sunlight. How are these physical features categorized?",
+      "options": [
+        "They are inherited genetic traits encoded in DNA at fertilization.",
+        "They are passed on automatically to the person's biological offspring.",
+        "They are features caused or changed by an organism's lifestyle and environment.",
+        "They represent discontinuous variation that cannot change over a lifetime."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Non-identical twin puppies from the same litter share the same parents and environment, yet one has black fur and the other has spotted fur. What concept does this show?",
+      "options": [
+        "There is usually variation between offspring; they are not usually identical to their parents or one another.",
+        "Offspring always belong to different species if their coat patterns differ.",
+        "Genetic information plays no role in determining physical traits in animals.",
+        "Environmental factors are the only cause of variation between siblings."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A scientist measures physical traits in wolves, foxes, and domestic dogs. What general pattern of variation will be observed?",
+      "options": [
+        "Differences between two domestic dogs are greater than differences between a dog and a fox.",
+        "Differences between distinct species are greater than differences between individuals of the same species.",
+        "Individuals belonging to the same species show no physical differences at all.",
+        "All species share identical physical traits regardless of their genetic background."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "In a colony of 100 emperor penguins, individual penguins show small differences in body mass, height, and beak length. What is the biological term for these differences between individuals of the same species?",
+      "options": [
+        "Speciation",
+        "Adaptation",
+        "Variation",
+        "Classification"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A flamingo develops pink feathers because of pigments in the food it consumes, and a tree branch breaks during a storm. How are these variations classified?",
+      "options": [
+        "Inherited genetic variations passed down through DNA.",
+        "Discontinuous variations determined entirely at fertilization.",
+        "Variations caused only by the environment or lifestyle events.",
+        "Genetic mutations passed to future generations."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 19
     }
   ]
 }

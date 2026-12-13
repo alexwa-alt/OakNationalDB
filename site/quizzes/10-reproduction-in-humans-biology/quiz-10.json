@@ -1,0 +1,226 @@
+{
+  "unitKey": "10Reproduction in humansBiology",
+  "generatedAt": "2026-12-13T23:58:13.694065+00:00",
+  "questions": [
+    {
+      "question": "What special scientific term is given to human sex cells, such as sperm and egg cells?",
+      "options": [
+        "Zygotes",
+        "Gametes",
+        "Embryos",
+        "Hormones"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "How much genetic material does an offspring receive from each parent in human sexual reproduction?",
+      "options": [
+        "All of it from one parent",
+        "Half from each parent",
+        "One quarter from each parent",
+        "Three quarters from one parent"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Where in the female reproductive system does fertilisation normally take place?",
+      "options": [
+        "In the ovaries",
+        "In the uterus",
+        "In the fallopian tubes",
+        "In the cervix"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "How does the amount of genetic material in a fertilized egg (zygote) compare to that in a single gamete?",
+      "options": [
+        "The zygote has half the genetic material of a gamete",
+        "The zygote has a full set of genetic material, whereas a gamete has half",
+        "Both have the exact same amount of genetic material",
+        "A gamete has twice as much genetic material as a zygote"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "What is the correct sequence of stages after fertilisation occurs in humans?",
+      "options": [
+        "Foetus -> Embryo -> Zygote -> Baby",
+        "Zygote -> Foetus -> Embryo -> Baby",
+        "Zygote -> Embryo -> Foetus -> Baby",
+        "Embryo -> Zygote -> Foetus -> Baby"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "What is the approximate duration of the human gestation period?",
+      "options": [
+        "20 weeks",
+        "28 weeks",
+        "40 weeks",
+        "52 weeks"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "What surrounds the growing foetus inside the uterus to protect it from damage?",
+      "options": [
+        "The placenta filled with blood",
+        "An amniotic sac filled with fluid",
+        "The umbilical cord filled with oxygen",
+        "A thick layer of muscle tissue"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Which structure allows nutrients to pass from the mother to the foetus and waste products to be removed?",
+      "options": [
+        "Ovary",
+        "Fallopian tube",
+        "Amniotic fluid",
+        "Placenta"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which event occurs during the process of giving birth?",
+      "options": [
+        "The ovaries release an egg cell",
+        "The uterus wall contracts to push the baby out",
+        "The fallopian tubes contract to release fluid",
+        "The cervix closes tightly to hold the foetus"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which of these harmful substances can pass through the placenta from mother to foetus?",
+      "options": [
+        "Only oxygen and no chemical substances",
+        "Alcohol and chemicals from cigarette smoke",
+        "Only harmless food minerals",
+        "Red blood cells only"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Which of the following is a long-term consequence for a baby exposed to alcohol during pregnancy?",
+      "options": [
+        "Premature birth",
+        "Miscarriage",
+        "Low birth weight",
+        "Foetal alcohol spectrum disorder"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Where are sperm cells produced and stored in the male reproductive system?",
+      "options": [
+        "In the bladder",
+        "In the testes",
+        "In the glands",
+        "In the sperm duct"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which statement correctly describes egg cells in human females?",
+      "options": [
+        "Females make new eggs constantly from puberty onwards",
+        "Females are born with all their eggs inside their ovaries",
+        "Females produce several eggs every day",
+        "Females make eggs only inside their uterus"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Which function is performed by both the male testes and the female ovaries?",
+      "options": [
+        "They both produce milk",
+        "They both make hormones",
+        "They both store amniotic fluid",
+        "They both carry out fertilisation"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Which two stages are included in the life cycles of all living organisms?",
+      "options": [
+        "Metamorphosis and hibernation",
+        "Growth and reproduction",
+        "Gestation and hatching",
+        "Migration and pollination"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What causes the physical changes that occur in males and females during puberty?",
+      "options": [
+        "The production of sex hormones",
+        "An increase in amniotic fluid",
+        "The breakdown of the uterus lining",
+        "A decrease in heart rate"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "How are features passed on from parents to their offspring during reproduction?",
+      "options": [
+        "Through nutrients in the placenta",
+        "Through genetic material (DNA)",
+        "Through amniotic fluid",
+        "Through hormones in the blood"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "What role does genetic material (DNA) play in the human body?",
+      "options": [
+        "It supplies energy to muscle tissue",
+        "It contains the instructions for building the body and its features",
+        "It cushions the foetus during pregnancy",
+        "It carries oxygen around the circulatory system"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "On average, how long is the human female menstrual cycle?",
+      "options": [
+        "14 days",
+        "28 days",
+        "40 days",
+        "365 days"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "What name is given to the process where an egg cell is released from an ovary during the menstrual cycle?",
+      "options": [
+        "Fertilisation",
+        "Gestation",
+        "Ovulation",
+        "Menstruation"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 35
+    }
+  ]
+}

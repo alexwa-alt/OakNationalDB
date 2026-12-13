@@ -1,6 +1,6 @@
 {
   "unitKey": "9Series circuitsPhysics",
-  "generatedAt": "2026-12-13T00:20:13.227874+00:00",
+  "generatedAt": "2026-12-13T23:57:56.241664+00:00",
   "questions": [
     {
       "question": "A scientist compares two different series circuits. Circuit A uses a 9V battery and Circuit B uses a 1.5V battery. Both circuits are otherwise identical. Why does Circuit A have a larger current flowing through it?",
@@ -1321,6 +1321,226 @@
       ],
       "correctAnswerIndex": 2,
       "learningPointIndex": 37
+    },
+    {
+      "question": "A series circuit contains a 12 V battery and three identical lamps connected in series. A voltmeter connected across one lamp reads 4 V. What is the total voltage across the other two lamps combined?",
+      "options": [
+        "4 V",
+        "8 V",
+        "12 V",
+        "0 V"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A circuit contains three identical 1.5 V cells connected in series in the same direction to power a small motor. If one cell is removed and replaced with a simple connecting wire, what is the new total voltage supplied to the motor?",
+      "options": [
+        "4.5 V",
+        "3.0 V",
+        "1.5 V",
+        "0 V"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A student switches on a circuit and notices that a bulb several meters away lights up almost instantly. Which statement correctly explains why this happens?",
+      "options": [
+        "Electrons travel from the battery to the bulb at the speed of light.",
+        "Electrons everywhere in the circuit start moving at the same time when the circuit is closed.",
+        "The battery sends a light beam through the inside of the wire to energize the bulb.",
+        "Positive charges travel rapidly from the switch to the bulb to push the electrons."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "If individual electrons in a circuit drift very slowly at a speed of only a few millimetres per second, how does a lamp turn on immediately when the switch is closed?",
+      "options": [
+        "Electrons already present in the lamp's filament start moving as soon as the circuit is completed.",
+        "The battery pumps brand new electrons directly into the lamp at extreme speed.",
+        "Heat generated at the battery travels down the wire to make the filament glow before electrons arrive.",
+        "Electrons accelerate to near light speed as soon as they enter the component."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "In a series circuit with three lamps (A, B, and C), lamp B fails because its filament snaps, causing all lamps to turn off. How can lamps A and C be lit again without replacing lamp B?",
+      "options": [
+        "Connect a bypass wire across the terminals of lamp B.",
+        "Reverse the connections to the battery terminals.",
+        "Move lamp B to a position between lamp A and the switch.",
+        "Add a second battery in series next to lamp C."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A series circuit consists of a battery, two resistors, and two ammeters (A1 and A2). A1 is placed between the battery's positive terminal and the first resistor. A2 is placed between the second resistor and the negative terminal. How do the readings compare?",
+      "options": [
+        "A1 reads higher than A2 because current is used up by the resistors.",
+        "A1 and A2 show exactly the same current reading.",
+        "A2 reads higher than A1 because current accumulates before returning to the battery.",
+        "A1 reads double A2 because there are two resistors in the path."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "A single lamp connected to a battery draws a current of 0.8 A. An identical second lamp is then added in series to the circuit. What happens to the current measured in the wire between the battery and the first lamp?",
+      "options": [
+        "It stays at 0.8 A because it is measured before reaching the second lamp.",
+        "It increases to 1.6 A because two lamps draw twice as much power.",
+        "It decreases everywhere in the circuit, including before the first lamp.",
+        "It drops to 0.4 A only in the section of wire between the two lamps."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "Which procedure correctly describes how to connect a voltmeter to measure the potential difference across a lamp in a working circuit?",
+      "options": [
+        "Break the loop and place the voltmeter in series with the lamp.",
+        "Connect the voltmeter across the two terminals of the lamp in parallel.",
+        "Connect one terminal of the voltmeter to the lamp and leave the other terminal unconnected.",
+        "Place the voltmeter in series between the battery and the switch."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "Why is it difficult to charge a copper rod by holding it in your hand and rubbing it with a dry cloth?",
+      "options": [
+        "Copper atoms do not contain any negative electric charges.",
+        "Copper is a metal conductor, so electric charge flows through it and your hand rather than building up.",
+        "Frictional forces cannot pull electrons away from any metallic surface.",
+        "Copper instantly attracts positive charges from the surrounding air to cancel any charge."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 38
+    },
+    {
+      "question": "Which statement accurately describes the electrical state of the copper wires in a circuit when the switch is open and no current is flowing?",
+      "options": [
+        "The wires contain no electric charges until the battery pushes charges into them.",
+        "The atoms in the wires contain electric charges, even when the circuit is turned off.",
+        "The wires contain only positive charges waiting to receive electrons from the cell.",
+        "The electrons in the wires disappear when current stops and reappear when turned on."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "To make a filament bulb light up in a circuit, how must the current flow through the bulb structure?",
+      "options": [
+        "In through the glass bulb casing and out through the metallic base.",
+        "In through one external electrical connection, through the filament wire, and out through the other connection.",
+        "Directly into the filament wire from the air inside the glass dome.",
+        "In through the metal base and straight back out without touching the filament."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A simple series circuit containing a cell, switch, and lamp does not work when the switch is closed. The cell and switch are confirmed to be working. What is the most likely reason?",
+      "options": [
+        "The circuit is incomplete because of a hidden break in a faulty wire or component.",
+        "The electric current is travelling too quickly through the circuit.",
+        "The lamp is converting too much voltage into current.",
+        "The wires are drawing electric charge out of the cell too rapidly."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "An ammeter is connected into a series circuit to measure current. Why must an ideal ammeter have no effect on the current in the circuit?",
+      "options": [
+        "So it can increase the push supplied by the battery.",
+        "So it measures the existing current accurately without changing the total circuit current.",
+        "So it converts all electrical energy into heat for measurement.",
+        "So it forces electrons to travel faster through the ammeter than through the rest of the loop."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Two lightweight, charged plastic spheres hanging on nylon threads repel each other when brought close together. What does this show about their electric charges?",
+      "options": [
+        "One sphere is positively charged and the other is negatively charged.",
+        "Both spheres have the same type of electric charge.",
+        "One sphere is charged and the other is completely uncharged.",
+        "Both spheres have lost all of their negative electrons."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "In an electric circuit, what does the voltage across a specific component measure?",
+      "options": [
+        "The size of the push that is moving current through that component.",
+        "The total number of electrons stored inside that component.",
+        "The speed at which electrons leave that component compared to entering it.",
+        "The rate at which new electric charges are created by that component."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Why does a chemical cell or battery have a positive charge at one end and a negative charge at the other end?",
+      "options": [
+        "Friction from current flowing through the metal casing creates opposite charges.",
+        "Chemical reactions taking place inside the cell separate positive and negative charges.",
+        "Heat absorbed from the room pushes electrons toward the positive terminal.",
+        "Magnetic forces inside the battery pull all positive particles to one end."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A student has four insulated copper wires and suspects one has an internal break. How can she systematically test each wire?",
+      "options": [
+        "Connect each wire one at a time into a simple circuit with a battery and a working bulb.",
+        "Connect all four wires in a loop across a battery without a bulb and listen for a click.",
+        "Touch each wire to a magnet to see if current flows through it.",
+        "Rub each wire against a cloth to see if it lights a bulb without a battery."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which rule should be followed when systematically drawing a standard circuit diagram for a series circuit?",
+      "options": [
+        "Draw components as realistic 3D pictures instead of symbols.",
+        "Follow the circuit systematically in one direction, starting from any point.",
+        "Leave small gaps in the line at each corner to show where wires bend.",
+        "Draw curved lines to show the exact physical shape of the real wires."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "In a circuit diagram, why must straight lines representing connecting wires be drawn with a ruler without unintended gaps?",
+      "options": [
+        "Gaps in the line indicate an open switch or a break in the circuit where current cannot flow.",
+        "Gaps show where voltage increases across a component.",
+        "Gaps indicate that electrons are moving faster at that point.",
+        "Gaps show where the wire is insulated with plastic."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Which statement correctly describes how a battery pushes electric charge in a simple series circuit?",
+      "options": [
+        "It pushes electrons one way around a complete circuit from the negative terminal to the positive terminal.",
+        "It pushes positive and negative charges in opposite directions around the same loop simultaneously.",
+        "It pumps charges out of both terminals, meeting in the middle of the circuit.",
+        "It alternates pushing charges forward and backward every few seconds."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
     }
   ]
 }
