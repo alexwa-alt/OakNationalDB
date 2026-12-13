@@ -1,6 +1,6 @@
 {
   "unitKey": "8Earth's resourcesChemistry",
-  "generatedAt": "2026-12-12T01:43:02.330436+00:00",
+  "generatedAt": "2026-12-13T00:19:42.281418+00:00",
   "questions": [
     {
       "question": "A geologist finds a specimen of rock that formed from liquid rock cooling within a deep fissure beneath a volcano. What was the liquid rock called before it solidified, and why?",
@@ -1538,6 +1538,226 @@
         "Rock A is non-porous because it has rounded grains; Rock B is porous because it has interlocking crystals.",
         "Both Rock A and Rock B are non-porous because all rocks exclude liquid water.",
         "Rock A is non-porous because water soaks into it; Rock B is porous because water stays on its surface."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "A geologist analyzes two samples of molten rock: Sample X was collected flowing from a volcanic fissure on Earth's surface, while Sample Y was extracted from a reservoir deep underground. What are the correct terms for Sample X and Sample Y?",
+      "options": [
+        "Sample X is magma, and Sample Y is lava",
+        "Sample X is lava, and Sample Y is magma",
+        "Sample X is extrusive rock, and Sample Y is lava",
+        "Sample X is magma, and Sample Y is intrusive rock"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Two igneous rocks formed from the cooling of melted rock. Rock A formed outside Earth's crust on the surface, while Rock B formed inside the crust beneath the surface. How are these two rocks classified?",
+      "options": [
+        "Rock A is intrusive igneous rock, and Rock B is extrusive igneous rock",
+        "Rock A is metamorphic rock, and Rock B is igneous rock",
+        "Rock A is extrusive igneous rock, and Rock B is intrusive igneous rock",
+        "Rock A is sedimentary rock, and Rock B is intrusive igneous rock"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Why does granite formed deep underground contain larger crystals than basalt formed on Earth's surface?",
+      "options": [
+        "Melted rock underground cools slowly, giving crystals more time to grow large",
+        "Melted rock on the surface cools slowly, allowing large crystals to freeze",
+        "Underground pressure shrinks crystals while surface cooling expands them",
+        "Rapid cooling on the surface accelerates crystal growth to produce large crystals"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Rock requires extremely high temperatures to turn into liquid, whereas water melts at 0 °C. What property of rock explains this requirement?",
+      "options": [
+        "The boiling point of rock is lower than water",
+        "Rocks are non-porous substances",
+        "The melting point of rock is very high",
+        "Rocks contain aligned crystals that prevent melting"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A geologist examines a rock sample and finds fossilized sea shells and sand grains embedded within it. How do these components assist the geologist?",
+      "options": [
+        "They help indicate how the rock formed and its age",
+        "They prove that the rock was formed from liquid lava underground",
+        "They show that the rock underwent extreme heat to align its crystals",
+        "They demonstrate that the rock contains no minerals"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "When examining the atomic structure of a crystal within a rock, what arrangement do scientists observe?",
+      "options": [
+        "Atoms floating randomly in a fluid state",
+        "Atoms clustered exclusively around foreign fragments",
+        "Atoms aligned in completely irregular, changing groups",
+        "Atoms arranged in a very regular pattern"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Deep in Earth's crust near tectonic plate boundaries, solid rock experiences high pressure and temperature without melting. What can occur under these conditions?",
+      "options": [
+        "The rock turns into lava and flows onto the surface",
+        "Large crystals can grow inside the solid rock",
+        "The rock immediately disintegrates into loose sand grains",
+        "Fossils form rapidly within the solid structure"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "What conditions are required for pre-existing rocks to alter their structures and form metamorphic rocks?",
+      "options": [
+        "Low pressure and rapid surface cooling",
+        "Complete melting into magma followed by freezing",
+        "Extreme pressure and high temperature",
+        "Dissolution in ocean water at low temperatures"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Slate is a metamorphic rock that easily splits into thin, flat sheets, making it ideal for roofing tiles. Which microscopic feature gives slate this useful property?",
+      "options": [
+        "Its crystals are mostly aligned in layers",
+        "Its crystals point in many random directions",
+        "It contains large, unaligned fossil fragments",
+        "Its grains are loosely cemented together with sand"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which statement accurately describes a mineral?",
+      "options": [
+        "A mixture of various rock fragments and organic matter",
+        "A naturally occurring pure substance (element or compound) with a crystal structure",
+        "Any synthetic solid created under high pressure in a laboratory",
+        "A liquid substance found trapped inside metamorphic rock layers"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How do geologists identify specific minerals present within a rock sample?",
+      "options": [
+        "By measuring the depth at which the rock was discovered",
+        "By checking whether the rock contains complete fossil skeletons",
+        "By observing whether the rock dissolves when placed in water",
+        "By evaluating their crystal structure, composition, and physical properties"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Directly beneath Earth's thin outer crust lies a major structural region of Earth. What is this layer called?",
+      "options": [
+        "The mantle",
+        "The inner core",
+        "The outer core",
+        "The atmosphere"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Which description correctly represents the structure at the very centre of Earth?",
+      "options": [
+        "A liquid metallic core surrounded by a solid outer core",
+        "A solid metallic core surrounded by a liquid outer core",
+        "A completely hollow region filled with high-pressure gas",
+        "A dense rocky mantle surrounding a liquid ocean of lava"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Why is Earth's inner core solid even though its temperature is extremely high?",
+      "options": [
+        "The inner core is made of rock with a low melting point",
+        "The liquid outer core cools the inner core continuously",
+        "Pressure increases towards the centre, keeping the hot inner core solid",
+        "No heat can reach the centre of Earth through the mantle"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What do ongoing occurrences of earthquakes and volcanic eruptions reveal about Earth's structure?",
+      "options": [
+        "Earth's layers are not static but interact with each other",
+        "Earth's crust is a single unbroken shell that never moves",
+        "The mantle has completely cooled and solidified",
+        "Earth's internal temperature is rapidly decreasing to zero"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "Identical fossil species and matching rock formations are found on coastlines separated by wide oceans. What historical scientific idea does this evidence support?",
+      "options": [
+        "The oceans were originally solid rock",
+        "Earth's core was once located on the surface",
+        "Volcanoes created all landmasses in the last century",
+        "The continents were once all joined up"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "Which statement correctly describes tectonic plates and their movement?",
+      "options": [
+        "Tectonic plates are liquid layers that flow rapidly under the surface",
+        "Earth's crust is broken into tectonic plates that move very, very slowly",
+        "Earth's crust is one continuous plate that rotates twice per year",
+        "Tectonic plates only move during volcanic eruptions"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "Which of these features is typical of sedimentary rocks?",
+      "options": [
+        "They may contain fragments of shells, fossils, or cemented pebbles",
+        "They consist entirely of interlocking crystals pointing in random directions",
+        "They are formed exclusively from rapidly cooled surface lava",
+        "They contain aligned crystals that prevent water absorption"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "A student compares an igneous rock with a metamorphic rock. How do their crystal arrangements typically differ?",
+      "options": [
+        "Igneous crystals mostly line up; metamorphic crystals point in many directions",
+        "Igneous rocks contain no crystals; metamorphic rocks contain only rounded grains",
+        "Igneous crystals point in many directions; metamorphic crystals mostly line up",
+        "Both rock types have identical, perfectly aligned crystal patterns"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "Two rock samples are tested for water absorption. Sample A is non-porous, while Sample B is porous. What microstructural feature distinguishes Sample A from Sample B?",
+      "options": [
+        "Sample A contains interlocking grains or interlocking crystals",
+        "Sample A contains rounded grains with large empty gaps",
+        "Sample A is composed entirely of organic fossil shells",
+        "Sample A formed from slow cooling without crystal formation"
       ],
       "correctAnswerIndex": 0,
       "learningPointIndex": 30

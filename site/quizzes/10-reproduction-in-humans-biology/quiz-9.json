@@ -1,0 +1,226 @@
+{
+  "unitKey": "10Reproduction in humansBiology",
+  "generatedAt": "2026-12-13T00:20:34.848235+00:00",
+  "questions": [
+    {
+      "question": "What name is given to human sex cells, such as sperm and egg cells?",
+      "options": [
+        "Gametes",
+        "Zygotes",
+        "Embryos",
+        "Hormones"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Where does fertilisation occur when gametes join to form a zygote?",
+      "options": [
+        "In the ovaries",
+        "In the uterus",
+        "In the fallopian tubes",
+        "In the cervix"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "How does the genetic material in a human gamete compare to that in a zygote?",
+      "options": [
+        "A gamete carries half the genetic material, whereas a zygote has a full set",
+        "A gamete carries a full set of genetic material, whereas a zygote has double",
+        "Both gamete and zygote carry equal, half sets of genetic material",
+        "A gamete carries no genetic material until fertilisation occurs"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Approximately how long is the human gestation period?",
+      "options": [
+        "28 days",
+        "20 weeks",
+        "40 weeks",
+        "52 weeks"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "What surrounds the growing foetus to provide protection inside the uterus?",
+      "options": [
+        "The umbilical cord filled with blood",
+        "An amniotic sac filled with amniotic fluid",
+        "The placenta filled with nutrients",
+        "The ovary wall filled with hormones"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Through which structure does the mother supply nutrients and remove waste products for the growing foetus?",
+      "options": [
+        "The cervix",
+        "The fallopian tube",
+        "The placenta",
+        "The ovary"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "What happens during birth to allow the baby to be pushed out through the vagina?",
+      "options": [
+        "The fallopian tubes contract and the ovaries open",
+        "The cervix opens and the uterus wall contracts",
+        "The amniotic sac contracts and the placenta opens",
+        "The ovaries release eggs and the cervix closes"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which of these substances can pass through the placenta from the mother to the foetus?",
+      "options": [
+        "Alcohol, some drugs, and chemicals in cigarette smoke",
+        "Only essential nutrients and never any chemicals",
+        "Red blood cells and digestive enzymes only",
+        "Only water and stomach acids"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Which of the following is a short-term consequence of harmful substances passing through the placenta?",
+      "options": [
+        "Low birth weight",
+        "Sudden infant death",
+        "Foetal alcohol spectrum disorder",
+        "Long-term addiction"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Which of the following is a long-term consequence that can affect an offspring if exposed to harmful substances via the placenta?",
+      "options": [
+        "Miscarriage",
+        "Premature birth",
+        "Low birth weight",
+        "Foetal alcohol spectrum disorder"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Where are sperm cells produced and stored in the male reproductive system?",
+      "options": [
+        "In the testes",
+        "In the ovaries",
+        "In the fallopian tubes",
+        "In the uterus"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which statement accurately describes egg release in human females?",
+      "options": [
+        "Females produce new eggs every week inside the uterus",
+        "Females are born with all their eggs in their ovaries and release one each month",
+        "Females make all their eggs in the fallopian tubes after puberty",
+        "Females produce eggs continuously in the cervix throughout life"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Which two essential stages are included in the life cycles of all living organisms?",
+      "options": [
+        "Growth and reproduction",
+        "Puberty and gestation",
+        "Fertilisation and ovulation",
+        "Menstruation and growth"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "In some plants, what does the reproduction stage of the life cycle produce to grow into a new plant?",
+      "options": [
+        "A seed",
+        "A foetus",
+        "An embryo",
+        "A gamete"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "Why do physical changes occur in male and female bodies during puberty?",
+      "options": [
+        "Because of sex hormones being produced",
+        "Because of a decrease in physical activity",
+        "Because the amniotic fluid breaks down",
+        "Because the menstrual cycle stops completely"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "Why do offspring look similar to both of their parents?",
+      "options": [
+        "They inherit features from both parents through genetic material",
+        "They share the exact same blood cells as both parents",
+        "They are exposed to the same environmental temperature in the womb",
+        "They absorb traits directly from the amniotic fluid"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "What is the function of genetic material (DNA) in humans?",
+      "options": [
+        "It carries the instructions for building our body and its features",
+        "It supplies energy directly to muscles during growth",
+        "It cushions the foetus from physical impacts",
+        "It digests nutrients inside the placenta"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "On average, how long is the human female menstrual cycle?",
+      "options": [
+        "14 days",
+        "28 days",
+        "40 days",
+        "9 months"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "What is the process called when an egg cell is released from an ovary during the menstrual cycle?",
+      "options": [
+        "Fertilisation",
+        "Gestation",
+        "Ovulation",
+        "Menstruation"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "What happens during menstruation in the menstrual cycle?",
+      "options": [
+        "An egg joins with a sperm in the fallopian tube",
+        "The uterus lining breaks down and leaves the body",
+        "The placenta attaches to the uterus wall",
+        "Sex hormones stop being produced by the ovaries"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 36
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "unitKey": "9Series circuitsPhysics",
-  "generatedAt": "2026-11-02T18:38:54.927767+00:00",
+  "generatedAt": "2026-12-13T00:20:13.227874+00:00",
   "questions": [
     {
       "question": "A scientist compares two different series circuits. Circuit A uses a 9V battery and Circuit B uses a 1.5V battery. Both circuits are otherwise identical. Why does Circuit A have a larger current flowing through it?",
@@ -1101,6 +1101,226 @@
       ],
       "correctAnswerIndex": 0,
       "learningPointIndex": 16
+    },
+    {
+      "question": "A circuit consists of a 12 V battery connected in series with three identical bulbs. What is the voltage across each individual bulb, and why?",
+      "options": [
+        "4 V, because the total battery voltage is shared equally across identical series components.",
+        "12 V, because every component in a series circuit receives the full battery voltage.",
+        "36 V, because voltages multiply when components are connected in series.",
+        "0 V, because voltage drops to zero after passing through the first bulb."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Three cells, each rated at 1.5 V, are connected correctly in series to form a battery. What is the total voltage supplied by this battery?",
+      "options": [
+        "1.5 V",
+        "3.0 V",
+        "4.5 V",
+        "0.5 V"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A student closes a switch in a very long series circuit. Which statement correctly describes when the light bulb at the far end of the circuit turns on?",
+      "options": [
+        "Almost instantly, because electrons everywhere in the circuit start moving at the same time.",
+        "After several minutes, because electrons must travel all the way from the battery to the bulb.",
+        "Instantly at the battery side, but with a delay proportional to the length of the wire.",
+        "Only after positive charges reach the negative terminal."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "How fast do individual electrons actually move through the wires of a working circuit?",
+      "options": [
+        "At the speed of light, roughly 300,000 km per second.",
+        "At the speed of sound, roughly 340 metres per second.",
+        "Very slowly, at a speed of just a few millimetres each second.",
+        "They do not move at all; only energy moves through the wire."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "In a series circuit containing three bulbs, one bulb has a broken filament. How can the other two bulbs be made to light up without replacing the broken bulb?",
+      "options": [
+        "Increase the battery voltage to force current through the broken filament.",
+        "Connect a conducting wire across the terminals of the faulty bulb to bypass it.",
+        "Reverse the connections on the battery terminals.",
+        "Add an extra ammeter next to the broken bulb."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Why can an ammeter be added into a series circuit to measure current without significantly altering the existing circuit behavior?",
+      "options": [
+        "It generates its own small voltage to boost the flow of electric charge.",
+        "It measures the current passing through it without affecting the overall current in the circuit.",
+        "It absorbs all extra current so the rest of the circuit stays at a constant level.",
+        "It acts as a resistor, slowing down current before it reaches sensitive components."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "An ammeter placed right after the positive terminal of a battery in a series circuit reads 0.5 A. What will an ammeter placed right before the negative terminal read?",
+      "options": [
+        "0 A, because current is completely used up by components along the way.",
+        "0.25 A, because half of the current is converted into heat and light.",
+        "0.5 A, because current is the same at all points in a series circuit.",
+        "1.0 A, because current doubles as it returns to the battery."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "A series circuit contains one resistor and a battery, carrying a current of 2 A. What happens to the current across the entire circuit if a second identical resistor is added in series?",
+      "options": [
+        "The current decreases everywhere in the circuit, on both sides of the new component.",
+        "The current decreases only after the new resistor, staying at 2 A before it.",
+        "The current increases before the new resistor and decreases after it.",
+        "The current remains 2 A everywhere because battery voltage stays constant."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "How must a voltmeter be connected to measure the voltage across a bulb in a circuit?",
+      "options": [
+        "In series within the main circuit loop, so current flows directly through it.",
+        "Across the terminals of the bulb, connected parallel to the component.",
+        "Attached to only one terminal of the bulb with a single wire.",
+        "In series between the switch and the positive terminal of the battery."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "Why is it difficult to build up a static electric charge on a copper rod by rubbing it with cloth while holding it in your hand?",
+      "options": [
+        "Copper atoms do not contain any electrons to transfer.",
+        "Copper conducts electricity, allowing electric charge to flow away easily.",
+        "Friction cannot produce heat on metal surfaces.",
+        "Copper attracts positive and negative charges equally, neutralizing them instantly."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 38
+    },
+    {
+      "question": "Which statement accurately describes what the voltage of a battery measures?",
+      "options": [
+        "The speed at which energy travels along the outer surface of a wire.",
+        "The total number of electrons stored inside the battery cell casing.",
+        "The strength with which the battery can push electric current around a circuit.",
+        "The amount of electrical resistance existing within the connecting wires."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "What is the primary role of a battery regarding electric charges in a complete series circuit?",
+      "options": [
+        "It creates brand-new electrons and pumps them into the circuit components.",
+        "It pushes existing electric charges (electrons) one way around the complete circuit.",
+        "It consumes positive charges and converts them into light and heat.",
+        "It pulls electrons from both ends simultaneously towards its centre."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Where are electric charges located in an electrical circuit before the switch is closed?",
+      "options": [
+        "Inside the battery only, waiting to be released when switched on.",
+        "In all atoms of the wires and components throughout the circuit.",
+        "In the air surrounding the copper wires and switch contacts.",
+        "Nowhere, because charges are created only when current starts flowing."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How does electric current pass through a functional filament lamp?",
+      "options": [
+        "It enters one connection, passes through the thin filament wire, and exits through another connection.",
+        "It enters both metal connections simultaneously and meets in the middle of the filament.",
+        "It passes around the glass bulb exterior without entering the filament structure.",
+        "It flows into the filament wire from one end and dissolves as heat without leaving."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A simple circuit with a battery, switch, wires, and lamp fails to light when the switch is closed. What is a possible cause?",
+      "options": [
+        "The circuit contains a hidden break or gap in a faulty wire or component.",
+        "The current is moving too quickly to register on the lamp filament.",
+        "The voltage of the battery has doubled, causing charges to stop moving.",
+        "Electrons are trapped inside the switch and cannot exit."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "When drawing a standard circuit diagram, why are straight lines drawn with a ruler used to represent wires?",
+      "options": [
+        "To show that wires must be made of rigid metal rods in real life.",
+        "For clarity, ensuring there are no unintended gaps that would indicate a break in the circuit.",
+        "To indicate that voltage increases along straight sections of wire.",
+        "Because curved lines represent alternating current rather than direct current."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A charged plastic rod attracts small paper scraps without making direct physical contact. What does this demonstrate?",
+      "options": [
+        "Electrostatic forces can only act when objects are touching.",
+        "Electrostatic forces act at a distance across space.",
+        "Electrostatic forces only exist inside conducting metals.",
+        "Electrostatic forces require a complete electrical circuit to operate."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "What happens when a positively charged object is brought near a negatively charged object?",
+      "options": [
+        "They repel each other because both objects carry static charge.",
+        "They exert no force on each other because their charge signs differ.",
+        "They attract each other because opposite charges attract.",
+        "They continuously spin around each other without changing distance."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "What reaction occurs when two negatively charged polythene strips are brought near each other?",
+      "options": [
+        "They attract each other due to shared charge types.",
+        "They repel each other because objects with identical charges repel.",
+        "They neutralize each other instantly without exerting any force.",
+        "One strip becomes positive while the other remains negative."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "During friction charging between two insulating objects, which particles can actually be transferred from one material to the other?",
+      "options": [
+        "Protons, because they reside on the outer edges of atoms.",
+        "Neutrons, because they carry no electric charge and move freely.",
+        "Electrons, depending on the specific materials being rubbed together.",
+        "Entire atomic nuclei, transferred by mechanical force."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 37
     }
   ]
 }

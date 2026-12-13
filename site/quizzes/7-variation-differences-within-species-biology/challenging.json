@@ -1,6 +1,6 @@
 {
   "unitKey": "7Variation (differences within species)Biology",
-  "generatedAt": "2026-12-12T01:42:33.061887+00:00",
+  "generatedAt": "2026-12-13T00:19:06.308161+00:00",
   "questions": [
     {
       "question": "A student monitors a population of snails and groups them based on whether they have a banded shell or an unbanded shell. What type of variation is this, and what is its defining characteristic?",
@@ -1980,6 +1980,226 @@
         "Scars: environment only; Blood group: combination of factors; Body mass: genetic only."
       ],
       "correctAnswerIndex": 0,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "A student records the feather pattern types (striped, spotted, plain) of wild sparrows in a wood. Why is feather pattern classified as discontinuous variation?",
+      "options": [
+        "Because pattern types fall into distinct, separate categories with no intermediate forms.",
+        "Because feather pattern changes smoothly across a numeric range from low to high.",
+        "Because feather pattern is influenced heavily by the sparrow's daily diet.",
+        "Because pattern measurements require a continuous scale like centimeters."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A gardener measures the leaf length of 100 oak trees in a forest. Which statement accurately describes why leaf length shows continuous variation?",
+      "options": [
+        "Leaves only exist in three exact length groups: short, medium, and tall.",
+        "Leaf length can take any numeric value within a range rather than fixed categories.",
+        "Leaf length is determined strictly by a single gene unaffected by light or water.",
+        "Leaf length stays identical for all oak trees grown in the same forest."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Which pair of traits correctly matches a discontinuous feature in plants with a continuous feature in animals?",
+      "options": [
+        "Flower petal color (e.g. red, yellow, white) and horse running speed.",
+        "Plant stem height and dog eye color.",
+        "Tree bark thickness and human ABO blood group.",
+        "Leaf surface area and cat fur pattern presence."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A group of students wants to collect primary data on a discontinuous feature in human classmates. Which method is most appropriate?",
+      "options": [
+        "Measuring each student's arm span using a tape measure to the nearest millimeter.",
+        "Tallying the number of students who can or cannot roll their tongue.",
+        "Recording the exact mass of each student on a digital scale in kilograms.",
+        "Timing how fast each student completes a 50-meter sprint in seconds."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A biologist collects data on the body mass of 200 adult hedgehogs in grams. Which graph type should be used to display this dataset accurately?",
+      "options": [
+        "A bar chart with wide spaces between individual discrete category bars.",
+        "A pie chart showing five arbitrary non-overlapping qualitative labels.",
+        "A histogram where continuous quantitative ranges are grouped into adjacent columns.",
+        "A line graph showing the continuous growth of a single hedgehog over time."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "When plotting stem length data of pea plants on a histogram, why must the columns on the horizontal axis touch each other without gaps?",
+      "options": [
+        "Because the categories represent distinct, unrelated qualitative groups.",
+        "Because continuous data covers a numerical range with no breaks between adjacent intervals.",
+        "Because touching columns indicate that environment has no effect on pea plant stem length.",
+        "Because gaps are reserved only for displaying data collected from animal species."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A histogram of human height shows a bell-shaped curve centered around 165 cm, tapering off at 140 cm and 190 cm. What can be correctly inferred from this graph?",
+      "options": [
+        "Height falls into three separate genetic categories with no values in between.",
+        "Most individuals have heights near the average, with fewer individuals at extreme tall or short values.",
+        "Human height is determined entirely by a single gene with zero environmental influence.",
+        "Every person in the sample will grow to exactly 165 cm by adulthood."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Human skin shade varies across a continuous spectrum. Why does this trait show continuous variation rather than discontinuous variation?",
+      "options": [
+        "It is controlled by a single gene that never interacts with sunlight.",
+        "It is influenced by multiple genes together with environmental exposure to sunlight.",
+        "It is caused entirely by lifestyle choices and has no genetic basis whatsoever.",
+        "It changes randomly every day regardless of genetics or sunlight exposure."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A class gathers data on the blood types (A, B, AB, O) of 30 volunteers. Why is a bar chart with spaces between bars the correct display for this data?",
+      "options": [
+        "Blood types represent distinct, non-numerical categories with no intermediate values.",
+        "Blood types form a continuous range of numbers from smallest to largest.",
+        "The spaces allow room to plot how blood type changes as a person ages.",
+        "Bar charts are only used when data is influenced by both genetics and lifestyle."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "A bar chart displaying earlobe attachment (attached vs unattached) in a population has two tall bars separated by a gap. What does this graph show?",
+      "options": [
+        "Earlobe shape varies continuously, so individuals can have any percentage of attachment.",
+        "The feature is discontinuous, grouping individuals strictly into two distinct categories.",
+        "Environmental factors like diet determine which bar an individual belongs to.",
+        "The average earlobe length increases steadily across the sample population."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Human ABO blood group is an example of discontinuous variation. Which factor is responsible for an individual's blood group?",
+      "options": [
+        "Daily exercise and physical fitness level.",
+        "Nutritional intake and diet during childhood.",
+        "Inherited genetic information only, unaffected by environment.",
+        "Exposure to sunlight and ambient climate conditions."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "When two red foxes reproduce, their offspring are always red foxes rather than arctic foxes or grey wolves. What fundamental biological principle does this demonstrate?",
+      "options": [
+        "Organisms produce offspring of the same kind, maintaining species resemblance.",
+        "Offspring are identical clones of their parents in every physical feature.",
+        "Environmental conditions dictate which species an offspring will become.",
+        "Differences within a species are always larger than differences between species."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Two parent dogs with floppy ears and brown coats have a litter of puppies. The puppies all have floppy ears and brown coats, but slight differences in spot patterns. Why do they resemble their parents and each other?",
+      "options": [
+        "They learned their physical appearance by observing their parents after birth.",
+        "They inherited genetic features from both parents during reproduction.",
+        "They were exposed to identical temperature and light levels while growing.",
+        "They share no genetic material with their parents but eat the same food."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which statement best explains how certain features like eye color are passed from parents to offspring?",
+      "options": [
+        "DNA carrying genetic information is transferred from parents to offspring during reproduction.",
+        "Parents pass physical traits through blood transfusion shortly after birth.",
+        "Offspring absorb environmental nutrients that copy the parent's physical features.",
+        "Proteins in skin cells are directly injected from mother to offspring."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A plant grown in complete darkness turns yellow and stays weak, while its clone grown in sunlight is green and sturdy. What caused this difference?",
+      "options": [
+        "A mutation changed the plant's inherited DNA sequences.",
+        "The organism's environment directly caused changes in its physical features.",
+        "The plant changed its species to adapt to the dark environment.",
+        "Discontinuous genetic traits switched on automatically in the dark."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Except for identical twins, non-identical twin siblings born to the same parents look similar but not identical. Why does this variation exist?",
+      "options": [
+        "Each sibling inherits a unique combination of genetic information from the parents.",
+        "One sibling inherits DNA while the other sibling inherits no DNA.",
+        "Environment is the sole factor determining all physical features in humans.",
+        "Offspring from the same parents never share any common genetic traits."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Comparing a domestic cat, a lion, and a tiger, a biologist notes that all cats differ from each other, but the difference between a domestic cat and a lion is far greater than between two domestic cats. Why is this true?",
+      "options": [
+        "Differences within a species are always greater than differences between species.",
+        "Differences between distinct species are greater than differences within the same species.",
+        "Domestic cats belong to the same species as lions and tigers.",
+        "Variation within a species only occurs in laboratory settings."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "In a flock of sheep, some individuals have thicker wool, longer legs, or slightly different head shapes. What term describes these differences between individuals of the same species?",
+      "options": [
+        "Speciation",
+        "Variation",
+        "Inheritance",
+        "Classification"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A dog loses part of its ear in an accident with a fence. Which statement correctly categorizes this feature?",
+      "options": [
+        "It is a continuous genetic feature that will be passed on to its puppies.",
+        "It is variation caused only by the environment and cannot be inherited.",
+        "It is a discontinuous genetic trait determined by nuclear DNA.",
+        "It is variation caused equally by genetic inheritance and lifestyle."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A student's adult height and overall athletic performance depend on their parents' physical characteristics as well as their own diet and training. How is this type of variation classified?",
+      "options": [
+        "Variation caused only by inherited genetic factors with zero environmental influence.",
+        "Variation caused only by environmental factors with zero genetic influence.",
+        "Variation resulting from a combination of genetic and environmental/lifestyle factors.",
+        "Discontinuous variation that changes instantly based on single decisions."
+      ],
+      "correctAnswerIndex": 2,
       "learningPointIndex": 21
     }
   ]
