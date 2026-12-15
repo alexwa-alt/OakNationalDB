@@ -1,6 +1,6 @@
 {
   "unitKey": "9Series circuitsPhysics",
-  "generatedAt": "2026-12-13T23:57:56.241664+00:00",
+  "generatedAt": "2026-12-15T05:35:34.022753+00:00",
   "questions": [
     {
       "question": "A scientist compares two different series circuits. Circuit A uses a 9V battery and Circuit B uses a 1.5V battery. Both circuits are otherwise identical. Why does Circuit A have a larger current flowing through it?",
@@ -1541,6 +1541,226 @@
       ],
       "correctAnswerIndex": 0,
       "learningPointIndex": 6
+    },
+    {
+      "question": "A circuit contains a 9 V battery connected in series with three identical lamp bulbs. What is the voltage across each lamp bulb?",
+      "options": [
+        "9 V",
+        "3 V",
+        "27 V",
+        "0 V"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Four 1.5 V electrical cells are connected in series facing the same direction to form a battery. What total voltage does this battery supply to a circuit?",
+      "options": [
+        "1.5 V",
+        "3.0 V",
+        "6.0 V",
+        "0 V"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A switch is located several metres away from a bulb in a single series circuit. What happens to the electrons near the bulb immediately when the switch is closed?",
+      "options": [
+        "They wait for electrons from the switch to reach them.",
+        "They start moving at the same time as electrons near the switch.",
+        "They move backwards towards the switch first.",
+        "They start moving only after a delay of several seconds."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which statement correctly describes the movement of individual electrons in a simple direct current circuit?",
+      "options": [
+        "Individual electrons zip around at nearly the speed of light.",
+        "Individual electrons remain stationary while energy moves.",
+        "Individual electrons drift slowly at a speed of just a few millimetres each second.",
+        "Individual electrons vibrate without moving around the circuit."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "In a series circuit containing three bulbs, one bulb has a broken filament, causing all bulbs to turn off. How can a student get the remaining two bulbs to light up?",
+      "options": [
+        "Connect a wire across the terminals of the faulty bulb to bypass it.",
+        "Add another cell in series to push electricity through.",
+        "Reverse the battery connections.",
+        "Move the faulty bulb closer to the positive terminal."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Why is an ammeter designed to measure current without altering the circuit's overall performance?",
+      "options": [
+        "It supplies its own extra voltage.",
+        "It measures current passing through it without affecting the current in the circuit.",
+        "It redirects current around itself.",
+        "It converts electric current into static charge."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "A student measures a current of 0.5 A immediately after the positive terminal of a battery in a series circuit. What current will an ammeter measure immediately before the negative terminal?",
+      "options": [
+        "0.25 A",
+        "1.0 A",
+        "0.0 A",
+        "0.5 A"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "A series circuit consists of a cell and one lamp. If a second identical lamp is added in series, what happens to the current between the cell and the original lamp?",
+      "options": [
+        "The current decreases everywhere, on both sides of the new component.",
+        "The current increases because more components pull current.",
+        "The current stays the same before the lamp but drops after it.",
+        "The current drops to zero between the two lamps."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "How must a voltmeter be connected to measure the voltage across a bulb in an electric circuit?",
+      "options": [
+        "In series, directly between the battery and the bulb.",
+        "Across the terminals of the bulb.",
+        "In series, immediately after the bulb.",
+        "In place of the switch in the main loop."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "Two negatively charged plastic rods are brought close to each other while suspended freely. What will be observed?",
+      "options": [
+        "They attract each other.",
+        "They push away from each other because like charges repel.",
+        "They neutralize each other.",
+        "They rotate until one becomes positive."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "Why is it difficult to build up a static electric charge on a copper rod held in a human hand by rubbing it with a cloth?",
+      "options": [
+        "Copper contains no electric charges inside its atoms.",
+        "Friction destroys electric charges on copper.",
+        "Electric charge flows through the copper and hand, preventing charge build-up.",
+        "Copper absorbs moisture from the air to cancel charges."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 38
+    },
+    {
+      "question": "What does the voltage rating of a battery represent?",
+      "options": [
+        "The strength of the push it can provide to drive electric charge around a circuit.",
+        "The total number of electrons stored inside the battery.",
+        "The speed of individual electrons in the wires.",
+        "The electric resistance of the battery."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Before a switch in a circuit is closed, which statement accurately describes the electric charges in the connecting wires?",
+      "options": [
+        "There are no electric charges until supplied by the battery.",
+        "Electric charges are already present inside all atoms of the wires.",
+        "Electric charges exist only at the battery terminals.",
+        "Electric charges are created by closing the switch."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "For a filament bulb to light up, what path must electric current take through it?",
+      "options": [
+        "In through both contacts, meeting inside the bulb.",
+        "Around the outer glass cover without entering the metal contact.",
+        "In through one connection, through the filament, and out through another connection.",
+        "From the filament directly into the surrounding air."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A switch in a circuit is closed, but the bulb does not light up. What is the most likely cause?",
+      "options": [
+        "The current ran out halfway around the circuit.",
+        "There is a gap or hidden break in a wire or component.",
+        "The battery pushes electrons in both directions simultaneously.",
+        "Voltage accumulated entirely at the switch."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "What is the correct procedure for building a physical circuit based on a circuit diagram?",
+      "options": [
+        "Start at any point and build systematically in one continuous direction.",
+        "Connect all components randomly and add the battery last.",
+        "Connect all positive terminals together first.",
+        "Build from both sides of the battery until they meet."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Which standard must be followed when drawing connecting wires in a circuit diagram?",
+      "options": [
+        "Curved freehand lines showing flexible wires.",
+        "Dotted lines showing electron movement.",
+        "Straight lines drawn with a ruler with no gaps.",
+        "Double parallel lines showing positive and negative paths."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A charged balloon is brought near small uncharged pieces of paper on a table, causing them to jump upward. Why does this occur?",
+      "options": [
+        "The balloon creates a magnetic field.",
+        "Air currents push the paper.",
+        "The static charge exerts an electrostatic force at a distance.",
+        "The balloon heats the paper."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "Which particles in atoms carry a negative electric charge and move through circuit wires?",
+      "options": [
+        "Protons",
+        "Neutrons",
+        "Electrons",
+        "Positrons"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 36
+    },
+    {
+      "question": "When a polythene rod is rubbed with a dry cloth, it becomes negatively charged. What transfer takes place?",
+      "options": [
+        "Protons were transferred from rod to cloth.",
+        "Electrons were transferred from cloth to rod.",
+        "Positive charges were created on the rod.",
+        "Electrons were destroyed on the cloth."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 37
     }
   ]
 }

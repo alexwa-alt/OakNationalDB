@@ -1,6 +1,6 @@
 {
   "unitKey": "11Fuels and energeticsChemistry",
-  "generatedAt": "2026-09-26T13:15:23.285233+00:00",
+  "generatedAt": "2026-12-15T05:49:25.281983+00:00",
   "questions": [
     {
       "question": "A student burns a small piece of ethanol under a copper can of water. Which statement best describes how energy is transferred to the water?",
@@ -881,6 +881,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 20
+    },
+    {
+      "question": "When a spirit burner containing ethanol is lit under a beaker of water, what primary pathway of energy transfer occurs?",
+      "options": [
+        "Energy is stored as thermal energy in the fuel as it burns.",
+        "Energy is transferred from the burning fuel to the surroundings by heating.",
+        "Energy is transferred from the surroundings into the fuel by heating.",
+        "Energy is transferred from the water to the fuel by radiation."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A student heats 20 cm3 of water using ethanol and then another 20 cm3 using paraffin under identical conditions. Why is this experiment designed around heating water?",
+      "options": [
+        "Water chemically reacts with the fuel to measure how much gas is given off.",
+        "Heating water completely prevents any energy losses to the surrounding air.",
+        "Heating a fixed volume of water allows the relative amounts of energy transferred by different fuels to be compared.",
+        "Water changes color depending on how much energy the fuel contains."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "In an investigation comparing the energy released by two different liquid fuels, why must the mass of each fuel burned be kept equal?",
+      "options": [
+        "To ensure the temperature rise per gram of fuel can be fairly compared between the fuels.",
+        "Because different masses of fuel always burn at exactly the same speed.",
+        "To ensure the water absorbs all light energy emitted by the flame.",
+        "Because burning larger masses of fuel changes the chemical formula of the products."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "To fairly compare the energy transferred by two different alcohol fuels using water in a boiling tube, which set of water conditions must be kept constant at the start of each test?",
+      "options": [
+        "The mass of the boiling tube and the boiling point of the fuel.",
+        "The volume and initial temperature of the water.",
+        "The density of the water and the color of the spirit burner.",
+        "The volume of water and the mass of fuel left unburned."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A student plots a temperature-time graph for liquid stearic acid as it cools down to room temperature. What feature on the cooling curve indicates that a state change is taking place?",
+      "options": [
+        "A steep downward slope showing rapid temperature drop.",
+        "A continuous upward curve as energy is absorbed.",
+        "A sudden vertical spike in temperature.",
+        "A horizontal flat section (plateau) where temperature remains constant."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "As a warm liquid cools down, it transfers energy into its surroundings by heating. During this cooling process, what state changes might occur?",
+      "options": [
+        "Melting or boiling.",
+        "Evaporating or subliming.",
+        "Condensing or freezing.",
+        "Melting or condensing."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "When hot liquid wax cools down in a room at 20°C, a thermometer placed in the wax registers a decreasing temperature reading before it solidifies. What does this temperature decrease indicate?",
+      "options": [
+        "Energy is being released from the substance to its surroundings.",
+        "Energy is being absorbed by the substance from its surroundings.",
+        "The total chemical potential energy of the wax is increasing.",
+        "Heat is entering the wax from the thermometer."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Why are line graphs particularly useful when analyzing temperature changes over time during an investigation into fuel combustion?",
+      "options": [
+        "They automatically calculate the exact energy lost to the surroundings.",
+        "They provide a visual representation of data that makes it easier to spot trends and patterns.",
+        "They eliminate the need to control variables during the experiment.",
+        "They prove that experimental measurements contain zero error."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "When citric acid solution is mixed with sodium hydrogencarbonate solution in a beaker, the temperature of the mixture decreases. In contrast, when magnesium is added to hydrochloric acid, the temperature increases. How is the magnesium reaction classified?",
+      "options": [
+        "Endothermic, because it causes an increase in the temperature of the surroundings.",
+        "Exothermic, because it causes a decrease in the temperature of the surroundings.",
+        "Exothermic, because it causes an increase in the temperature of the surroundings.",
+        "Endothermic, because it transfers energy to the reactants."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "A reaction mixture in a test tube experiences a drop in temperature from 22°C to 15°C. What type of reaction has occurred and why?",
+      "options": [
+        "An endothermic reaction, because energy was absorbed from the surroundings causing their temperature to decrease.",
+        "An exothermic reaction, because energy was transferred to the surroundings causing their temperature to decrease.",
+        "An endothermic reaction, because energy was transferred from the products to the surroundings.",
+        "An exothermic reaction, because energy was absorbed into the surroundings."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which statement accurately describes the energy transfer that occurs during an exothermic chemical reaction?",
+      "options": [
+        "Energy is transferred from the surroundings into the chemical reactants.",
+        "Energy is created inside the products without any net transfer.",
+        "Energy is transferred from the chemical reactants to the surroundings.",
+        "Energy is transferred from the surroundings into the products only."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "During an endothermic chemical reaction, how is energy transferred between the system and its surroundings?",
+      "options": [
+        "Energy is transferred from the reactants to the surroundings.",
+        "Energy is transferred from the surroundings to the products.",
+        "Energy is transferred from the products into the surroundings as heat.",
+        "No energy transfer occurs between the chemical system and its surroundings."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "When ice melts into liquid water upon continuous heating, what role does the energy transfer play?",
+      "options": [
+        "Heating transfers energy into the substance, enabling it to change state from solid to liquid.",
+        "Heating transfers energy out of the substance, causing its particles to lock into place.",
+        "Heating destroys the mass of the substance, turning it into gas.",
+        "Heating keeps the temperature rising rapidly during the entire state change."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Why are process steps like melting ice, evaporating alcohol, and boiling water classified as endothermic processes?",
+      "options": [
+        "They release thermal energy into the surroundings as they occur.",
+        "They cause the temperature of the immediate surroundings to increase significantly.",
+        "They require an input of energy transferred into the substance from the surroundings.",
+        "They transfer energy from the substance out into the air."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Why are condensing steam into liquid water and freezing liquid water into ice described as exothermic processes?",
+      "options": [
+        "Energy is absorbed from the surroundings to form stronger chemical bonds.",
+        "Energy is released to the surroundings as the substance changes state.",
+        "The substance absorbs thermal energy from the air around it.",
+        "The temperature of the substance stays higher than its surroundings throughout."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which statement correctly reflects the current major sources of electricity generation in the UK?",
+      "options": [
+        "Over half of UK electricity is generated exclusively by burning coal.",
+        "UK electricity relies entirely on non-renewable fossil fuels with zero input from wind.",
+        "Solar energy alone produces more than 90% of all UK electricity.",
+        "Over half of the electricity in the UK is generated from the Sun, wind, and falling water."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Regarding fossil fuel usage in UK power stations, which statement is true?",
+      "options": [
+        "Natural gas and oil are fossil fuels used in power stations, whereas coal is no longer used.",
+        "Coal remains the primary fossil fuel used in all UK power stations.",
+        "Natural gas is a renewable fuel that has replaced oil and coal completely.",
+        "Neither natural gas nor oil can be burned to produce steam in power stations."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Which group of fuels all release greenhouse gases and pollutants when burned?",
+      "options": [
+        "Solar, wind, falling water, and geothermal.",
+        "Natural gas, oil, waste, and wood.",
+        "Hydrogen gas, pure water, wind, and solar.",
+        "Nuclear fuel, falling water, wind, and wood."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Why are energy resources like solar, wind, and hydroelectric considered renewable?",
+      "options": [
+        "They produce no energy loss when converted to electricity.",
+        "They can only be used once before needing to be remanufactured.",
+        "They are replenished more quickly than they are used up, so they will not run out.",
+        "They are stored inside fossilized organic matter deep underground."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "How do solar panels generate electricity differently from conventional power stations?",
+      "options": [
+        "Solar panels use high-pressure steam to spin micro-turbines.",
+        "Solar panels produce electricity directly without using electric generators.",
+        "Solar panels burn light rays to turn coils of wire inside a magnetic field.",
+        "Solar panels require generators driven by falling water."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
     }
   ]
 }

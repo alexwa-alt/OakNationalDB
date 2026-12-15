@@ -1,0 +1,226 @@
+{
+  "unitKey": "12Making imagesPhysics",
+  "generatedAt": "2026-12-15T05:50:53.166372+00:00",
+  "questions": [
+    {
+      "question": "What basic structure forms a simple pinhole camera?",
+      "options": [
+        "An open glass cylinder with a lens at the front",
+        "An empty, closed box with a tiny hole at the front and a screen at the back",
+        "A sealed metal tube with a mirror at both ends",
+        "A solid plastic block with a curved screen in the middle"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "How does light travel from a light source through a pinhole camera to form an image?",
+      "options": [
+        "In curved waves around the edges of the hole",
+        "In straight lines from the light source, through the pinhole, to the screen",
+        "By bouncing back and forth inside the box before hitting the screen",
+        "By bending away from the centre of the pinhole in all directions"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "What happens to the image in a pinhole camera if you poke additional pinholes in the front face?",
+      "options": [
+        "The image becomes completely sharp and clear",
+        "The image turns upright instead of inverted",
+        "Multiple images are formed on the screen",
+        "The image turns completely black"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "What effect does enlarging the pinhole of a pinhole camera have on the image?",
+      "options": [
+        "It makes the image sharper and dimmer",
+        "It makes the image brighter but blurred",
+        "It flips the image so it is upright and sharp",
+        "It makes the image smaller and darker"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "What is the term for the point where light rays meet after being refracted towards each other by a convex lens?",
+      "options": [
+        "Normal",
+        "Focus",
+        "Spectrum",
+        "Dispersion point"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How does a converging (convex) lens bend light rays passing through different parts of it?",
+      "options": [
+        "It refracts light more near the centre than at the edges",
+        "It refracts light more at the edges than near the centre",
+        "It refracts all light rays by the exact same angle across its surface",
+        "It only refracts light at the exact centre point of the lens"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which statement correctly describes the reflection of an object in a plane mirror?",
+      "options": [
+        "It is smaller than the object and closer to the mirror",
+        "It is upside down and twice as far behind the mirror",
+        "It is the same size, upright, and the same distance behind the mirror",
+        "It is larger than the object and located on the front surface of the mirror"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "What type of appearance change occurs to an object facing a plane mirror?",
+      "options": [
+        "It appears inverted top-to-bottom",
+        "It appears laterally inverted",
+        "It appears rotated by 180 degrees",
+        "It appears magnified and shifted downwards"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Why are reflections in a plane mirror described as virtual images?",
+      "options": [
+        "They can be projected directly onto a paper screen placed behind the mirror",
+        "They are created by light rays physically meeting behind the mirror surface",
+        "They appear where light rays seem to have come from, not where they actually come from",
+        "They are formed because light rays pass straight through the mirror reflection layer"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "How are virtual light rays represented in ray diagrams?",
+      "options": [
+        "As thick solid lines",
+        "As dashed lines",
+        "As wavy lines",
+        "As dotted red arrows"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which specialized cells in the human eye are responsible for detecting colour?",
+      "options": [
+        "Rod cells",
+        "Cone cells sensitive to red, green, and blue light",
+        "Optic nerve cells sensitive to white light",
+        "Pupil cells that expand and contract"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Why does a white object appear red when illuminated only by red light?",
+      "options": [
+        "It absorbs red light and emits its own white light",
+        "It reflects all colours, so it reflects the red light falling on it",
+        "It converts red light into green and blue light inside the material",
+        "It scatters all red light away before it reaches the eye"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "What happens to the colours of light that an object does not reflect?",
+      "options": [
+        "They are refracted around the object",
+        "They are absorbed by the object",
+        "They are converted into white light",
+        "They pass through the object without changing"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What colour will a green object appear when viewed under pure red light?",
+      "options": [
+        "Green",
+        "Red",
+        "Yellow",
+        "Black"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "What is refraction?",
+      "options": [
+        "The bouncing of light off a shiny surface back into the same medium",
+        "The absorption of light by a dark opaque material",
+        "The change in direction of light when it moves into a new medium at an angle to the normal",
+        "The splitting of white light into primary colours inside a mirror"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What happens to a light ray when it enters a transparent block from air at an angle to the normal?",
+      "options": [
+        "It turns away from the normal",
+        "It turns towards the normal",
+        "It travels along the surface of the block",
+        "It reflects back completely into the air"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "What path does a light ray take after entering and leaving a glass block with parallel sides?",
+      "options": [
+        "It continues in its original direction, but displaced to the side",
+        "It bends permanently 90 degrees away from its original path",
+        "It focuses to a sharp point inside the glass block",
+        "It reverses direction and travels straight back into the air"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "What is produced when equal amounts of all three primary colours of light (red, green, and blue) are mixed?",
+      "options": [
+        "Black light",
+        "White light",
+        "Yellow light",
+        "Magenta light"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "How do display screens produce a wide range of different colours?",
+      "options": [
+        "By physically painting tiny coloured dots using liquid dyes",
+        "By filtering a single white beam of light using microscopic glass prisms",
+        "By varying the brightness of tiny red, green, and blue light pixels",
+        "By using tiny mirrors that reflect room light at different angles"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "What object can be used to split sunlight into a visible light spectrum?",
+      "options": [
+        "A plane mirror",
+        "A concave metal sheet",
+        "A transparent triangular prism",
+        "A black opaque card"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 31
+    }
+  ]
+}

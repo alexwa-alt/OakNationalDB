@@ -1,6 +1,6 @@
 {
   "unitKey": "10Reproduction in humansBiology",
-  "generatedAt": "2026-08-15T08:51:22.174693+00:00",
+  "generatedAt": "2026-12-15T05:42:49.173645+00:00",
   "questions": [
     {
       "question": "How do human gametes (sperm and egg cells) differ fundamentally from other body cells, such as skin or muscle cells?",
@@ -661,6 +661,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 1
+    },
+    {
+      "question": "A researcher is studying human sex cells under a microscope. Which pair of terms correctly identifies these cells and their general scientific name?",
+      "options": [
+        "Sperm and egg cells, which are known as gametes",
+        "Sperm and zygote cells, which are known as embryos",
+        "Ovaries and testes cells, which are known as hormones",
+        "Red and white cells, which are known as tissues"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Where in the female reproductive system does fertilisation typically occur, and what is the immediate single cell produced by this event?",
+      "options": [
+        "In the ovary, forming an embryo",
+        "In the uterus, forming a foetus",
+        "In the fallopian tubes, forming a zygote",
+        "In the vagina, forming a gamete"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "If a human muscle cell contains 46 chromosomes (a full set of genetic material), how many chromosomes would you expect to find in a normal human sperm cell and a newly formed zygote?",
+      "options": [
+        "46 in the sperm cell and 46 in the zygote",
+        "23 in the sperm cell and 46 in the zygote",
+        "23 in the sperm cell and 23 in the zygote",
+        "46 in the sperm cell and 92 in the zygote"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Which sequence correctly shows the developmental stages following fertilisation in human reproduction?",
+      "options": [
+        "Gamete -> Foetus -> Embryo -> Zygote",
+        "Zygote -> Embryo -> Foetus -> Baby",
+        "Embryo -> Zygote -> Foetus -> Baby",
+        "Foetus -> Zygote -> Embryo -> Gamete"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A medical professional is calculating the expected timing for a full-term pregnancy. Approximately how long is the human gestation period under normal circumstances?",
+      "options": [
+        "28 weeks",
+        "32 weeks",
+        "40 weeks",
+        "52 weeks"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "What is the primary protective role of the fluid-filled structure surrounding the developing foetus in the uterus?",
+      "options": [
+        "The amniotic sac filled with amniotic fluid protects the foetus from physical impacts",
+        "The placenta filled with blood provides structural support to keep the foetus rigid",
+        "The fallopian tube provides digestive enzymes to nourish the outer skin of the foetus",
+        "The umbilical cord provides physical shielding against oxygen loss"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How does the developing foetus receive essential nutrients and eliminate metabolic waste products while inside the mother's uterus?",
+      "options": [
+        "Nutrients and waste exchange directly through the amniotic fluid swallowing system",
+        "The mother provides nutrients and removes waste products through the placenta",
+        "The foetus digests food in its own stomach and excretes waste into the uterus",
+        "Nutrients pass directly through the walls of the fallopian tubes"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "During the process of childbirth, which structural changes must occur to allow the baby to pass safely out of the mother's body?",
+      "options": [
+        "The fallopian tubes dilate and the ovaries contract",
+        "The vagina closes while the amniotic sac contracts forcefully",
+        "The cervix opens and the uterus wall contracts to push the baby through the vagina",
+        "The placenta contracts to pull the baby out through the cervix"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which of the following is classified as a short-term consequence for a developing baby if harmful chemical substances pass through the placenta during pregnancy?",
+      "options": [
+        "Low birth weight or premature birth",
+        "Foetal alcohol spectrum disorder",
+        "Long-term addiction later in adult life",
+        "Permanent genetic alterations in future generations"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Exposure to alcohol during pregnancy can pass across the placenta and cause long-term health complications for the child. Which of the following is a long-term consequence?",
+      "options": [
+        "Immediate low birth weight only",
+        "Foetal alcohol spectrum disorder",
+        "Premature delivery within 20 weeks",
+        "Temporary reduction in amniotic fluid volume"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which organs in the male reproductive system are responsible for both manufacturing and storing sperm cells?",
+      "options": [
+        "The glands",
+        "The testes",
+        "The sperm ducts",
+        "The penis"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How does the presence and release of female egg cells differ fundamentally from how male sperm cells are produced?",
+      "options": [
+        "Females produce new egg cells constantly throughout life, whereas males are born with all their sperm",
+        "Females are born with all their eggs inside their ovaries and release one per month, whereas males continuously make sperm",
+        "Females store all their eggs in the fallopian tubes and release them daily",
+        "Females make new eggs only during puberty, while males stop producing sperm at puberty"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "In addition to producing sex cells, what critical role do both the testes and the ovaries perform in the human body?",
+      "options": [
+        "They store urine for excretion",
+        "They make hormones that regulate development and reproduction",
+        "They filter waste products from the bloodstream",
+        "They produce amniotic fluid for pregnancy"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Comparing human and plant life cycles, which stage of plant reproduction serves a comparable role to producing a baby in human reproduction?",
+      "options": [
+        "Producing a flower stem that absorbs nutrients",
+        "Producing a seed that grows into a new plant",
+        "Producing leaves that perform photosynthesis",
+        "Shedding petals to store water"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "What triggers the physical and physiological changes seen in both males and females during puberty?",
+      "options": [
+        "An increase in the volume of blood circulating in the limbs",
+        "The release and action of sex hormones in the body",
+        "The sudden breakdown of the amniotic sac",
+        "A rapid decrease in digestive enzyme production"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "Why do children resemble both of their biological parents rather than being an exact clone of just one parent?",
+      "options": [
+        "They inherit features because genetic material (DNA) is passed from both parents during fertilisation",
+        "They learn physical traits by observing both parents after birth",
+        "They absorb physical characteristics through the mother's placenta during growth",
+        "They receive full sets of intact chromosomes exclusively from the father"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "What is the primary biological function of genetic material (DNA) inside human cells?",
+      "options": [
+        "It acts as an energy storage molecule similar to fat",
+        "It contains the instructions for building our body and its features",
+        "It protects the foetus from mechanical shocks in the uterus",
+        "It breaks down uterine lining during menstruation"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "What is the average duration of the human female menstrual cycle?",
+      "options": [
+        "7 days",
+        "14 days",
+        "28 days",
+        "40 weeks"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "What specific event occurs during ovulation in the female reproductive cycle?",
+      "options": [
+        "An egg cell is released from an ovary",
+        "The uterine lining breaks down and leaves the body",
+        "A zygote attaches to the placenta",
+        "Sperm cells are stored in the fallopian tubes"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "In the female menstrual cycle, what happens during menstruation if an egg cell is not fertilised?",
+      "options": [
+        "The egg cell immediately develops into an embryo",
+        "The uterus lining breaks down and leaves the body",
+        "The amniotic sac forms inside the ovaries",
+        "The ovaries stop producing hormones permanently"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 36
     }
   ]
 }
