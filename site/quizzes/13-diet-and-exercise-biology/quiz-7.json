@@ -1,0 +1,226 @@
+{
+  "unitKey": "13Diet and exerciseBiology",
+  "generatedAt": "2026-12-16T03:53:26.115655+00:00",
+  "questions": [
+    {
+      "question": "Which of the following lists represents the main food groups required for a healthy body?",
+      "options": [
+        "Protein, carbohydrate, lipids/fats, water, minerals, vitamins and fibre",
+        "Enzymes, red blood cells, plasma, water and glucose",
+        "Glucose, oxygen, carbon dioxide, water and amino acids",
+        "Starch, glycogen, insulin, bile and digestive juice"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Why is consuming a balanced diet essential for the human body?",
+      "options": [
+        "It prevents the body from ever needing exercise",
+        "It is needed to maintain good health",
+        "It stops the heart rate from changing",
+        "It eliminates the need for cellular respiration"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "How can the amount of energy provided by different food samples be investigated in a school laboratory?",
+      "options": [
+        "By dissolving them in cold water",
+        "By burning them and comparing energy release",
+        "By freezing them and measuring mass loss",
+        "By crushing them with a pestle and mortar"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Which formula is used to calculate the energy provided by a food sample in Joules (J) when burning it to heat water?",
+      "options": [
+        "Energy (J) = mass of water (g) × rise in temperature (°C) × 4.2",
+        "Energy (J) = mass of water (g) + rise in temperature (°C) + 4.2",
+        "Energy (J) = mass of water (g) ÷ rise in temperature (°C)",
+        "Energy (J) = mass of food (g) × rise in temperature (°C) ÷ 100"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Besides providing energy, how is food used by the human body?",
+      "options": [
+        "As a source of building materials to make biomass for growth and repair",
+        "To produce oxygen in the blood",
+        "To absorb light for photosynthesis",
+        "To prevent all chemical reactions from occurring"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "What is the primary role of food components used in cellular respiration?",
+      "options": [
+        "To provide fuel to release energy for life processes",
+        "To act as a structural barrier on the skin",
+        "To lower the temperature of internal organs",
+        "To decrease breathing rate during activity"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Where can you find details about nutrient contents and recommended daily amounts for a packaged food item?",
+      "options": [
+        "On the food label",
+        "On the store receipt",
+        "Inside the plastic wrapper",
+        "In a medical dictionary"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Which two units are commonly used to compare the energy content of food?",
+      "options": [
+        "Kilojoules or calories",
+        "Meters or kilometers",
+        "Grams or kilograms",
+        "Volts or watts"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which two measurements are required to calculate a person's Body Mass Index (BMI)?",
+      "options": [
+        "Height and body mass",
+        "Age and waist size",
+        "Heart rate and height",
+        "Body mass and pulse rate"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What health condition can develop if a person regularly consumes too much food, causing their BMI to become too high?",
+      "options": [
+        "Obesity",
+        "Anemia",
+        "Rickets",
+        "Starvation"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Obesity increases an individual's risk of developing which serious medical condition?",
+      "options": [
+        "Heart disease",
+        "Malaria",
+        "Asthma",
+        "Scurvy"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "What can occur if a person consistently consumes far too little food over a long period?",
+      "options": [
+        "BMI becomes too low, leading to starvation",
+        "BMI becomes too high, leading to obesity",
+        "BMI stays completely unaffected",
+        "Breathing rate drops permanently to zero"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "What is the term for a disease caused specifically by a lack of a particular nutrient in the diet?",
+      "options": [
+        "Deficiency disease",
+        "Infectious disease",
+        "Genetic disorder",
+        "Contagious illness"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "What does the term 'recovery time' refer to after physical exercise?",
+      "options": [
+        "The time taken for heart rate to return to resting rate",
+        "The total time spent doing exercise",
+        "The time it takes to start sweating",
+        "The time needed to fall asleep"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "In what unit is heart rate measured when taking a pulse?",
+      "options": [
+        "Beats per minute (bpm)",
+        "Joules per second (J/s)",
+        "Meters per second (m/s)",
+        "Grams per liter (g/L)"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "How does a person's level of physical fitness affect their recovery time after exercise?",
+      "options": [
+        "Fitter people have a shorter recovery time",
+        "Fitter people have a longer recovery time",
+        "Fitness level has no effect on recovery time",
+        "Fitter people do not have a resting heart rate"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "When investigating the effect of exercise on heart rate, which variables should be controlled?",
+      "options": [
+        "The person exercising and the length of time spent exercising",
+        "The heart rate and breathing rate measured",
+        "The type of graph used to present results",
+        "The time of day the results are published"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "On a bar chart showing the effect of different amounts of exercise on heart rate, where is the dependent variable placed?",
+      "options": [
+        "On the y-axis",
+        "On the x-axis",
+        "In the title only",
+        "Under the chart legend"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "What are the overall effects of regular physical exercise on a person?",
+      "options": [
+        "It is beneficial for both physical and mental health",
+        "It improves physical health but harms mental health",
+        "It benefits mental health but damages physical health",
+        "It has no effect on health"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "Why do breathing rate and heart rate increase during physical exercise?",
+      "options": [
+        "Cells need more oxygen for cellular respiration",
+        "Cells need to stop cellular respiration",
+        "The body needs to reduce blood circulation",
+        "Muscles need to store carbon dioxide"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 36
+    }
+  ]
+}

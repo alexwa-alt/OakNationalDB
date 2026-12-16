@@ -1,6 +1,6 @@
 {
   "unitKey": "11Fuels and energeticsChemistry",
-  "generatedAt": "2026-12-15T05:49:25.281983+00:00",
+  "generatedAt": "2026-12-16T03:51:20.380362+00:00",
   "questions": [
     {
       "question": "A student burns a small piece of ethanol under a copper can of water. Which statement best describes how energy is transferred to the water?",
@@ -1101,6 +1101,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 24
+    },
+    {
+      "question": "When ethanol burns in a spirit burner placed underneath a beaker of water, what primary energy transfer mechanism occurs between the burning fuel and the surroundings?",
+      "options": [
+        "Energy is transferred by light to increase the potential energy of the water molecules.",
+        "Energy is transferred by heating from the reacting fuel to its immediate surroundings.",
+        "Energy is transferred by electric current directly from the chemical bonds of the fuel.",
+        "Energy is transferred by sound waves which compress the water molecules."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A student compares two liquid fuels by burning them under a boiling tube containing water. Which measurement directly allows them to compare the energy transferred by each fuel?",
+      "options": [
+        "The volume of fuel remaining in the burner after exactly 5 minutes.",
+        "The height of the flame produced by each burner during combustion.",
+        "The temperature rise of the water in the boiling tube.",
+        "The mass of water that evaporated during the heating process."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "In an experiment to compare the energy released by different solid fuels, why is it essential to burn the exact same mass of each fuel sample?",
+      "options": [
+        "So that the duration of the flame is identical for all samples regardless of fuel type.",
+        "To ensure that any difference in temperature rise is due to the fuel type rather than the amount burned.",
+        "To prevent the glass of the boiling tube from cracking under unequal thermal expansion.",
+        "To make sure that the products of combustion have identical chemical compositions."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A student wants a fair comparison between ethanol and propanol when heating water. Alongside using the same mass of fuel, which control variables regarding the water must be kept constant?",
+      "options": [
+        "The initial temperature and the volume of water in the boiling tube.",
+        "The final temperature of the water and the depth of the thermometer.",
+        "The total mass of the spirit burner and the initial water volume.",
+        "The boiling point of the water and the room temperature."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "When analyzing a cooling curve graph of a pure liquid substance over time, how can a student identify the precise moment a state change is occurring?",
+      "options": [
+        "The graph shows a steep upward slope indicating rapid energy absorption.",
+        "The line becomes completely vertical as heat loss accelerates.",
+        "The curve flattens out into a horizontal plateau while temperature stays constant.",
+        "The line shows rapid temperature fluctuations due to thermal expansion."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "As hot gaseous water vapor inside a sealed container cools down and turns into liquid water, what processes are taking place energetically and physically?",
+      "options": [
+        "The substance absorbs energy from the surroundings and melts.",
+        "The substance transfers energy to the surroundings by heating and condenses.",
+        "The substance stores thermal energy internally without transferring heat.",
+        "The substance transfers energy to the surroundings by light and boils."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A beaker of warm liquid wax is left on a bench. How is the energy transfer to the surroundings observed as the wax cools down to room temperature?",
+      "options": [
+        "An increase in the mass of the liquid wax.",
+        "A decrease in the measured temperature of the wax.",
+        "An increase in the density of surrounding air with no heat transfer.",
+        "A steady rise in the boiling point of the wax."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Why are line graphs particularly useful when investigating how the temperature of water changes over time as a fuel burns beneath it?",
+      "options": [
+        "They calculate the exact cost of the fuel used in the experiment automatically.",
+        "They visually display data, making it easier to analyze trends and patterns in temperature change.",
+        "They eliminate all experimental errors and uncertainties in temperature readings.",
+        "They allow direct measurement of microscopic atomic vibrations without instruments."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "During a reaction between hydrochloric acid and sodium hydroxide solution in a container, a thermometer shows a temperature increase from 20 °C to 28 °C. What type of reaction occurred and why?",
+      "options": [
+        "An endothermic reaction because energy was taken in by the surroundings.",
+        "An exothermic reaction because energy was transferred to the surroundings, raising their temperature.",
+        "An endothermic reaction because the temperature of the surroundings went up.",
+        "An exothermic reaction because energy was absorbed from the surroundings into the chemical bonds."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "When ammonium nitrate dissolves in water, the temperature of the solution drops from 22 °C to 15 °C. How should this chemical process be classified?",
+      "options": [
+        "As an exothermic reaction because the surroundings gained thermal energy.",
+        "As an endothermic reaction because energy was transferred from the surroundings, causing a temperature decrease.",
+        "As an exothermic reaction because chemical bonds released excess thermal energy.",
+        "As a neutral process because state changes do not involve energy transfer."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which statement accurately describes the overall energy flow during an exothermic chemical reaction?",
+      "options": [
+        "Energy is transferred from the surroundings into the reactants.",
+        "Energy is destroyed inside the chemical bonds of the reactants.",
+        "Energy is transferred from the reactants to the surroundings.",
+        "Energy is stored as potential energy inside the products only."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "In an endothermic process, where does the required energy originate, and where is it transferred to?",
+      "options": [
+        "It is transferred from the reactants out to the surroundings.",
+        "It is transferred from the surroundings into the products.",
+        "It is generated spontaneously within the products without external transfer.",
+        "It is transferred from the thermometer into the spirit burner flame."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "What happens to a solid ice cube when energy is continuously transferred into it by heating?",
+      "options": [
+        "Its particles lose kinetic energy and freeze into a harder solid.",
+        "The added energy causes it to undergo a state change, melting into liquid water.",
+        "The energy is destroyed, causing the solid to shrink without changing state.",
+        "The solid condenses directly into a cooler gas."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Why are physical changes such as melting ice, evaporating alcohol, and boiling water classified as endothermic processes?",
+      "options": [
+        "They transfer energy out to the surroundings, causing ambient temperature to rise.",
+        "They require an input of energy transferred into the substance from the surroundings.",
+        "They create new chemical substances with lower chemical potential energy.",
+        "They decrease the movement and freedom of particles within the substance."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "When steam turns into water drops on a cold mirror, or liquid water freezes into ice, how are these state changes categorized energetically?",
+      "options": [
+        "Endothermic, because the substance absorbs energy from the surroundings.",
+        "Exothermic, because the substance releases energy to the surroundings.",
+        "Endothermic, because the surrounding temperature decreases significantly.",
+        "Neutral, because no thermal energy change occurs during physical phase changes."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "In many UK thermal power stations, how is water converted into high-pressure steam?",
+      "options": [
+        "By burning coal in large open furnaces.",
+        "By passing high-voltage electric currents through large boiling tanks.",
+        "By burning natural gas and oil to heat water into steam.",
+        "By using chemical endothermic reactions of ammonium salts."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "What is the correct sequence of mechanical and electrical events inside a thermal power station to generate electricity?",
+      "options": [
+        "Moving steam drives electric generators directly, which then spin large turbines.",
+        "Moving steam pushes turbines, which drive electric generators that produce electricity.",
+        "Turbines generate electricity directly, which then pushes moving steam through generators.",
+        "Burning fuel generates magnetic fields directly without needing moving steam or turbines."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Regarding fossil fuel usage in UK power stations, which statement correctly reflects modern fuel sources?",
+      "options": [
+        "Coal remains the primary fossil fuel burned in all UK power stations today.",
+        "Natural gas and oil are fossil fuels used in power stations; coal is no longer used in UK power stations.",
+        "Coal and crude oil are used, but natural gas has been completely banned.",
+        "No fossil fuels are permitted for electricity generation in the UK."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A local community is evaluating environmental impacts of atmospheric pollutants. Burning which group of fuels produces greenhouse gases and pollutants?",
+      "options": [
+        "Solar radiation and wind power only.",
+        "Falling water and geothermal heat.",
+        "Natural gas, oil, waste and wood.",
+        "Nuclear fission materials only."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Why are energy resources like solar power, wind, and hydroelectricity classified as renewable energy resources?",
+      "options": [
+        "They produce zero waste and cost nothing to build.",
+        "They will not run out because they are replenished more quickly than we use them up.",
+        "They store unlimited amounts of chemical energy in underground rocks.",
+        "They can be burned without producing high-temperature steam."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
     }
   ]
 }

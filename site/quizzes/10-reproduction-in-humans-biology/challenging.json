@@ -1,6 +1,6 @@
 {
   "unitKey": "10Reproduction in humansBiology",
-  "generatedAt": "2026-12-15T05:42:49.173645+00:00",
+  "generatedAt": "2026-12-16T03:50:16.063859+00:00",
   "questions": [
     {
       "question": "How do human gametes (sperm and egg cells) differ fundamentally from other body cells, such as skin or muscle cells?",
@@ -878,6 +878,226 @@
         "The uterus lining breaks down and leaves the body",
         "The amniotic sac forms inside the ovaries",
         "The ovaries stop producing hormones permanently"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 36
+    },
+    {
+      "question": "Which statement correctly describes human sex cells?",
+      "options": [
+        "Sperm and egg cells are gametes that contain genetic material for reproduction.",
+        "Gametes are somatic body cells that repair damaged tissues in organs.",
+        "Eggs and sperm are organs produced by the nervous system to control hormones.",
+        "Gametes are full body cells that combine to form organs directly without fertilisation."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A child shares physical traits with both their mother and father. Which biological mechanism explains this?",
+      "options": [
+        "The child received half of their genetic material from the mother and half from the father.",
+        "The mother supplied all genetic material while the father provided nutrients during development.",
+        "The child inherited complete sets of genetic material from both parents, doubling the total needed.",
+        "Sexual reproduction causes the child's body to clone random genes from one parent exclusively."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Where in the female reproductive system does fertilisation typically occur to form a zygote?",
+      "options": [
+        "In the ovary during egg release",
+        "In the fallopian tube when gametes join",
+        "In the uterus lining after implantation",
+        "In the vagina immediately after intercourse"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "If a human body cell contains 46 chromosomes, how many chromosomes are found in a human sperm cell and in a newly formed zygote?",
+      "options": [
+        "Sperm cell: 46; Zygote: 92",
+        "Sperm cell: 23; Zygote: 23",
+        "Sperm cell: 23; Zygote: 46",
+        "Sperm cell: 46; Zygote: 23"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Which sequence correctly orders the stages of development from fertilisation to birth?",
+      "options": [
+        "Foetus -> Zygote -> Embryo -> Baby",
+        "Zygote -> Embryo -> Foetus -> Baby",
+        "Embryo -> Zygote -> Foetus -> Baby",
+        "Zygote -> Foetus -> Embryo -> Baby"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "If a pregnancy begins at the start of January, approximately when would full-term birth be expected based on the human gestation period?",
+      "options": [
+        "Around mid-March (10 weeks)",
+        "Around early June (20 weeks)",
+        "Around early October (40 weeks)",
+        "Around mid-December (50 weeks)"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "What is the primary function of the amniotic fluid contained within the amniotic sac surrounding the foetus?",
+      "options": [
+        "To provide oxygen directly to the foetal lungs for breathing",
+        "To protect the foetus from physical impacts and bumps",
+        "To remove carbon dioxide directly from the foetal bloodstream",
+        "To supply digested proteins directly into the mouth of the foetus"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How are nutrients supplied to the foetus and waste products removed during pregnancy?",
+      "options": [
+        "Nutrients and waste products are exchanged between mother and foetus via the placenta.",
+        "The foetus digests food directly inside the stomach of the mother.",
+        "Amniotic fluid acts as the primary source of nutrients and waste disposal.",
+        "Blood flows in an open circuit from the mother's heart directly through the foetus."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which set of events occurs during childbirth to allow the baby to be born?",
+      "options": [
+        "The cervix contracts tightly while the uterus expands to hold the baby.",
+        "The cervix opens and the uterus wall contracts to push the baby out through the vagina.",
+        "The fallopian tubes contract to move the baby into the ovaries before release.",
+        "The vagina closes while the uterus relaxes completely to let the baby slide out."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Why can smoking cigarettes or drinking alcohol during pregnancy harm a developing foetus?",
+      "options": [
+        "Harmful substances in smoke and alcohol can pass through the placenta to the foetus.",
+        "Smoke and alcohol destroy the amniotic fluid, leaving the foetus without liquid support.",
+        "Alcohol and tobacco chemicals prevent the mother's cervix from opening during birth.",
+        "These substances prevent sperm cells from reaching the egg inside the fallopian tubes."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Which outcome is classified as a short-term consequence of a foetus being exposed to harmful substances in the womb?",
+      "options": [
+        "Developing foetal alcohol spectrum disorder later in childhood",
+        "Developing a lifelong addiction to nicotine as an adult",
+        "Low birth weight at the time of delivery",
+        "Suffering from heart disease decades later"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Which outcome represents a long-term consequence for a child exposed to alcohol during pregnancy?",
+      "options": [
+        "Premature birth before 40 weeks",
+        "Low birth weight at delivery",
+        "Foetal alcohol spectrum disorder",
+        "Miscarriage during early pregnancy"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "What is the primary function of the testes in the male reproductive system?",
+      "options": [
+        "To produce and store sperm cells",
+        "To transfer egg cells into the fallopian tubes",
+        "To nourish the developing embryo with amniotic fluid",
+        "To contract during birth to push out offspring"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How does egg release in human females differ from sperm production in males?",
+      "options": [
+        "Females produce millions of new eggs every day throughout adult life.",
+        "Females are born with all their eggs in their ovaries and release one each month.",
+        "Females generate new eggs only inside the fallopian tubes after puberty.",
+        "Females release all of their stored eggs at once during puberty."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "How does the reproduction stage of the life cycle in seed-producing plants compare to that in humans?",
+      "options": [
+        "Plants produce seeds that grow into new plants, whereas humans produce babies that grow into new humans.",
+        "Plants do not undergo reproduction as part of their life cycle, unlike humans.",
+        "Plant seeds develop inside an amniotic sac, whereas human embryos develop inside seeds.",
+        "Plant reproduction requires 40 weeks of gestation inside a placenta."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "What triggers the physical developments that occur in males and females during puberty?",
+      "options": [
+        "An increase in the production of sex hormones",
+        "A sudden decrease in the total amount of DNA in body cells",
+        "The breakdown of the amniotic sac inside the body",
+        "The release of fluid from the fallopian tubes into the bloodstream"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "Brother and sister siblings often share similar physical features. What causes this family resemblance?",
+      "options": [
+        "They inherited genetic material from both of their shared parents during reproduction.",
+        "They shared the same amniotic fluid environment after birth.",
+        "Both siblings received identical blood cells directly from the placenta.",
+        "Sex hormones converted their body tissues into identical forms during childhood."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "How are specific physical features passed down from parents to their biological offspring?",
+      "options": [
+        "Through the transfer of genetic material (DNA) during reproduction",
+        "Through the transmission of amniotic fluid during fertilisation",
+        "Through hormones secreted by the mother's placenta during birth",
+        "Through nutrients absorbed by the embryo during gestation"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "What specific event occurs during ovulation in the human menstrual cycle?",
+      "options": [
+        "The lining of the uterus breaks down and leaves the body.",
+        "An egg cell is released from an ovary.",
+        "A zygote divides to form a foetus.",
+        "Sex hormones stop being produced completely."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "In the female menstrual cycle, what happens after ovulation occurs?",
+      "options": [
+        "The ovaries produce sperm cells to fertilise the egg.",
+        "The uterus lining breaks down and leaves the body during menstruation.",
+        "The gestation period of 40 weeks immediately begins without fertilisation.",
+        "The cervix seals permanently to form an amniotic sac."
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 36
