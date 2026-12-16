@@ -1,6 +1,6 @@
 {
   "unitKey": "12Making imagesPhysics",
-  "generatedAt": "2026-12-16T03:52:41.603505+00:00",
+  "generatedAt": "2026-12-16T19:13:55.684704+00:00",
   "questions": [
     {
       "question": "A student makes a pinhole camera with two tiny pinholes placed very close to each other on the front face instead of one. What will they observe on the screen?",
@@ -1540,6 +1540,226 @@
         "The beam is reflected backwards as three separate monochromatic beams."
       ],
       "correctAnswerIndex": 1,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "A student wants to construct a functional pinhole camera. Which basic structural design should they use?",
+      "options": [
+        "An open glass box with a large lens mounted in the center and a mirror on the back face.",
+        "A completely closed, empty box with a tiny hole on the front face and a screen on the back face.",
+        "A box containing a convex lens at the front hole and a dark velvet back wall that absorbs all light.",
+        "A sealed cylinder with small pinholes on all sides and a focusable mirror fixed at the center."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "In a pinhole camera, why does the top of a distant tall tree appear near the bottom of the screen?",
+      "options": [
+        "Light moves in straight lines from the top of the tree, through the pinhole, to the bottom of the screen.",
+        "Light bends towards the normal as it passes through the air inside the pinhole box.",
+        "Light rays from the top of the tree are absorbed at the pinhole and re-emitted downwards.",
+        "The pinhole acts as a convex lens that refracts light from the top of the object downwards."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "A pupil pierces a second tiny pinhole right next to the first pinhole on their pinhole camera. What will they observe on the screen?",
+      "options": [
+        "A single image that is twice as bright and perfectly sharp will form.",
+        "The image will flip upright and become twice as large.",
+        "Two separate dim, inverted images will appear on the screen.",
+        "The screen will turn completely black because the light rays cancel out."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A student enlarges the pinhole of a pinhole camera with a pencil. What change occurs to the image, and why?",
+      "options": [
+        "The image becomes brighter but blurred because more light passes through the hole in more directions.",
+        "The image becomes brighter and sharper because light rays travel strictly parallel through larger holes.",
+        "The image becomes dimmer and sharper because light scatters away before reaching the screen.",
+        "The image disappears completely because light can no longer be focused without a lens."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "An opaque card is placed so that it covers the top half of a convex lens forming an image of a candle on a screen. What happens to the image?",
+      "options": [
+        "The top half of the candle's image completely disappears from the screen.",
+        "The bottom half of the candle's image completely disappears from the screen.",
+        "The complete image of the candle remains on the screen, but it becomes dimmer.",
+        "The image flips upright relative to its initial inverted orientation."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "How does a convex lens affect parallel rays of light passing through it?",
+      "options": [
+        "It reflects light rays back towards the source, concentrating them at a focus in front of the lens.",
+        "It refracts light rays so they travel more towards each other, meeting at a focus.",
+        "It refracts light rays away from each other so they spread out continuously.",
+        "It allows light rays to pass through without changing direction, forming a focus on the screen."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Light rays leave a single point on an object and strike different parts of a convex lens. Where do these rays travel after passing through the lens?",
+      "options": [
+        "They scatter in completely different random directions, forming a blurred glow across the screen.",
+        "They emerge as parallel rays that never intersect again.",
+        "Rays hitting the lens edges are absorbed, while rays hitting the centre form separate points.",
+        "All rays from that single point on the object are focused to the same point, forming that part of the image."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "How does the curved shape of a converging lens affect how light refracts across its surface?",
+      "options": [
+        "It refracts light more near the centre than at the edges.",
+        "It refracts light more at the edges than near to the centre.",
+        "It refracts light equally at all points across the lens.",
+        "It reflects light at the edges and refracts light near the centre."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A person stands 1.5 metres in front of a flat plane mirror. Which statement correctly describes the reflection formed?",
+      "options": [
+        "The reflection is the same size as the person, upright, and 1.5 metres behind the mirror.",
+        "The reflection is inverted, half the size of the person, and on the front surface of the mirror.",
+        "The reflection is upright, twice the size of the person, and 3.0 metres behind the mirror.",
+        "The reflection is inverted, the same size as the person, and 1.5 metres in front of the mirror."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Why is a reflection formed by a plane mirror described as a virtual image?",
+      "options": [
+        "It can be projected onto a paper screen placed behind the mirror.",
+        "It appears where light rays seem to have come from, not where light rays actually come from.",
+        "The mirror absorbs all real light rays and creates imaginary rays.",
+        "Light rays pass directly through the mirror and form a physical image behind it."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "When drawing a ray diagram to show a virtual image behind a plane mirror, how should virtual rays be represented?",
+      "options": [
+        "They are drawn as thick solid lines with arrows showing actual light paths.",
+        "They are drawn as curved dotted lines showing light bending around the edges.",
+        "They are drawn as red solid lines indicating absorbed light energy.",
+        "They are drawn as dashed lines showing where light rays appear to have come from."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A white sheet of paper is illuminated in a dark room using only green light. What colour will the paper appear, and why?",
+      "options": [
+        "It will appear green because white objects reflect all colours of light, including incident green light.",
+        "It will appear black because white objects absorb coloured light and only reflect white light.",
+        "It will appear red because green light triggers red cone cells when reflected from white paper.",
+        "It will appear white because white objects cannot change their apparent colour."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Why does a black object appear black when white light shines on it?",
+      "options": [
+        "It reflects only black light rays back to the eye.",
+        "It absorbs all colours of light and reflects none.",
+        "It refracts all light into the material without absorbing energy.",
+        "It reflects equal amounts of red, green, and blue light."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "An object reflects only red light and absorbs all other colours. What colour will this object appear under pure green light?",
+      "options": [
+        "Red, because its physical color cannot be changed by the lamp.",
+        "Green, because objects always take on the colour of incident light.",
+        "Black, because it does not reflect green light and absorbs it.",
+        "Yellow, because red and green light combine on the object's surface."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A beam of light travels through air and enters a transparent glass block at an angle to the normal. What direction does the light turn inside the glass?",
+      "options": [
+        "It turns away from the normal.",
+        "It turns towards the normal.",
+        "It continues in its original direction without turning.",
+        "It turns back 180 degrees along the normal line."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Light passes diagonally into a glass block with parallel sides and then re-enters the air. What is true about the emerging light ray?",
+      "options": [
+        "It ends up in its original direction, but displaced to the side.",
+        "It turns permanently towards the normal line inside the air.",
+        "It turns back into the glass block along its original path.",
+        "It splits into multiple rays travelling in opposite directions."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "What is produced when equal amounts of two primary colours of light are mixed together on a screen?",
+      "options": [
+        "White light.",
+        "Black (absence of light).",
+        "A primary colour.",
+        "A secondary colour."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "What are the distinct functions of cone cells and rod cells on the retina?",
+      "options": [
+        "Rod cells detect red, green, and blue colours, while cone cells detect brightness only.",
+        "Three types of cone cell detect red, green or blue light, while rod cells detect brightness.",
+        "Cone cells focus light onto the retina, while rod cells absorb excess light.",
+        "Rod cells detect colour in daylight, while cone cells function only in complete darkness."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "How do display screens use tiny red, green, and blue lights (pixels) to display a wide range of different colours?",
+      "options": [
+        "The pixels physical size changes to filter white background light.",
+        "The pixels vary in brightness to make different colours.",
+        "The pixels move across the screen to mix light mechanically.",
+        "The pixels change their physical chemical dye when voltage is applied."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "What occurs when a beam of sunlight passes through a transparent triangular prism?",
+      "options": [
+        "The prism splits up the sunlight into a visible light spectrum.",
+        "The prism absorbs all the sunlight and reflects black light.",
+        "The prism converts sunlight into a single primary colour beam.",
+        "The prism reflects all sunlight back to the Sun without refraction."
+      ],
+      "correctAnswerIndex": 0,
       "learningPointIndex": 31
     }
   ]

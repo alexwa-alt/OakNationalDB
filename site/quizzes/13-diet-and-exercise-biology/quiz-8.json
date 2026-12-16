@@ -1,0 +1,226 @@
+{
+  "unitKey": "13Diet and exerciseBiology",
+  "generatedAt": "2026-12-16T19:14:24.199773+00:00",
+  "questions": [
+    {
+      "question": "Which of the following contains all seven essential food groups required in a diet?",
+      "options": [
+        "Protein, carbohydrate, lipids, water, minerals, vitamins and fibre",
+        "Protein, carbohydrate, lipids, sugar, calcium, iron and fibre",
+        "Protein, starch, glucose, water, vitamins, minerals and fats",
+        "Carbohydrate, lipids, amino acids, vitamins, minerals, water and fibre"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "What is the primary role of protein as a food group in the body?",
+      "options": [
+        "Providing quick energy for movement",
+        "Growth and repair of tissues",
+        "Insulating the body against heat loss",
+        "Helping food move through the digestive system"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Why is it important for a person to consume a balanced diet?",
+      "options": [
+        "To ensure they only consume high-energy food groups",
+        "To maintain good physical health by getting all needed nutrients",
+        "To eliminate the need for cellular respiration",
+        "To guarantee that their resting heart rate remains constant"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Why might a pregnant woman require a higher intake of certain nutrients compared to a non-pregnant woman?",
+      "options": [
+        "Her nutrient requirements depend on her life stage and body needs",
+        "Pregnant women have a shorter recovery time after exercise",
+        "Her digestive system stops absorbing minerals naturally",
+        "Her heart rate remains constant at all times"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "In an experiment to measure energy in food, how is energy transferred from the burning food sample to the water?",
+      "options": [
+        "As light energy trapped in the test tube",
+        "As heat energy warming the water above it",
+        "As chemical energy created inside the water",
+        "As electrical energy produced by burning"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "A student repeats an experiment burning a piece of bread three times and gets water temperature rises of 12 °C, 14 °C, and 13 °C. What is the mean temperature change?",
+      "options": [
+        "12 °C",
+        "13 °C",
+        "14 °C",
+        "39 °C"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Using the formula: Energy (J) = mass of water (g) × temperature rise (°C) × 4.2. How much energy is released if 20 g of water rises by 10 °C?",
+      "options": [
+        "84 J",
+        "200 J",
+        "840 J",
+        "8400 J"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Besides providing energy, what key role does food play in the human body?",
+      "options": [
+        "It acts as building materials to make biomass for growth and repair",
+        "It directly produces oxygen inside red blood cells",
+        "It lowers the resting breathing rate during vigorous exercise",
+        "It prevents all infectious diseases from entering cells"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which process uses glucose from food to release energy for life processes inside cells?",
+      "options": [
+        "Photosynthesis",
+        "Cellular respiration",
+        "Digestion",
+        "Excretion"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Which units are commonly used on nutritional labels to compare the energy content of food?",
+      "options": [
+        "Grams or milligrams",
+        "Kilojoules or calories",
+        "Watts or joules per second",
+        "Litres or millilitres"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "How can a person calculate their Body Mass Index (BMI)?",
+      "options": [
+        "Using their height and body mass",
+        "Using their age and resting heart rate",
+        "Using their waist measurement and daily calorie intake",
+        "Using their recovery time and exercise duration"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What health issue can result directly from consistently consuming far more energy than the body uses, causing a very high BMI?",
+      "options": [
+        "Scurvy",
+        "Obesity",
+        "Starvation",
+        "Anemia"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Which serious medical condition is more likely to develop as a result of obesity?",
+      "options": [
+        "Heart disease",
+        "Rickets",
+        "Malaria",
+        "Influenza"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "What term describes a disease caused by a long-term lack of a specific nutrient in the diet?",
+      "options": [
+        "Infectious disease",
+        "Deficiency disease",
+        "Genetic disorder",
+        "Communicable condition"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "What is meant by the term 'recovery time' after physical exercise?",
+      "options": [
+        "The time spent doing physical exercise",
+        "The time it takes for heart rate to return to its resting rate",
+        "The time needed to absorb carbohydrates from a meal",
+        "The time required to measure pulse rate accurately"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "How does the heart rate recovery time of a fitter person compare to that of an unfit person?",
+      "options": [
+        "Fitter people have a longer recovery time",
+        "Fitter people have a shorter recovery time",
+        "Fitter people have no recovery time",
+        "Fitter people experience no change in heart rate during exercise"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "A student investigates how different types of exercise affect heart rate. What is the independent variable in this investigation?",
+      "options": [
+        "The heart rate of the student",
+        "The type or amount of exercise",
+        "The age of the student",
+        "The time of day the test is taken"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "When investigating the effect of exercise duration on heart rate, which variable should be kept constant as a control variable?",
+      "options": [
+        "The heart rate recorded after exercise",
+        "The breathing rate recorded after exercise",
+        "The person performing the exercise",
+        "The recovery time plotted on the graph"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "In a bar chart displaying heart rate for different types of exercise, where should the dependent variable (heart rate) be placed?",
+      "options": [
+        "On the x-axis",
+        "On the y-axis",
+        "In a key next to the chart",
+        "Along the diagonal line"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "Why do breathing rate and heart rate increase during physical exercise?",
+      "options": [
+        "Muscle cells require more oxygen and glucose for increased cellular respiration",
+        "The heart needs to cool down the body by pumping blood faster to the lungs",
+        "Lungs stop absorbing oxygen so the heart must pump faster to compensate",
+        "The body needs to store more energy as fat during physical movement"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 36
+    }
+  ]
+}

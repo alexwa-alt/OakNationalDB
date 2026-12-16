@@ -1,6 +1,6 @@
 {
   "unitKey": "11Fuels and energeticsChemistry",
-  "generatedAt": "2026-12-16T03:51:20.380362+00:00",
+  "generatedAt": "2026-12-16T19:12:44.556091+00:00",
   "questions": [
     {
       "question": "A student burns a small piece of ethanol under a copper can of water. Which statement best describes how energy is transferred to the water?",
@@ -1321,6 +1321,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 20
+    },
+    {
+      "question": "A student burns a small block of ethanol under a metal beaker containing water. What primary energy transfer process is occurring as the fuel burns?",
+      "options": [
+        "Energy is destroyed as the fuel reacts chemical bonds into light.",
+        "Energy is transferred from the burning fuel to heat its surroundings.",
+        "Energy is transferred from the liquid surroundings into the fuel to start combustion.",
+        "Energy is stored in the surroundings and absorbed back into the fuel."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A scientist wants to compare how much energy is released by burning 1 g of hexanol versus 1 g of propanol. How can this comparison best be made in a school laboratory?",
+      "options": [
+        "Measure the time it takes for each fuel to completely evaporate without lighting them.",
+        "Burn equal masses of each fuel to heat a set volume of water in a boiling tube and compare temperature rises.",
+        "Measure the mass of water that evaporates when left in open containers next to the unlit fuels.",
+        "Compare the initial room temperatures of the two fuel containers before heating starts."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "In an experiment to compare the energy output of two liquid fuels, fuel A increases water temperature by 15°C using 2.0 g of fuel. Fuel B increases water temperature by 20°C using 4.0 g of fuel. Why is this comparison currently unfair?",
+      "options": [
+        "The mass of fuel burned was not kept identical in both tests.",
+        "Fuel B released less heat per gram than fuel A so the test must be invalid.",
+        "Water can only absorb heat from one type of liquid fuel at a time.",
+        "The experiment did not measure the mass of water before and after heating."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "To compare energy released by different fuels fairly, why must the starting temperature and the volume of water in the test tube be kept constant for every test?",
+      "options": [
+        "Changing the starting temperature changes the chemical structure of the fuel being burned.",
+        "A larger volume or different starting temperature of water alters how much the temperature rises for a given amount of heat transferred.",
+        "Water only absorbs thermal energy if its starting temperature is exactly equal to room temperature.",
+        "Keeping water volume constant stops the fuel from producing soot and carbon monoxide."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A student records the temperature of a liquid sample as it cools and freezes into a solid over 20 minutes. What feature on the resulting cooling curve graph indicates that a state change is occurring?",
+      "options": [
+        "A steep linear drop in temperature over time.",
+        "A horizontal section where temperature remains constant despite continued cooling.",
+        "A sharp vertical increase in temperature.",
+        "A series of rapid fluctuating peaks up and down."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Liquid paraffin at 80°C is left in a room at 20°C. Which statement correctly describes the energy transfer and state changes taking place as it reaches room temperature?",
+      "options": [
+        "The paraffin absorbs energy from the surrounding air and evaporates into a gas.",
+        "The paraffin transfers energy into the surroundings by heating and may freeze into a solid.",
+        "Energy is created inside the paraffin, keeping its state unchanged indefinitely.",
+        "The surroundings transfer energy to the paraffin, causing it to condense."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "When substance X is mixed with substance Y in a beaker, the reading on a thermometer placed in the solution rises from 19°C to 34°C. What type of reaction occurred and why?",
+      "options": [
+        "Endothermic, because energy was absorbed from the thermometer into the reactants.",
+        "Exothermic, because the reaction transferred energy to the surroundings, raising their temperature.",
+        "Endothermic, because the temperature of the reaction mixture increased.",
+        "Exothermic, because thermal energy was converted into potential energy in the products."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Ammonium nitrate solid is dissolved in water inside an insulated cup. The temperature drops from 22°C to 14°C. How should this process be classified?",
+      "options": [
+        "Exothermic, because heat left the water to form a solid.",
+        "Endothermic, because energy was taken in from the surroundings, causing a temperature drop.",
+        "Exothermic, because the solution cooled down by giving off energy to the surroundings.",
+        "Endothermic, because thermal energy was destroyed during the mixing process."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which sentence accurately describes the direction of energy transfer during an exothermic chemical reaction?",
+      "options": [
+        "Energy transfers from the surrounding air into the chemical reactants.",
+        "Energy transfers from the chemical reactants out into the surroundings.",
+        "Energy remains locked within the reactants without moving to the surroundings.",
+        "Energy transfers from the thermometer directly into the bonds of the products."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Photosynthesis requires light energy to convert carbon dioxide and water into glucose and oxygen. In terms of energetics, how is energy transferred during this endothermic process?",
+      "options": [
+        "Energy is transferred from the reactants out into the surrounding environment.",
+        "Energy is transferred from the surroundings into the chemical products formed.",
+        "Energy is created within the chloroplasts and released as heat to the surroundings.",
+        "Energy transfers continuously back and forth with no net change in product energy."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "When solid wax is heated gently over a Bunsen burner, it turns into a liquid. What is happening in terms of energy transfer and state change?",
+      "options": [
+        "Energy is transferred out of the wax to cause condensation.",
+        "Energy is transferred into the wax by heating, causing it to melt.",
+        "Energy is destroyed within the wax, causing it to freeze.",
+        "Energy transfers from the wax into the flame, causing boiling."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Why are melting, evaporation, and boiling all categorized as endothermic physical changes?",
+      "options": [
+        "They release thermal energy into the surrounding environment.",
+        "They require energy to be transferred into the substance from the surroundings.",
+        "They cause the temperature of the surrounding air to rise sharply.",
+        "They convert chemical potential energy directly into electrical energy."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "When water vapour in the air contacts a cold glass window, it forms liquid water droplets. Which statement about energy transfer in this process is true?",
+      "options": [
+        "Condensing is endothermic because the gas takes in thermal energy from the cold glass.",
+        "Condensing is exothermic because energy is released to the surroundings as the gas becomes liquid.",
+        "Freezing is endothermic while condensing is exothermic.",
+        "Condensing neither takes in nor releases energy to the surroundings."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which statement best reflects the current balance of electricity generation sources in the UK?",
+      "options": [
+        "Over half of UK electricity is generated from renewable sources like the Sun, wind, and falling water.",
+        "Almost all UK electricity comes exclusively from burning coal in traditional power stations.",
+        "Less than 5% of UK electricity is generated from solar and wind power combined.",
+        "UK electricity relies entirely on burning imported natural gas and oil."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "In many conventional UK thermal power stations, what is the primary role of burning natural gas or oil?",
+      "options": [
+        "To directly spin electric generators without needing turbines.",
+        "To heat water into high-pressure steam that drives turbines.",
+        "To cool down electrical coils inside giant generators.",
+        "To absorb carbon dioxide from the surrounding atmosphere."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "What is the correct sequence of physical steps that turns thermal energy from steam into electrical energy in a thermal power station?",
+      "options": [
+        "Moving steam pushes turbines, which drive electric generators that produce electricity.",
+        "Moving steam spins electric generators directly, which then drive turbines to store electricity.",
+        "Electric generators produce steam, which moves to turn turbines and release electricity.",
+        "Steam cools into liquid water, which spins electric coils directly without turbines."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "A student claims: 'UK power stations burn coal, natural gas, and oil to generate electricity today.' Why is this statement partially incorrect?",
+      "options": [
+        "Coal is no longer used in UK power stations, although natural gas and oil are fossil fuels used.",
+        "Natural gas and oil are not fossil fuels, but coal is still heavily burned in the UK.",
+        "UK power stations have never burned natural gas or oil.",
+        "Coal is the only fuel allowed to be burned in UK power stations today."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "An environmental group compares burning wood, waste, natural gas, and oil. What environmental issue do ALL four of these fuels share when burned?",
+      "options": [
+        "None of them produce any air pollution or greenhouse gases when burned.",
+        "They all produce greenhouse gases and pollutants when burned.",
+        "They produce electricity directly without producing exhaust gases.",
+        "They cool the atmosphere by absorbing heat during combustion."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Why are energy resources like solar, wind, and hydroelectric classified as renewable, whereas fossil fuels are non-renewable?",
+      "options": [
+        "Renewable resources produce no energy transfers whatsoever.",
+        "Renewable resources are replenished more quickly than they are used up, so they will not run out.",
+        "Non-renewable resources regenerate within a few days of being burned.",
+        "Renewable resources are synthetic chemicals made endlessly in laboratories."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "How does electricity generation using solar panels differ fundamentally from electricity generation in wind or hydro power plants?",
+      "options": [
+        "Solar panels use steam to push small turbines inside each cell.",
+        "Solar panels generate electricity directly without using electric generators.",
+        "Solar panels rely on spinning coils of wire turned by sunlight.",
+        "Solar panels must burn natural gas to initialize current flow."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
     }
   ]
 }

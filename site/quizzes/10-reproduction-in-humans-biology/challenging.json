@@ -1,6 +1,6 @@
 {
   "unitKey": "10Reproduction in humansBiology",
-  "generatedAt": "2026-12-16T03:50:16.063859+00:00",
+  "generatedAt": "2026-12-16T19:01:58.246291+00:00",
   "questions": [
     {
       "question": "How do human gametes (sperm and egg cells) differ fundamentally from other body cells, such as skin or muscle cells?",
@@ -1098,6 +1098,226 @@
         "The uterus lining breaks down and leaves the body during menstruation.",
         "The gestation period of 40 weeks immediately begins without fertilisation.",
         "The cervix seals permanently to form an amniotic sac."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 36
+    },
+    {
+      "question": "A scientist analyzes two different cell types from a human body. Cell A is specialized for reproduction, whereas Cell B is a muscle cell. What term describes Cell A?",
+      "options": [
+        "A zygote",
+        "A gamete",
+        "An embryo",
+        "A tissue cell"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A child inherits half of their genetic material from their father and half from their mother. Which type of reproduction does this illustrate?",
+      "options": [
+        "Asexual reproduction resulting in identical copies",
+        "Sexual reproduction resulting in offspring with genetic material from both parents",
+        "Cloning where all traits come from one parent",
+        "Gestation where genetic material is acquired from amniotic fluid"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Where in the female reproductive system does fertilisation normally occur when a sperm cell joins with an egg cell?",
+      "options": [
+        "In the uterus lining",
+        "In the fallopian tubes",
+        "In the ovaries",
+        "In the cervix"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "If a human skin cell contains 46 chromosomes (a full set), how many chromosomes are found in an egg cell and in the resulting zygote?",
+      "options": [
+        "Egg cell: 46; Zygote: 46",
+        "Egg cell: 23; Zygote: 23",
+        "Egg cell: 23; Zygote: 46",
+        "Egg cell: 46; Zygote: 92"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Which sequence correctly places the developmental stages of early human life in chronological order starting right after fertilisation?",
+      "options": [
+        "Embryo -> Zygote -> Foetus -> Baby",
+        "Zygote -> Embryo -> Foetus -> Baby",
+        "Foetus -> Zygote -> Embryo -> Baby",
+        "Zygote -> Foetus -> Embryo -> Baby"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "What is the typical duration of the human gestation period from fertilisation to birth?",
+      "options": [
+        "About 20 weeks",
+        "About 28 weeks",
+        "About 40 weeks",
+        "About 52 weeks"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Which structure surrounds the developing foetus and contains fluid designed to protect it from mechanical shocks and bumps?",
+      "options": [
+        "Placenta",
+        "Uterus wall",
+        "Amniotic sac",
+        "Cervix"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How does a growing foetus receive essential nutrients and remove metabolic waste during pregnancy?",
+      "options": [
+        "Directly through the mother's digestive system",
+        "Via exchange across the placenta",
+        "By absorbing amniotic fluid through its skin",
+        "Through blood vessels connected directly to the mother's heart"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "What physical changes occur in the female reproductive system during the process of birth?",
+      "options": [
+        "The cervix contracts and the uterus wall relaxes",
+        "The cervix opens and the uterus wall contracts to push the baby out",
+        "The ovaries contract while the cervix closes",
+        "The fallopian tubes expand to allow passage into the vagina"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Why is exposure to cigarette smoke or alcohol dangerous to a foetus during pregnancy?",
+      "options": [
+        "These substances prevent the amniotic fluid from forming",
+        "These substances can cross the placenta and affect foetal development",
+        "They block sperm from reaching the egg",
+        "They cause the mother's ovaries to stop functioning permanently"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Which long-term medical condition can affect a child as a result of heavy alcohol consumption by the mother during pregnancy?",
+      "options": [
+        "Premature birth",
+        "Low birth weight",
+        "Foetal alcohol spectrum disorder",
+        "Miscarriage"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Where are sperm cells produced and stored in the male reproductive system?",
+      "options": [
+        "In the ovaries",
+        "In the testes",
+        "In the uterus",
+        "In the fallopian tubes"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How does the timing of egg production in human females differ from sperm production in males?",
+      "options": [
+        "Females produce new eggs daily, while males are born with all their sperm",
+        "Females are born with all their eggs in the ovaries, releasing one each month",
+        "Females produce eggs only during puberty, while males produce sperm only after adulthood",
+        "Females produce eggs in the testes, while males store sperm in ovaries"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "In addition to producing gametes (sperm and egg cells), what other essential function is shared by both the testes and the ovaries?",
+      "options": [
+        "Producing sex hormones",
+        "Filtering waste products from embryonic blood",
+        "Storing amniotic fluid",
+        "Pumping blood to the placenta"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "How does the reproduction stage of the life cycle in seed-producing plants compare to that in humans?",
+      "options": [
+        "Plants produce gametes that immediately grow into adult plants without development",
+        "Plants produce seeds containing an embryo that can grow into a new plant",
+        "Plants undergo a 40-week gestation period inside an amniotic sac",
+        "Plants produce babies directly without needing genetic material"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "What triggers the physical changes that occur in male and female bodies during puberty?",
+      "options": [
+        "An increase in digestive enzymes",
+        "The production of sex hormones",
+        "The breakdown of the placenta",
+        "A decrease in heartbeat rate"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "Why do brothers and sisters often share similar physical traits with each other and with their parents?",
+      "options": [
+        "They inherit combinations of genetic material from both parents",
+        "They absorb the same nutrients from amniotic fluid during infancy",
+        "They are identical clones of one parent",
+        "Environmental factors force siblings to develop identical features"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "What specific molecule carries the instructions for building body features and is passed from parents to offspring?",
+      "options": [
+        "Glucose",
+        "DNA (genetic material)",
+        "Amniotic fluid",
+        "Estrogen"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "What is the average length of the human female menstrual cycle?",
+      "options": [
+        "7 days",
+        "14 days",
+        "28 days",
+        "40 days"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "What happens to the uterus lining after ovulation if an egg cell is not fertilised?",
+      "options": [
+        "It becomes the placenta",
+        "It breaks down and leaves the body during menstruation",
+        "It turns into an amniotic sac",
+        "It permanently attaches to the fallopian tube"
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 36
