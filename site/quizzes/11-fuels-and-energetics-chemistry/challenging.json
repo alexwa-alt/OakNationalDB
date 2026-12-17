@@ -1,6 +1,6 @@
 {
   "unitKey": "11Fuels and energeticsChemistry",
-  "generatedAt": "2026-12-16T19:12:44.556091+00:00",
+  "generatedAt": "2026-12-17T15:20:16.580507+00:00",
   "questions": [
     {
       "question": "A student burns a small piece of ethanol under a copper can of water. Which statement best describes how energy is transferred to the water?",
@@ -1541,6 +1541,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 24
+    },
+    {
+      "question": "A student burns ethanol in a spirit burner beneath a beaker of water. Which statement best describes the primary energy transfer taking place during this combustion process?",
+      "options": [
+        "Energy is transferred from the surroundings into the fuel by heating.",
+        "Energy is transferred from the burning fuel to its surroundings by heating.",
+        "Energy is transferred from the water into the fuel by electrical working.",
+        "Energy is transferred from the air into the water without affecting the fuel."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "To compare the amount of energy released by two different liquid fuels, a student heats a boiling tube containing water above each burning fuel. Why is measuring the water temperature effective for this comparison?",
+      "options": [
+        "Heating water in a boiling tube allows the amounts of energy transferred by different fuels to be compared.",
+        "Water absorbs all light energy emitted by the fuels, converting it into mass.",
+        "Water prevents the fuel from reacting with oxygen during combustion.",
+        "The boiling tube absorbs energy so that no energy enters the water."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "A student sets up an experiment to compare the energy output of ethanol and propanol. Which control variable regarding the fuel is essential to ensure a fair comparison?",
+      "options": [
+        "The volume of the spirit burner must increase during testing.",
+        "The mass of fuel used needs to be the same for each measurement.",
+        "The fuel must be mixed with equal parts water before burning.",
+        "The mass of fuel used must double for every degree temperature rise."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "When comparing the energy transferred by burning different fuels to heat water in a boiling tube, which set of water variables must be kept constant for each test?",
+      "options": [
+        "The temperature and volume of water being heated needs to be the same for each measurement.",
+        "The mass of water should be varied while keeping its starting temperature at boiling point.",
+        "Only the container material needs to match, while water volume can change freely.",
+        "The final temperature of the water must be fixed, while initial temperature varies."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A cooling curve graph is plotted for a pure liquid as it cools down and turns into a solid. How can a state change be identified on this graph?",
+      "options": [
+        "State changes appear as sharp vertical drops in temperature.",
+        "State changes are visible as plateaus on cooling curves.",
+        "State changes cause the cooling curve to curve steeply upwards.",
+        "State changes are shown by a series of random fluctuations in temperature."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "When a hot gaseous substance cools down in a closed container, what happens in terms of energy transfer and state changes?",
+      "options": [
+        "It absorbs energy from the surroundings and may evaporate or melt.",
+        "As it cools, a substance transfers energy into the surroundings by heating and it may condense or freeze.",
+        "It maintains constant energy while expanding into a plasma.",
+        "It transfers energy into its own molecules, causing them to move faster."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "While a liquid substance cools without undergoing a state change, what direct observation indicates that energy is being released to the surroundings?",
+      "options": [
+        "A steady increase in the substance temperature.",
+        "A constant mass increase of the substance.",
+        "A decrease in substance temperature.",
+        "A rapid increase in the volume of the container."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "When solid sodium hydroxide is added to water in a beaker, the temperature recorded by a thermometer in the solution rises from 20 °C to 32 °C. What type of reaction has occurred?",
+      "options": [
+        "An endothermic reaction, because energy was absorbed from the surroundings.",
+        "An exothermic chemical reaction, because it causes an increase in temperature of the surroundings.",
+        "A neutral reaction, because the state changed from solid to gas.",
+        "An endothermic reaction, because the mass of the solution decreased."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "A student mixes ammonium nitrate with water and observes that the thermometer reading drops from 22 °C to 14 °C. What does this observation demonstrate?",
+      "options": [
+        "An exothermic chemical reaction causes a decrease in temperature of the surroundings.",
+        "An endothermic chemical reaction causes a decrease in temperature of the surroundings.",
+        "Energy is created by the chemical reactants out of nothing.",
+        "The reaction released thermal energy directly to the thermometer."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which statement correctly describes the energy movement during an exothermic chemical reaction?",
+      "options": [
+        "An exothermic reaction transfers energy from the reactants to the surroundings.",
+        "An exothermic reaction transfers energy from the surroundings to the products.",
+        "An exothermic reaction destroys energy within the chemical bonds.",
+        "An exothermic reaction prevents any heat from leaving the container."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "How is energy transferred relative to the chemical system during an endothermic reaction?",
+      "options": [
+        "An endothermic reaction transfers energy from the products to the reactants.",
+        "An endothermic reaction transfers energy from the surroundings to the products.",
+        "An endothermic reaction transfers energy from the reactants to the surroundings.",
+        "An endothermic reaction transfers energy into light energy only."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "What effect can transferring energy into a solid or liquid substance by heating have on its physical state?",
+      "options": [
+        "Heating transfers energy into a substance and can cause it to melt, evaporate or boil.",
+        "Heating transfers energy out of a substance and causes it to freeze or condense.",
+        "Heating removes energy from particles, causing them to lock into fixed positions.",
+        "Heating causes a substance to lose mass until it vanishes completely."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Which group of state changes all require energy to be transferred into the substance, making them endothermic?",
+      "options": [
+        "Condensing, freezing, and melting.",
+        "Melting, evaporation and boiling.",
+        "Freezing, boiling, and condensing.",
+        "Melting, freezing, and evaporation."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Why are condensing and freezing categorized as exothermic changes of state?",
+      "options": [
+        "They require continuous heating from an external burner.",
+        "They absorb thermal energy from the air around them.",
+        "Condensing and freezing are exothermic because energy is released to the surroundings.",
+        "They cause the temperature of the surroundings to drop significantly."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which statement accurately describes the current electricity generation mix in the UK regarding renewable resources?",
+      "options": [
+        "Over half of the electricity in the UK is generated from the Sun, wind and falling water.",
+        "Less than 5% of UK electricity comes from renewable sources.",
+        "UK electricity is entirely produced by burning coal in modern power stations.",
+        "Solar panels are the sole source of electricity for UK national grid supply."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How do many thermal power stations in the UK use fossil fuels like natural gas and oil to begin electricity production?",
+      "options": [
+        "They burn natural gas and oil to heat water into steam.",
+        "They react natural gas and oil with ice to release cold air.",
+        "They mix natural gas and oil directly into electric generators.",
+        "They freeze natural gas and oil to produce high-pressure gas."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "What is the correct sequence of mechanical actions that leads to electricity generation in steam power stations?",
+      "options": [
+        "Electric generators push steam, which turns turbines to burn fuel.",
+        "The moving steam in power stations pushes turbines, which drive electric generators that produce electricity.",
+        "Turbines cool down the steam, converting electrical energy into thermal energy.",
+        "Electric generators heat water directly to spin the fuel supply."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Which statement correctly reflects the current status of fossil fuel usage in UK power stations?",
+      "options": [
+        "Coal is the primary fuel burned, while natural gas and oil are prohibited.",
+        "Natural gas and oil are fossil fuels used in power stations; coal is no longer used in UK power stations.",
+        "Coal, oil, and natural gas are all burned in equal quantities today.",
+        "Fossil fuels have been entirely illegal in the UK for over fifty years."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What environmental feature is shared by burning natural gas, oil, waste, and wood as fuels?",
+      "options": [
+        "None of these fuels produce carbon compounds upon burning.",
+        "Natural gas, oil, waste and wood are fuels that produce greenhouse gases and pollutants when burned.",
+        "Only wood produces air pollutants, whereas oil and waste produce none.",
+        "Burning these fuels absorbs existing greenhouse gases from the atmosphere."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Why will renewable energy resources such as wind, solar, and hydroelectricity not run out?",
+      "options": [
+        "Because they are stored in underground reservoirs that never change.",
+        "Renewable energy resources will not run out because they are replenished more quickly than we use them up.",
+        "Because human consumption of energy drops to zero every night.",
+        "Because they are manufactured in power stations using synthetic chemicals."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "unitKey": "12Making imagesPhysics",
-  "generatedAt": "2026-12-16T19:13:55.684704+00:00",
+  "generatedAt": "2026-12-17T15:21:33.456081+00:00",
   "questions": [
     {
       "question": "A student makes a pinhole camera with two tiny pinholes placed very close to each other on the front face instead of one. What will they observe on the screen?",
@@ -1760,6 +1760,226 @@
         "The prism reflects all sunlight back to the Sun without refraction."
       ],
       "correctAnswerIndex": 0,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "What are the main components that make up a basic pinhole camera?",
+      "options": [
+        "A light bulb inside an open cylinder with a convex lens at the front",
+        "An empty, closed box with a tiny hole on the front face and a screen on the back face",
+        "A curved mirror placed inside a transparent glass box with a small shutter",
+        "A box containing two plane mirrors positioned at 45-degree angles to each other"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "How does light travel from a bright object to the screen inside a pinhole camera to form an image?",
+      "options": [
+        "Light moves in curved paths around the edges of the box until it hits the back screen.",
+        "Light bounces off the inside walls of the box repeatedly before forming a focus point.",
+        "Light moves in straight lines from the light source, through the pinhole, to the back screen.",
+        "Light bends sharply toward the centre of the pinhole and spreads evenly across all sides."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "A student pokes a second small pinhole near the first one on the front face of a pinhole camera. What will appear on the back screen?",
+      "options": [
+        "A single image that is twice as sharp as before",
+        "Two separate, dim, inverted images of the object",
+        "A single upright image that is twice as bright",
+        "No image at all because the light rays cancel each other out"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Why does increasing the size of the pinhole make the image on the screen blurry?",
+      "options": [
+        "Light rays stop traveling in straight lines and begin to curve around the pinhole.",
+        "More light passes through the hole from each point on the object in multiple directions, overlapping on the screen.",
+        "Less light enters the box, reducing the contrast between the object and background.",
+        "The larger hole reflects the incoming light back towards the object instead of letting it pass through."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "If an opaque black card covers the top half of a convex lens forming a focused image on a screen, what happens to the image?",
+      "options": [
+        "The bottom half of the image disappears completely.",
+        "The top half of the image disappears completely.",
+        "The complete image is still formed, but it becomes dimmer because less light reaches it.",
+        "The image becomes completely inverted vertically compared to its original state."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "How does a convex lens affect parallel rays of light passing through it?",
+      "options": [
+        "It refracts the rays away from each other so they spread out continuously.",
+        "It refracts the rays so they travel more towards each other, meeting at a focus.",
+        "It reflects the rays back in the exact direction from which they originated.",
+        "It allows the rays to pass through without changing their direction at all."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How does the degree of refraction (bending) vary across different parts of a converging lens?",
+      "options": [
+        "Light refracts more at the edges of the lens than near the centre.",
+        "Light refracts equally across all parts of the lens surface.",
+        "Light refracts most at the exact centre and is not refracted at the edges.",
+        "Light is reflected at the edges and refracted only near the centre."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A person stands 2.0 metres in front of a flat plane mirror. Where does their reflection appear to be located?",
+      "options": [
+        "1.0 metre behind the surface of the mirror, reduced in size.",
+        "2.0 metres behind the surface of the mirror, same size as the person.",
+        "Right on the surface of the mirror, magnified.",
+        "4.0 metres behind the surface of the mirror, inverted vertically."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "When looking directly into a plane mirror, a student raises their right hand. How does the reflection appear?",
+      "options": [
+        "Upright and raising its left hand, due to lateral inversion.",
+        "Upright and raising its right hand, with no inversion.",
+        "Inverted upside-down and raising its right hand.",
+        "Inverted upside-down and raising its left hand."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Why is the reflection formed by a plane mirror described as a virtual image?",
+      "options": [
+        "It can be projected directly onto a paper screen placed behind the mirror.",
+        "It appears where light rays seem to have come from, even though no light actually passes through that position.",
+        "It is formed by real light rays physically intersecting behind the glass.",
+        "It disappears if the observer moves closer to the mirror surface."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "In a ray diagram showing the image formed by a plane mirror, how are virtual rays drawn?",
+      "options": [
+        "As thick continuous solid lines with arrows pointing toward the eye",
+        "As curved lines connecting the object directly to the image",
+        "As dashed lines showing where light rays appear to have come from",
+        "As red solid lines indicating high-intensity light"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A white piece of paper is illuminated by pure blue light in a dark room. What colour will the paper appear, and why?",
+      "options": [
+        "White, because white objects always remain white regardless of lighting.",
+        "Black, because paper absorbs all light that is not white.",
+        "Blue, because white objects reflect all colours of light falling on them.",
+        "Green, because blue light refracts into green on paper surfaces."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "A jacket absorbs red and blue light and reflects green light. How will this jacket appear under a pure red light source in a dark room?",
+      "options": [
+        "Red, because it absorbs the red light and scatters it.",
+        "Green, because its natural material colour never changes.",
+        "Black, because it does not reflect red light.",
+        "Yellow, because red and green light combine on the fabric."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "When a beam of light travels from air into a flat glass block at an angle to the normal, what happens to its direction?",
+      "options": [
+        "It turns away from the normal line inside the glass block.",
+        "It turns towards the normal line inside the glass block.",
+        "It continues in a straight line without any change in direction.",
+        "It reflects entirely backwards along its original incident path."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "When a ray of light exits a flat acrylic block and re-enters the air at an angle to the normal, how does it behave?",
+      "options": [
+        "It turns towards the normal as it speeds up in air.",
+        "It turns away from the normal line as it enters the air.",
+        "It stops abruptly at the boundary surface.",
+        "It bends at a 90-degree angle to the surface boundary."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A ray of light passes through a rectangular glass block with parallel sides at an angle. What is true about the emerging ray compared to the incident ray?",
+      "options": [
+        "The emerging ray travels perpendicular to the incident ray direction.",
+        "The emerging ray travels in its original direction, but is displaced to the side.",
+        "The emerging ray is completely inverted and travels back towards the source.",
+        "The emerging ray travels along the exact same line with zero sideways shift."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "If equal amounts of red light and green light are shone onto a white screen, what secondary colour is produced?",
+      "options": [
+        "Cyan",
+        "Magenta",
+        "Yellow",
+        "White"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "What is the main functional difference between rod cells and cone cells on the retina of the human eye?",
+      "options": [
+        "Rod cells detect brightness, while three types of cone cells detect red, green, or blue light.",
+        "Rod cells detect colour, while cone cells detect movement only.",
+        "Cone cells focus light rays, while rod cells bend light into the optic nerve.",
+        "Cone cells operate only in pitch darkness, while rod cells function in daylight."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "How does a digital display screen produce the colour yellow on a pixel level?",
+      "options": [
+        "By turning on dedicated yellow lights within each pixel.",
+        "By turning on red and green sub-pixels at appropriate brightness levels.",
+        "By illuminating blue pixels at maximum intensity through a yellow filter.",
+        "By turning on red, green, and blue sub-pixels at equal maximum brightness."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "What happens when a narrow beam of white sunlight passes through a transparent triangular glass prism?",
+      "options": [
+        "The light is completely absorbed and turned into heat energy inside the prism.",
+        "The white light is refracted and split up into a visible spectrum of colours.",
+        "The light is reflected in two opposite directions without changing colour.",
+        "The light combines into a single monochromatic beam of yellow light."
+      ],
+      "correctAnswerIndex": 1,
       "learningPointIndex": 31
     }
   ]

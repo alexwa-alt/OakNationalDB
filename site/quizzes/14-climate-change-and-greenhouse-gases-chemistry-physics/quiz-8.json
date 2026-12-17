@@ -1,0 +1,226 @@
+{
+  "unitKey": "14Climate change and greenhouse gasesChemistryPhysics",
+  "generatedAt": "2026-12-17T15:24:47.302576+00:00",
+  "questions": [
+    {
+      "question": "How do scientists calculate global surface temperatures?",
+      "options": [
+        "By taking measurements from tens of thousands of locations worldwide",
+        "By relying on a single weather station near the equator",
+        "By estimating based on weather forecasts",
+        "By measuring temperatures at just ten ocean locations"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "What overall trend in global surface temperatures has been observed since the 1850s industrial revolution?",
+      "options": [
+        "Temperatures have remained completely constant",
+        "Global surface temperatures have been increasing",
+        "Global surface temperatures have been rapidly dropping",
+        "Temperatures drop by five degrees every decade"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Which sources provide data for scientists to study long-term historical temperature changes?",
+      "options": [
+        "Tree rings and ice cores",
+        "River rocks and sand dunes",
+        "Satellite photos from the 1800s",
+        "Modern weather balloons"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "How is carbon dioxide gas released into the atmosphere?",
+      "options": [
+        "By living organisms and when burning fuels",
+        "Only during solar flares",
+        "Only when ocean water freezes",
+        "By wind turbines while spinning"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Where does methane gas come from?",
+      "options": [
+        "It is released by living organisms and from the ground",
+        "It is produced by solar panels",
+        "It is created when sea ice melts",
+        "It is given off by electric vehicle batteries"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "How does methane compare to carbon dioxide as a greenhouse gas?",
+      "options": [
+        "Methane is a more potent greenhouse gas than carbon dioxide",
+        "Methane is much less effective at trapping heat than carbon dioxide",
+        "Methane has no warming effect on the atmosphere",
+        "Methane cools the atmosphere while carbon dioxide warms it"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "What is a potential benefit of reducing greenhouse gas emissions?",
+      "options": [
+        "It can reduce the rate of global warming and may help reverse it",
+        "It will cause sea levels to rise much faster",
+        "It stops renewable energy resources from working",
+        "It will cause the Earth's atmosphere to disappear"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "What important effect do greenhouse gases have on Earth's atmosphere?",
+      "options": [
+        "They keep the atmosphere warmer than it would be without them",
+        "They freeze the oceans completely during winter",
+        "They block all light from reaching the ground",
+        "They remove oxygen from the air"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Why does the increased melting of ice sheets cause sea levels to rise?",
+      "options": [
+        "It moves more water into the sea",
+        "It pushes ocean floors downward",
+        "It makes sea water turn into salt",
+        "It increases the speed of ocean currents"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Why does the melting of sea ice during summer NOT raise sea levels?",
+      "options": [
+        "Sea ice is already in the water, so melting it does not add extra water volume",
+        "Sea ice turns into gas instantly when melted",
+        "Sea ice consists of fresh water which evaporates immediately",
+        "Sea ice absorbs ocean water as it melts"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Besides melting ice sheets, what else causes sea levels to rise as temperatures increase?",
+      "options": [
+        "Warmer oceans and seas expand",
+        "Ships displace more water in warm weather",
+        "Warm oceans freeze and expand",
+        "Increased rainfall shrinks the sea floor"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Besides greenhouse gases, what else is produced when transport fuels are burned?",
+      "options": [
+        "Other pollutant gases and particulates",
+        "Pure oxygen and nitrogen gas",
+        "Salt rock and steam",
+        "Ozone-layer repairing minerals"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which statement correctly compares petrol/diesel vehicles with electric vehicles?",
+      "options": [
+        "Petrol and diesel vehicles burn fuels, while electric vehicles do not directly burn fuel",
+        "Electric vehicles burn petrol internally to drive",
+        "Petrol vehicles run on electricity stored in fuel tanks",
+        "Neither type of vehicle requires energy to move"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "What takes place during carbon capture and storage (CCS)?",
+      "options": [
+        "CO2 is separated from emissions and stored in deep underground locations",
+        "CO2 is turned into liquid petrol at filling stations",
+        "CO2 is released into the upper atmosphere to cool it",
+        "CO2 is trapped inside car tyres to maintain pressure"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What is a major limitation of carbon capture and storage?",
+      "options": [
+        "It is very expensive to implement",
+        "It increases CO2 emissions into the air",
+        "It can only be used on electric bicycles",
+        "It prevents wind turbines from turning"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Approximately what proportion of global greenhouse gas emissions is produced by the energy sector?",
+      "options": [
+        "Approximately 75%",
+        "Approximately 25%",
+        "Approximately 10%",
+        "Approximately 95%"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "Under what conditions will a car consume more energy to travel a distance of 100 km?",
+      "options": [
+        "If it is heavier or travels at higher speeds",
+        "If it travels at very slow speeds while light",
+        "If its tyres are properly inflated",
+        "If it carries no extra weight and drives steadily"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "How does keeping car tyres inflated to the correct pressure affect energy use?",
+      "options": [
+        "The car uses less energy",
+        "The car uses double the amount of energy",
+        "The car burns electricity instead of fuel",
+        "It has no effect on energy consumption"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "Why will renewable energy resources not run out?",
+      "options": [
+        "They are replenished more quickly than we use them up",
+        "They are kept in giant underground storage vaults",
+        "They are created artificially from plastic waste",
+        "They are only used during daylight hours"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "How do solar panels produce electricity differently from wind turbines?",
+      "options": [
+        "Solar panels produce electricity without using electric generators",
+        "Solar panels burn coal to spin generators",
+        "Solar panels rely on falling water to spin coils of wire",
+        "Solar panels use high-pressure steam to generate power"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 33
+    }
+  ]
+}
