@@ -1,6 +1,6 @@
 {
   "unitKey": "4Plant nutrition and photosynthesisBiology",
-  "generatedAt": "2026-11-13T16:36:23.394740+00:00",
+  "generatedAt": "2026-12-22T16:11:03.604744+00:00",
   "questions": [
     {
       "question": "A student examines a plant cell under a microscope and identifies small, green structures within the cytoplasm. What are these structures, and in which part of the plant are they most abundant?",
@@ -2200,6 +2200,226 @@
         "They make oxygen gas, which serves as their primary structural building block."
       ],
       "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A microscopic examination of a leaf shows green cellular organelles scattered inside plant cells. What structural component of leaf cells are these organelles?",
+      "options": [
+        "Chloroplasts",
+        "Stomata",
+        "Cell walls",
+        "Vacuoles"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A biologist tracks carbon atoms entering a leaf cell. In which specific cellular organelle will these carbon atoms be synthesized into sugar molecules during photosynthesis?",
+      "options": [
+        "Mitochondrion",
+        "Chloroplast",
+        "Nucleus",
+        "Ribosome"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "A plant has a genetic mutation that prevents it from synthesizing chlorophyll inside its chloroplasts. Which immediate functional failure will occur in this plant?",
+      "options": [
+        "It cannot absorb water through its roots",
+        "It cannot absorb light energy for photosynthesis",
+        "It cannot diffuse carbon dioxide through stomata",
+        "It cannot absorb minerals from the soil"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Why does having thin leaves benefit a plant's ability to perform photosynthesis efficiently?",
+      "options": [
+        "It increases the absorption of liquid water through leaf surfaces",
+        "It prevents oxygen from escaping the plant during the night",
+        "It allows light to easily reach cells containing chloroplasts",
+        "It reduces the distance roots must travel to absorb minerals"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Plant A has broad, wide leaves, while Plant B has tiny, narrow needles. Assuming both receive equal light intensity per unit area, why can Plant A capture light energy faster?",
+      "options": [
+        "Its leaves contain more liquid water for absorption",
+        "Its broad leaves block carbon dioxide from escaping",
+        "Its leaf cells lack cell walls to maximize light intake",
+        "Its larger leaf surface area exposes more area to absorb light"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "An experiment places a leaf in a sealed glass container with a gas sensor under daylight. Which gas decreases in concentration inside the container because the leaf takes it in for photosynthesis?",
+      "options": [
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen",
+        "Water vapor"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A leaf placed underwater in bright light releases small gas bubbles into the water. What gas makes up these bubbles as a product of photosynthesis?",
+      "options": [
+        "Methane",
+        "Carbon dioxide",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "During daylight, a leaf constantly absorbs carbon dioxide gas and releases oxygen gas across its outer surface layer. What biological term describes this overall movement of gases?",
+      "options": [
+        "Transpiration",
+        "Respiration",
+        "Fermentation",
+        "Gas exchange"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Microscopic openings on the surface of a leaf open and close to allow carbon dioxide to enter and oxygen to exit. What are these small holes called?",
+      "options": [
+        "Chloroplasts",
+        "Stomata",
+        "Root hairs",
+        "Vacuoles"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "How do molecules of carbon dioxide gas enter a leaf when stomata are open?",
+      "options": [
+        "By active transport using cellular energy to pump gas molecules",
+        "By diffusion from an area of higher concentration to lower concentration",
+        "By bulk liquid flow powered by root pressure",
+        "By osmosis through hydrophobic cell walls"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Unlike animals that must eat other organisms, green plants make their own food using light energy. What term best classifies plants based on this ability?",
+      "options": [
+        "Consumers",
+        "Decomposers",
+        "Producers",
+        "Saprotrophs"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A potted plant is supplied with plenty of water and carbon dioxide, but placed in complete darkness for three days. Why does photosynthesis stop completely?",
+      "options": [
+        "Stomata cannot open when water is present without soil minerals",
+        "Photosynthesis can only happen when there is light",
+        "Water molecules break down automatically without sunlight",
+        "Carbon dioxide turns into a solid inside chloroplasts in the dark"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Which statement best describes the nature of photosynthesis inside green plant cells?",
+      "options": [
+        "It is a physical mixture of water and air on the leaf surface",
+        "It is a single mechanical step powered by root pressure",
+        "It is an osmotic movement of food from soil to leaves",
+        "It is a series of chemical reactions that take place inside cells"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "During photosynthesis, water and carbon dioxide are transformed into glucose and oxygen. Which list correctly categorizes these chemical substances?",
+      "options": [
+        "Reactants: water and carbon dioxide; Products: oxygen and glucose",
+        "Reactants: oxygen and glucose; Products: water and carbon dioxide",
+        "Reactants: light and water; Products: carbon dioxide and glucose",
+        "Reactants: water and glucose; Products: oxygen and carbon dioxide"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Why is the word summary 'carbon dioxide + water -> glucose + oxygen' considered a useful model of photosynthesis?",
+      "options": [
+        "It lists every single intermediate chemical formed during cellular metabolism",
+        "It simplifies a complex series of many chemical reactions into a clear summary of reactants and products",
+        "It proves that light is a physical reactant consumed as mass",
+        "It describes the exact microscopic shape and layout of a leaf"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which complete set of requirements must a green plant obtain from its environment to stay alive and grow healthily?",
+      "options": [
+        "Carbon dioxide, glucose, minerals, and darkness",
+        "Sugar, water, nitrogen gas, and shade",
+        "Light, air, water, and minerals",
+        "Light, organic food, soil, and oxygen only"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which statement correctly describes how a plant takes in light, gases, water, and minerals from its environment?",
+      "options": [
+        "Light and water enter through leaves, while gases and minerals enter through roots",
+        "All four factors are absorbed exclusively through root hairs",
+        "Minerals and gases enter through leaves, while light and water enter through roots",
+        "Light and gases are taken in through leaves, while water and minerals are taken in through roots"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A gardener waters a plant with a liquid solution containing dissolve minerals. Why is it scientifically incorrect to refer to these minerals as 'plant food'?",
+      "options": [
+        "Water and minerals are not food, but plants produce their own food",
+        "Water and minerals provide all energy needs directly without needing food",
+        "Minerals are toxic substances that destroy glucose molecules",
+        "Soil minerals are absorbed by leaves rather than used for nutrition"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "How does a plant's method of obtaining food differ from that of an animal?",
+      "options": [
+        "Plants absorb premade organic food from soil, whereas animals manufacture food using light",
+        "Plants do not take in food from their surroundings because they are producers that make their own food",
+        "Plants obtain food by absorbing carbon dioxide through roots, whereas animals ingest soil minerals",
+        "Both plants and animals ingest solid food, but plants digest it inside chloroplasts"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What type of chemical substance is the food made by plants during photosynthesis, and how does the plant use it?",
+      "options": [
+        "It is a mineral salt used to absorb sunlight directly",
+        "It is carbon dioxide gas stored to cool the plant",
+        "It is a carbohydrate used for growth and as a source of energy",
+        "It is liquid water used to build cell walls"
+      ],
+      "correctAnswerIndex": 2,
       "learningPointIndex": 19
     }
   ]

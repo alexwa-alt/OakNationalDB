@@ -1,0 +1,226 @@
+{
+  "unitKey": "5MaterialsChemistry",
+  "generatedAt": "2026-12-22T16:22:21.167942+00:00",
+  "questions": [
+    {
+      "question": "What happens to a catalyst during a chemical reaction?",
+      "options": [
+        "It is completely consumed as a reactant.",
+        "It speeds up the reaction without being used up or changed chemically.",
+        "It slows down the reaction and is transformed into a new element.",
+        "It freezes the reaction mixture permanently."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Which statement best describes how catalysts function for different chemical reactions?",
+      "options": [
+        "One single catalyst can speed up any chemical reaction.",
+        "Catalysts only work when mixed with acidic solutions.",
+        "Catalysts are specific to particular reactions, so different reactions need different catalysts.",
+        "Any metal can act as a catalyst for every reaction."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "What are biological catalysts that speed up chemical reactions inside living cells called?",
+      "options": [
+        "Monomers",
+        "Polymers",
+        "Alloys",
+        "Enzymes"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "What occurs during a displacement reaction involving metal salts in solution?",
+      "options": [
+        "A less reactive metal displaces a more reactive metal from its salt.",
+        "A more reactive metal displaces a less reactive metal from its salt.",
+        "Both metals combine to form a new gas.",
+        "The solution evaporates instantly to form a solid alloy."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "What are the products when magnesium reacts with copper sulfate solution in a displacement reaction?",
+      "options": [
+        "Copper sulfate and magnesium oxide",
+        "Magnesium sulfate and copper",
+        "Copper hydroxide and hydrogen gas",
+        "Magnesium oxide and sulfur dioxide"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "How can scientists use displacement reactions in chemistry?",
+      "options": [
+        "To measure the boiling point of liquids",
+        "To confirm the relative position of a metal in the reactivity series",
+        "To create biological enzymes in a lab",
+        "To turn soft clay into hard ceramics"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "What is a metal ore?",
+      "options": [
+        "A synthetic plastic made from long chains of monomers",
+        "A pure liquid metal found underground",
+        "A rock that contains a metal in a form from which it can be extracted",
+        "A mixture of gases trapped inside volcanic ash"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Under what condition can carbon be used to extract a metal from its ore?",
+      "options": [
+        "When carbon is less reactive than the metal",
+        "When carbon is more reactive than the metal",
+        "Only when the metal is a liquid at room temperature",
+        "Carbon can extract any metal regardless of reactivity"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Which combination of properties is typical of metals?",
+      "options": [
+        "Soft, brittle, transparent, and electrical insulators",
+        "Liquid at all temperatures, flammable, and non-ductile",
+        "Good conductors of heat and electricity, strong, shiny, malleable, and ductile",
+        "Low density, flexible, porous, and non-conductive"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "How are ceramics produced from soft substances?",
+      "options": [
+        "By adding plasticisers to make them flexible",
+        "By heating them so they become hard and brittle",
+        "By dissolving them in water to form long polymer chains",
+        "By freezing them until they become shiny and malleable"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which statement about plastics is correct?",
+      "options": [
+        "All plastics are made of pure metallic elements.",
+        "Plastics are made from polymers and come in many types with varied properties.",
+        "Plastics are natural minerals found in metallic ores.",
+        "Every type of plastic has identical physical and chemical properties."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "What is an alloy?",
+      "options": [
+        "A pure non-metallic element found in living cells",
+        "A long chain molecule made from small monomer units",
+        "A mixture of elements that includes at least one metal",
+        "A soft rock containing unreactive noble gases"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Why are composite materials manufactured?",
+      "options": [
+        "To combine materials and produce a new material with improved properties",
+        "To decrease the strength and flexibility of existing metals",
+        "To separate polymers into individual monomers",
+        "To prevent displacement reactions from taking place"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "What are polymers made of?",
+      "options": [
+        "Large metal crystals joined by ionic bonds",
+        "Small molecules called monomers joined together to form very long chains",
+        "Soft clay particles baked at high temperatures",
+        "Mixtures of carbon and unreactive metal ores"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Why do some polymers have high melting points?",
+      "options": [
+        "Because their molecules contain free-moving electrons",
+        "Because their molecules are hard to separate from one another",
+        "Because they are made from soft ceramic substances",
+        "Because they easily dissolve in copper sulfate solution"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which statement about the origin of polymers is true?",
+      "options": [
+        "Polymers can only be produced synthetically in factories.",
+        "Polymers are exclusively found naturally in rocks.",
+        "Polymers can be made synthetically, but some also occur naturally.",
+        "All natural polymers are metallic elements."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "What effect does adding a plasticiser have on a polymer?",
+      "options": [
+        "It forms cross-links that lock the chains rigidly in place.",
+        "It gets between polymer molecules, allowing them to move over each other more easily.",
+        "It turns the polymer into a ceramic material when heated.",
+        "It causes the polymer to displace copper from copper sulfate."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "How do cross-links between polymer molecules affect the material's physical properties?",
+      "options": [
+        "They make the polymer softer and much more flexible.",
+        "They cause the polymer to melt at room temperature.",
+        "They make the polymer harder and less flexible.",
+        "They turn the polymer into a good conductor of electricity."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "What products are formed when a reactive metal reacts with an acid?",
+      "options": [
+        "A metal oxide and oxygen gas",
+        "A metal hydroxide and carbon dioxide",
+        "A metal salt and hydrogen gas",
+        "A composite material and water"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "When certain metals react with water, what are the resulting products?",
+      "options": [
+        "A metal hydroxide and hydrogen gas",
+        "A metal salt and oxygen gas",
+        "A metal oxide and carbon monoxide",
+        "A polymer and carbon dioxide"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 19
+    }
+  ]
+}

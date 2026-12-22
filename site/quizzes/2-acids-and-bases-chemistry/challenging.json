@@ -1,6 +1,6 @@
 {
   "unitKey": "2Acids and basesChemistry",
-  "generatedAt": "2026-11-11T16:23:48.378637+00:00",
+  "generatedAt": "2026-12-22T16:00:13.877766+00:00",
   "questions": [
     {
       "question": "A scientist is testing an unknown powder. She adds it to an acid and finds that a chemical reaction occurs, forming water and a compound called a salt. Based on this observation, what category of substance must the powder be?",
@@ -1541,6 +1541,226 @@
       ],
       "correctAnswerIndex": 0,
       "learningPointIndex": 32
+    },
+    {
+      "question": "Solution A has a pH of 1, while Solution B has a pH of 3. How does the hydrogen concentration of Solution A compare to Solution B?",
+      "options": [
+        "Solution A is 2 times more acidic than Solution B.",
+        "Solution A is 20 times more acidic than Solution B.",
+        "Solution A is 100 times more acidic than Solution B.",
+        "Solution A is 1000 times more acidic than Solution B."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "Four unlabelled acid samples have different hydrogen ion concentrations. Which sample will record the lowest pH value?",
+      "options": [
+        "The sample with the highest concentration of hydrogen.",
+        "The sample with the lowest concentration of hydrogen.",
+        "The sample with an equal concentration of hydrogen and hydroxide.",
+        "The sample that has been diluted with pure water to lower its concentration."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "A student tests an unknown solution. Blue litmus paper dipped into it turns red, while red litmus paper dipped into it stays red. What type of solution is being tested?",
+      "options": [
+        "An alkaline solution",
+        "An acidic solution",
+        "A neutral solution",
+        "Pure water"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Which word equation correctly represents the reaction between zinc metal and sulfuric acid?",
+      "options": [
+        "zinc + sulfuric acid -> zinc sulfate + water",
+        "zinc + sulfuric acid -> zinc sulfate + hydrogen",
+        "zinc + sulfuric acid -> zinc oxide + carbon dioxide",
+        "zinc + sulfuric acid -> zinc sulfide + oxygen"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "During an experiment involving a metal reacting with an acid, a gas is trapped in a test tube. Which observation confirms that the gas produced is hydrogen?",
+      "options": [
+        "A glowing splint relights when placed in the tube.",
+        "A lit splint introduced to the gas creates a squeaky pop sound.",
+        "The gas turns limewater milky when bubbled through it.",
+        "Damp red litmus paper inserted into the gas turns blue."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Calcium carbonate is mixed with dilute hydrochloric acid in a flask connected to a delivery tube. What three substances are produced in this reaction?",
+      "options": [
+        "Metal salt, oxygen gas, and water",
+        "Metal salt, hydrogen gas, and carbon dioxide",
+        "Metal salt, water, and carbon dioxide",
+        "Metal oxide, water, and hydrogen gas"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "To confirm that a gas collected from a reaction is carbon dioxide, a student bubbles it through a clear liquid. What liquid should be used, and what visual change indicates a positive result?",
+      "options": [
+        "Universal indicator, which turns bright red.",
+        "Limewater, which changes from clear to cloudy (milky).",
+        "Water, which forms visible bubbles that pop with a squeaky sound.",
+        "Pure alcohol, which turns dark blue."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Over many decades, a marble statue exposed to acid rain gradually deteriorates and loses detail. Which chemical process accounts for the erosion of the marble structure?",
+      "options": [
+        "Acid rain reacts with marble to produce a salt, water, and carbon dioxide, consuming marble in the process.",
+        "Acid rain dissolves marble directly into pure metal and oxygen gas without forming a salt.",
+        "Acid rain converts marble into an alkali, which turns blue litmus paper red and hardens the stone.",
+        "Acid rain reacts with marble to form hydrogen gas, which explodes and chips away the stone."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which pair correctly matches the chemical formula and standard state symbol for aqueous sodium hydroxide and aqueous hydrochloric acid?",
+      "options": [
+        "NaOH(s) and HCl(g)",
+        "NaOH(aq) and HCl(aq)",
+        "NaOH(l) and HCl(l)",
+        "NaO(aq) and H2Cl(aq)"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "If potassium hydroxide (a base containing potassium) reacts completely with hydrochloric acid, what is the correct name of the metal salt formed?",
+      "options": [
+        "Potassium hydroxide",
+        "Hydrogen chloride",
+        "Potassium chloride",
+        "Sodium chloride"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "In the chemical reaction equation: CaCO3(s) + 2HCl(aq) -> CaCl2(aq) + H2O(l) + CO2(g), what state is the hydrochloric acid (HCl) in?",
+      "options": [
+        "Solid state",
+        "Pure liquid state",
+        "Gas state",
+        "In aqueous solution"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Copper oxide (a metal oxide) is added to warm sulfuric acid until no more dissolves. What products are formed in this chemical reaction?",
+      "options": [
+        "Copper sulfate salt and water",
+        "Copper sulfate salt and hydrogen gas",
+        "Copper carbonate and carbon dioxide",
+        "Copper metal and oxygen gas"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "Sulfur dioxide is a non-metal oxide gas. When sulfur dioxide gas dissolves in water, what type of solution is produced?",
+      "options": [
+        "An alkaline solution with a high pH",
+        "A neutral solution with a pH of 7",
+        "An acidic solution with a low pH",
+        "A basic solution that turns red litmus paper blue"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "A technician adds red cabbage indicator solution to three unlabelled test tubes containing liquid X, liquid Y, and liquid Z. Liquid X turns pink, liquid Y remains purple, and liquid Z turns green. What can be concluded?",
+      "options": [
+        "Liquid X is neutral, liquid Y is acidic, liquid Z is alkaline.",
+        "Liquid X is alkaline, liquid Y is neutral, liquid Z is acidic.",
+        "Liquid X is acidic, liquid Y is neutral, liquid Z is alkaline.",
+        "Liquid X is acidic, liquid Y is alkaline, liquid Z is neutral."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "How does an alkali differ from a general base?",
+      "options": [
+        "An alkali is an insoluble base that forms solid precipitates in water.",
+        "An alkali is a soluble base that dissolves in water to form an alkaline solution.",
+        "An alkali reacts only with metals, whereas bases react only with acids.",
+        "An alkali has a pH lower than 7, whereas bases have a pH of 7."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Magnesium ribbon is added to a test tube of hydrochloric acid. Which set of observations correctly describes what occurs during this reaction?",
+      "options": [
+        "Bubbles of gas form, the temperature decreases (endothermic), and the magnesium increases in mass.",
+        "Bubbles of gas form, the mixture warms up (exothermic), and the magnesium reduces in size (disappears).",
+        "No gas forms, the temperature remains unchanged, and the magnesium dissolves without reacting.",
+        "The solution turns dark purple, heat is absorbed, and the magnesium turns into marble."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "What atomic composition defines a carbonate group in chemical compounds?",
+      "options": [
+        "Two carbon atoms bonded to two oxygen atoms",
+        "One carbon atom bonded to three oxygen atoms",
+        "Three carbon atoms bonded to one oxygen atom",
+        "One carbon atom bonded to two hydrogen atoms and one oxygen atom"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Calcium oxide is classified as a metal oxide. What types of atoms are bonded together to form calcium oxide?",
+      "options": [
+        "Metal atoms bonded to hydrogen atoms",
+        "Metal atoms bonded to oxygen atoms",
+        "Non-metal atoms bonded to carbon atoms",
+        "Hydrogen atoms bonded to oxygen atoms"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What does the abbreviation 'pH' stand for, and which element is present in all acids?",
+      "options": [
+        "'Percentage of helium'; helium is present in all acids.",
+        "'Potential of hydrogen'; hydrogen is present in all acids.",
+        "'Pressure of hydrogen'; oxygen is present in all acids.",
+        "'Power of hydroxide'; carbon is present in all acids."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "Why must safety goggles and protective gloves be worn when handling concentrated solutions of acids and alkalis in a laboratory?",
+      "options": [
+        "They are highly flammable and catch fire on contact with air.",
+        "They are corrosive and can cause chemical burns to skin and eyes.",
+        "They evaporate rapidly into toxic noble gases.",
+        "They react violently with glass test tubes on contact."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
     }
   ]
 }
