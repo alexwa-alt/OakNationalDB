@@ -1,6 +1,6 @@
 {
   "unitKey": "3Magnets and electromagnetsPhysics",
-  "generatedAt": "2026-12-22T16:07:38.716775+00:00",
+  "generatedAt": "2026-12-23T15:54:19.243354+00:00",
   "questions": [
     {
       "question": "An engineer is designing two electromagnets, A and B. Both use the same type of wire and are connected to identical 6V power supplies. Electromagnet A has 100 turns of wire wrapped over 5 cm, while electromagnet B has 200 turns of wire wrapped over the same length. Assuming current is kept constant, why is electromagnet B stronger than A?",
@@ -2200,6 +2200,226 @@
         "The iron core permanently loses its atoms, releasing its magnetic hold on the striker."
       ],
       "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "A student builds two electromagnets, A and B. Both use identical iron cores, the same electrical current, and insulated wire. Electromagnet A has 50 turns wrapped across 5 cm, while Electromagnet B has 100 turns wrapped across 5 cm. Which statement correctly compares their magnetic strength?",
+      "options": [
+        "Electromagnet A has a stronger magnetic field because fewer turns allow current to flow faster.",
+        "Electromagnet B has a stronger magnetic field because it has more turns of wire in its coil.",
+        "Both electromagnets have identical field strengths because the overall length of the coil is the same.",
+        "Electromagnet A is stronger because using less wire decreases electrical resistance."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A variable resistor is added to the circuit of an electromagnet. When the resistance is reduced, the current through the coil increases from 0.5 A to 2.0 A. What effect does this change have on the magnetic field?",
+      "options": [
+        "The magnetic field strength decreases because the wire gets hotter and loses magnetism.",
+        "The magnetic field strength remains unchanged because field strength depends only on turns.",
+        "The magnetic field strength increases because a greater current flows through the coil.",
+        "The magnetic field reverses its direction completely due to the higher current flow."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Two coils of insulated wire are wrapped around identical plastic cylinders using equal total lengths of wire and the same current. In Coil X, turns are spaced 1 mm apart. In Coil Y, turns are spaced 5 mm apart. How do their magnetic fields compare?",
+      "options": [
+        "Coil X has a stronger magnetic field because its coils of wire are more closely spaced.",
+        "Coil Y has a stronger magnetic field because the magnetic field is spread over a larger distance.",
+        "Coil Y has a stronger magnetic field because wider spacing reduces interference between turns.",
+        "Both coils produce magnetic fields of identical strength because they use equal lengths of wire."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A student constructs a solenoid using uninsulated bare copper wire wrapped tightly around an iron nail so that adjacent turns touch each other. When connected to a battery, the electromagnet fails to pick up steel paperclips. Why did it fail?",
+      "options": [
+        "Bare copper is a non-magnetic metal and therefore cannot produce any magnetic effects.",
+        "Wrapping bare wire directly around iron causes the magnetic poles of the iron to cancel out.",
+        "The bare wire creates a permanent magnet instead of an electromagnet, preventing attraction.",
+        "Current shortcuts directly across adjacent touching turns instead of flowing around the loops."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Why does replacing a wooden core with a soft iron core significantly increase the picking-up power of an electromagnet?",
+      "options": [
+        "Soft iron reduces the electrical resistance of the wire coil, letting more current pass through.",
+        "The soft iron core becomes magnetised when the electric current is turned on, adding to the field.",
+        "Soft iron conducts electricity into paperclips, creating a secondary circuit that pulls them in.",
+        "Soft iron retains permanent magnetism so the coil no longer requires electricity to attract objects."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A student places a small directional compass directly above a straight copper wire. When the switch is closed and current flows through the wire, the compass needle deflects. What fundamental principle explains this observation?",
+      "options": [
+        "Electric charge flows directly from the wire into the compass needle.",
+        "The copper wire becomes a permanent magnet whenever it is connected to a battery.",
+        "An electric current in a wire produces a magnetic field surrounding the wire.",
+        "The heat generated by current in the wire expands the air, pushing the compass needle."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A single straight wire carrying a 2 A current produces a weak magnetic field. When the same wire is wound into a tightly formed 20-loop coil carrying 2 A, the magnetic field is much stronger. Why does coiling the wire increase the field strength?",
+      "options": [
+        "The magnetic field around each loop adds together to build a stronger overall field.",
+        "Coiling the wire increases the velocity of electrons moving through the wire.",
+        "Coiling the wire concentrates all the electrical charge at the center of the cylinder.",
+        "The total electrical current increases proportionally with each loop added to the coil."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "A scrap yard crane uses a massive electromagnet to lift scrap metal into a crusher, then drops the metal cleanly into the machine. Which property makes an electromagnet suitable for this task compared to a permanent magnet?",
+      "options": [
+        "An electromagnet attracts non-magnetic materials like aluminum and plastic while turned on.",
+        "An electromagnet does not require any source of energy once it is switched on.",
+        "An electromagnet can be turned on with an electric current to pick up metal, and turned off to release it.",
+        "An electromagnet only attracts iron objects when it is moving downward toward the ground."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "An unmarked rectangular bar is known to be a permanent magnet. If it is cut completely in half perpendicular to its length, what will be true about the two resulting pieces?",
+      "options": [
+        "One piece will contain only a north-seeking pole and the other only a south-seeking pole.",
+        "Both pieces will each possess a north-seeking pole and a south-seeking pole.",
+        "Both pieces will lose all magnetic properties and become non-magnetic iron.",
+        "The outer ends will remain magnetic while the cut ends will have no magnetic poles at all."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A student tests four pairs of magnetic poles placed close to each other. Which of the following observations correctly matches the fundamental law of magnetic poles?",
+      "options": [
+        "Two south-seeking poles attract each other, while a north-seeking and south-seeking pole repel.",
+        "Two north-seeking poles attract each other, while a north-seeking and south-seeking pole repel.",
+        "Like magnetic poles attract each other, while unlike magnetic poles exert no force on each other.",
+        "A north-seeking pole and a south-seeking pole attract each other, while two north-seeking poles repel."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A student brings the north pole of a strong bar magnet near an unmarked metal paperclip and observes attraction. Next, the student turns the magnet around and brings the south pole near the same paperclip. What will happen?",
+      "options": [
+        "The paperclip is repelled by the south pole because magnetic materials carry a permanent north pole.",
+        "The paperclip is attracted to the south pole because magnetic materials are attracted to both poles.",
+        "The paperclip experiences no force at all because magnetic attraction only works with north poles.",
+        "The paperclip is repelled because reversing the magnet reverses the paperclip's electric charge."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A lab tray contains samples of pure copper, iron, cobalt, nickel, zinc, and aluminum. Which of these pure metallic elements will be attracted to a bar magnet?",
+      "options": [
+        "Only iron, cobalt, and nickel are magnetic metals; copper, zinc, and aluminum are non-magnetic.",
+        "All metal elements are magnetic, so all six samples will be attracted to the bar magnet.",
+        "Only iron and aluminum are magnetic metals, while cobalt, nickel, copper, and zinc are non-magnetic.",
+        "Only copper and iron are magnetic metals because they are good electrical conductors."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A hiker uses a liquid-filled magnetic compass. When held level and stationary away from external iron objects, the north-seeking end of the compass needle points toward Earth's geographic North. Why does this occur?",
+      "options": [
+        "The compass needle is attracted by gravitational pull towards the high elevation at the North Pole.",
+        "The compass needle is pushed by global prevailing wind patterns blowing toward the equator.",
+        "A north-seeking pole points toward the North Pole because Earth has a magnetic field.",
+        "The Sun's gravity pulls the magnetized compass needle constantly toward the Arctic region."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "A student places several small plotting compasses around a bar magnet. What determines the alignment of each compass needle?",
+      "options": [
+        "Each needle points directly toward the center of the bar magnet regardless of its position.",
+        "The needle of a plotting compass lines up with the magnetic field of a magnet.",
+        "Each needle points strictly toward geographic North, unaffected by the bar magnet's presence.",
+        "The needles spin continuously because the bar magnet creates a rotating magnetic vortex."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "When mapping the magnetic field around a bar magnet using field lines, which rule correctly describes the path of a magnetic field line outside the magnet?",
+      "options": [
+        "A magnetic field line starts at the south-seeking pole and terminates at the north-seeking pole.",
+        "A magnetic field line radiates outward from both poles into space without returning to the magnet.",
+        "A magnetic field line can be followed from the north-seeking pole to the south-seeking pole.",
+        "A magnetic field line forms circles centered exclusively at the exact midpoint of the magnet."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "On a diagram showing magnetic field lines around a magnet, small arrows are drawn on the lines. What do these arrow directions represent?",
+      "options": [
+        "The direction of force that would act on the north-seeking pole of another magnet placed there.",
+        "The direction of electric current flowing inside the permanent bar magnet.",
+        "The direction of force that would act on a positively charged electrostatic particle.",
+        "The direction of force that would act on the south-seeking pole of another magnet placed there."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A student maps the magnetic field around an isolated rectangular bar magnet. Which statement correctly describes the spatial distribution of this magnetic field?",
+      "options": [
+        "The magnetic field is twice as strong at the north-seeking pole than at the south-seeking pole.",
+        "The magnetic field of a bar magnet is symmetrical.",
+        "The magnetic field exists only on the north side of the magnet, with zero field on the south side.",
+        "The magnetic field lines are randomly distributed without any repeating geometric symmetry."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "A student draws a diagram of magnetic field lines around two nearby magnets. Which rule must the student follow to ensure the diagram is physically correct?",
+      "options": [
+        "Magnetic field lines can cross each other where the magnetic field is exceptionally strong.",
+        "Magnetic field lines can start and end abruptly in empty air around the magnet.",
+        "Magnetic field lines cross over each other at right angles near the midpoint between two poles.",
+        "Magnetic field lines do not cross over and are continuous."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A high-security door uses an electromagnetic lock system. When a valid keycard is swiped, the door unlocks. How does the electromagnetic lock operate?",
+      "options": [
+        "Swiping the keycard demagnetizes a permanent magnet inside the lock permanently.",
+        "An electromagnetic door lock uses an electromagnet to pull a magnetic bolt to unlock a door.",
+        "The electromagnet turns on to push a non-magnetic wooden latch into the door frame.",
+        "The electromagnet melts a metallic pin inside the door frame using extreme resistance heat."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "In an electric bell mechanism, what happens immediately as the electromagnet moves the striker to hit the bell?",
+      "options": [
+        "As an electromagnet moves the striker in an electric bell, it breaks its own circuit to let the striker spring back.",
+        "The electromagnet permanently magnetizes the bell so it continues ringing indefinitely.",
+        "Current increases rapidly, causing the electromagnet to push the striker away forcefully.",
+        "The circuit reverses current flow, causing the poles of the electromagnet to swap."
+      ],
+      "correctAnswerIndex": 0,
       "learningPointIndex": 21
     }
   ]

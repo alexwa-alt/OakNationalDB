@@ -1,6 +1,6 @@
 {
   "unitKey": "4Plant nutrition and photosynthesisBiology",
-  "generatedAt": "2026-12-22T16:11:03.604744+00:00",
+  "generatedAt": "2026-12-23T15:59:41.963154+00:00",
   "questions": [
     {
       "question": "A student examines a plant cell under a microscope and identifies small, green structures within the cytoplasm. What are these structures, and in which part of the plant are they most abundant?",
@@ -2420,6 +2420,226 @@
         "It is liquid water used to build cell walls"
       ],
       "correctAnswerIndex": 2,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A scientist examines a leaf under a microscope and observes specialized cell structures responsible for carrying out food production. Which structures is the scientist observing?",
+      "options": [
+        "Chloroplasts",
+        "Stomata",
+        "Minerals",
+        "Root hairs"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "In which cellular structure does the process of photosynthesis occur inside plant cells?",
+      "options": [
+        "Cell membrane",
+        "Chloroplasts",
+        "Stomata",
+        "Vacuole"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "If a plant cannot form chlorophyll inside its chloroplasts, which specific function is interrupted?",
+      "options": [
+        "Absorbing water from the soil",
+        "Absorbing light for photosynthesis",
+        "Releasing carbon dioxide into the atmosphere",
+        "Transporting minerals up the stem"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Why is having thin leaves beneficial for a plant performing photosynthesis?",
+      "options": [
+        "It prevents water from evaporating out of the plant",
+        "It allows light to pass through to cells containing chloroplasts",
+        "It traps carbon dioxide inside the stem",
+        "It helps the plant absorb minerals directly from rainwater"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Plant A has broad, flat leaves while Plant B has thin, needle-like leaves. How does Plant A's leaf structure assist in photosynthesis compared to Plant B?",
+      "options": [
+        "Its larger surface area absorbs more light for photosynthesis",
+        "Its broad shape prevents oxygen from escaping",
+        "Its leaves absorb liquid water directly from the surrounding air",
+        "Its large shape protects chloroplasts from light damage"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A sealed glass container holding a plant in sunlight shows a steady decrease in carbon dioxide levels. What explains this observation?",
+      "options": [
+        "Carbon dioxide breaks down into soil minerals",
+        "Plant leaves take in carbon dioxide gas from the air for photosynthesis",
+        "Stomata absorb carbon dioxide to turn it into liquid water",
+        "Chloroplasts destroy carbon dioxide to cool the leaf"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Gas bubbles are observed emerging from an underwater plant placed under a bright lamp. Which gas is being produced and released into the environment during photosynthesis?",
+      "options": [
+        "Carbon dioxide gas",
+        "Oxygen gas",
+        "Nitrogen gas",
+        "Water vapour"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "When plant leaves absorb carbon dioxide and release oxygen, what is this overall exchange of gases called?",
+      "options": [
+        "Diffusion",
+        "Gas exchange",
+        "Transpiration",
+        "Respiration"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Which microscopic structures located on the surface of leaves allow gas exchange to take place?",
+      "options": [
+        "Chloroplasts",
+        "Stomata",
+        "Root cells",
+        "Chlorophyll pigments"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "By which process do gas molecules move through open stomata into and out of leaf tissue?",
+      "options": [
+        "Active transport",
+        "Diffusion",
+        "Osmosis",
+        "Conduction"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Why are green plants classified as producers in biological food chains?",
+      "options": [
+        "They decompose dead organic matter into minerals",
+        "They consume smaller microorganisms for energy",
+        "They absorb pre-made food from surrounding soil",
+        "They make their own food using a process called photosynthesis"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A healthy plant is provided with plenty of water, carbon dioxide, and soil minerals, but kept in total darkness. Why does photosynthesis cease?",
+      "options": [
+        "Photosynthesis can only happen when light is present",
+        "Water cannot enter roots without sunlight",
+        "Stomata permanently seal when carbon dioxide is present without light",
+        "Chloroplasts only survive in warm soil"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Which statement accurately describes what happens during photosynthesis at the cellular level?",
+      "options": [
+        "It is a single physical mixing step of air and water",
+        "It is a physical change that converts light directly into liquid",
+        "It is a series of chemical reactions taking place inside cells",
+        "It is a mechanical breakdown of minerals inside roots"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "In the chemical process of photosynthesis, which option correctly pairs the starting reactants with the resulting products?",
+      "options": [
+        "Reactants: oxygen and glucose; Products: water and carbon dioxide",
+        "Reactants: water and carbon dioxide; Products: oxygen and glucose",
+        "Reactants: light and minerals; Products: carbon dioxide and water",
+        "Reactants: glucose and carbon dioxide; Products: oxygen and water"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Why is the word equation 'water + carbon dioxide -> oxygen + glucose' considered a scientific model?",
+      "options": [
+        "It shows the exact micro-structure of chloroplasts under a lens",
+        "It summarizes a complex series of chemical reactions into reactants and products",
+        "It demonstrates that photosynthesis is a physical change rather than chemical",
+        "It proves that light acts as a physical reactant inside cells"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which four essential resources must a plant gather from its environment to remain alive and grow properly?",
+      "options": [
+        "Soil, glucose, oxygen, and heat",
+        "Light, air, water, and minerals",
+        "Carbohydrates, shade, protein, and fertilizer",
+        "Carbon dioxide, sugar, warmth, and sap"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which statement correctly describes how a plant takes in the necessary inputs for survival?",
+      "options": [
+        "Light and gases enter through the roots; water and minerals enter through leaves",
+        "Light and gases enter through the leaves; water and minerals enter through roots",
+        "Water and light enter through leaves; gases and minerals enter through roots",
+        "All required inputs enter exclusively through root tissue"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A student claims that plants get their food directly from plant food liquids containing water and minerals. Why is this claim incorrect?",
+      "options": [
+        "Water and minerals are not food, though plants need them to stay alive and grow",
+        "Water and minerals are food, but plants only absorb them through leaf stomata",
+        "Water and minerals transform into light before reaching plant roots",
+        "Plants do not need water or minerals at all to stay alive"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "How does a plant's method of acquiring nutrition differ from that of an animal?",
+      "options": [
+        "Plants absorb ready-made food from soil; animals make food internally",
+        "Plants do not take in food from their surroundings because they make their own food",
+        "Plants digest microscopic soil nutrients; animals photosynthesize",
+        "Plants absorb carbohydrates from air; animals absorb minerals from soil"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What type of substance do plants produce during photosynthesis, and how do they use it?",
+      "options": [
+        "They produce minerals used to absorb sunlight",
+        "They produce carbohydrate, which they use for growth and as an energy source",
+        "They produce carbon dioxide gas to cool down internal cell structures",
+        "They produce water to dissolve nutrients taken from soil"
+      ],
+      "correctAnswerIndex": 1,
       "learningPointIndex": 19
     }
   ]

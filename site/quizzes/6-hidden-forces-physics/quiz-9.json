@@ -1,0 +1,226 @@
+{
+  "unitKey": "6Hidden forcesPhysics",
+  "generatedAt": "2026-12-23T16:03:17.004188+00:00",
+  "questions": [
+    {
+      "question": "When can an object placed in water be described as floating?",
+      "options": [
+        "When the whole object is resting at the bottom of the container.",
+        "When part of the object remains above the water's surface.",
+        "Only when the object is fully submerged beneath the surface.",
+        "When the object is pinned underwater by an external mass."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "How does the depth of a liquid affect how well an object floats in it?",
+      "options": [
+        "Objects float much better in deeper liquids.",
+        "Objects only float if the liquid depth is over 5 metres.",
+        "How well an object floats does not depend on the depth of the liquid.",
+        "Objects float less effectively as liquid depth increases."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Which unit is used to measure the mass of an object?",
+      "options": [
+        "Newtons",
+        "Pascals",
+        "Kilograms",
+        "Newton-metres"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "How much force is required to lift a 1 kg mass on Earth?",
+      "options": [
+        "About 1 N",
+        "About 10 N",
+        "About 100 N",
+        "About 1000 N"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "How many grams are equal to 1 kilogram?",
+      "options": [
+        "10 g",
+        "100 g",
+        "1000 g",
+        "10000 g"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Which equation correctly calculates gravitational force (W)?",
+      "options": [
+        "W = m ÷ g",
+        "W = m + g",
+        "W = m × g",
+        "W = g ÷ m"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "What is the relationship between the applied force and the extension of a spring?",
+      "options": [
+        "The extension of a spring is directly proportional to the force applied.",
+        "The extension decreases as force increases.",
+        "The extension is completely independent of the force applied.",
+        "The extension quadruples whenever force is halved."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Why is a spring categorized as elastic?",
+      "options": [
+        "It changes colour under stress.",
+        "It returns to its original length when a force is removed.",
+        "It permanently stretches as soon as any weight is added.",
+        "It generates electrical current when compressed."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Which scientific law describes how springs behave under tension?",
+      "options": [
+        "Newton's law",
+        "Hooke's law",
+        "Boyle's law",
+        "Ohm's law"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "How can a lever assist when doing work?",
+      "options": [
+        "It can eliminate friction entirely.",
+        "It can destroy energy in a closed circuit.",
+        "It can multiply a small force into a larger force.",
+        "It can keep force constant regardless of movement."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "How do different types of levers differ from one another?",
+      "options": [
+        "By the total mass of the materials used.",
+        "By having the pivot in a different position.",
+        "By operating at different temperatures.",
+        "By changing color when force is applied."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "What does pressure measure in physics?",
+      "options": [
+        "How fast an object travels over distance.",
+        "How concentrated a force is over an area.",
+        "The total weight of an object.",
+        "The volume of space occupied by a force."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Which formula is used to calculate pressure?",
+      "options": [
+        "Pressure = force × area",
+        "Pressure = force ÷ area",
+        "Pressure = area ÷ force",
+        "Pressure = force + area"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "What is another name for the unit newtons per square metre?",
+      "options": [
+        "Joule",
+        "Watt",
+        "Pascal",
+        "Ampere"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Why does liquid pressure increase with depth?",
+      "options": [
+        "Because liquid gets colder near the bottom.",
+        "Because there is more liquid above pushing down.",
+        "Because liquid particles expand at greater depths.",
+        "Because gravity only affects deep liquid."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Why does atmospheric pressure reduce with increasing altitude?",
+      "options": [
+        "Because there is less air above pushing down.",
+        "Because air becomes denser higher up.",
+        "Because gravity pulls harder at higher altitudes.",
+        "Because air temperature rises higher in the sky."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "In a physics experiment with vertical scales, why is a set square used?",
+      "options": [
+        "To weigh masses accurately.",
+        "To ensure measuring scales are vertical.",
+        "To measure room temperature.",
+        "To balance levers."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "What happens to the particles in a floor when a larger mass is placed onto it?",
+      "options": [
+        "They separate and form empty spaces.",
+        "More particles in the floor are squashed together.",
+        "The particles completely dissolve.",
+        "The particles stop exerting any force."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "What effect does a moment produce on an object?",
+      "options": [
+        "It causes turning.",
+        "It increases mass.",
+        "It removes gravity.",
+        "It changes temperature."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 36
+    },
+    {
+      "question": "How is the size of a moment calculated?",
+      "options": [
+        "Moment = force ÷ distance from pivot",
+        "Moment = force + distance from pivot",
+        "Moment = force × perpendicular distance from the pivot",
+        "Moment = distance from pivot ÷ force"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 37
+    }
+  ]
+}

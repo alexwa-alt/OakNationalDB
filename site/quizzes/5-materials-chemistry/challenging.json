@@ -1,6 +1,6 @@
 {
   "unitKey": "5MaterialsChemistry",
-  "generatedAt": "2026-11-14T15:13:25.468113+00:00",
+  "generatedAt": "2026-12-23T16:00:23.987759+00:00",
   "questions": [
     {
       "question": "A student measures the mass of a black powder before adding it to hydrogen peroxide. After the reaction, she filters, dries, and weighs the powder again. If the powder acted as a catalyst, what will she observe?",
@@ -2201,6 +2201,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 19
+    },
+    {
+      "question": "A chemist adds 2 grams of manganese dioxide to a peroxide solution and observes rapid bubbling. When the reaction completes, the manganese dioxide is recovered. What will its mass and chemical condition be?",
+      "options": [
+        "Less than 2 grams because it was partially consumed in the reaction.",
+        "Exactly 2 grams and chemically unchanged.",
+        "More than 2 grams because it bonded with oxygen from the peroxide.",
+        "Exactly 2 grams, but transformed into a new chemical compound."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A platinum wire speeds up the breakdown of ammonia gas, but has no effect on the breakdown of ethanol liquid. What property of catalysts explains this outcome?",
+      "options": [
+        "Catalysts only function on gaseous reactants.",
+        "Catalysts are specific to particular reactions, so different reactions require different catalysts.",
+        "Catalysts are destroyed when immersed in liquid solutions.",
+        "Catalysts only work if they react chemically with the container walls."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Inside human liver cells, hydrogen peroxide is rapidly broken down into water and oxygen by catalase. What term describes biological catalysts like catalase?",
+      "options": [
+        "Monomers",
+        "Polymers",
+        "Enzymes",
+        "Alloys"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "When solid Metal X is placed into a solution of Metal Y nitrate, a coating of Metal Y forms on the surface of Metal X. What deduction can be made about the relative reactivity of the two metals?",
+      "options": [
+        "Metal Y is more reactive than Metal X.",
+        "Metal X is more reactive than Metal Y.",
+        "Both metals share identical chemical reactivity.",
+        "No chemical displacement occurred because no gas was evolved."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Shiny gray magnesium ribbon is dropped into a blue solution of copper sulfate. After several minutes, the solution turns clear and reddish-brown solid copper collects at the bottom. Which reaction products were formed?",
+      "options": [
+        "Magnesium oxide and copper sulfate",
+        "Copper oxide and magnesium sulfate",
+        "Magnesium sulfate solution and copper metal",
+        "Copper hydroxide solution and magnesium gas"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "An unknown metal Z displaces lead from lead nitrate solution, but fails to displace zinc from zinc nitrate solution. How should metal Z be placed relative to zinc and lead in the reactivity series?",
+      "options": [
+        "Above zinc",
+        "Below lead",
+        "Between zinc and lead",
+        "Above both zinc and lead"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Engineers prospect for raw materials to obtain metals like iron and copper. Which statement correctly describes a metal ore?",
+      "options": [
+        "A pure liquid metal discovered deep inside underground reservoirs.",
+        "A rock containing a metal compound from which the metal can be economically extracted.",
+        "A synthetic mixture created by combining carbon with clay at high heat.",
+        "A flexible natural polymer chain embedded with metallic particles."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Iron can be extracted from iron oxide by heating it with carbon, but aluminium cannot be extracted from aluminium oxide using carbon. Why is carbon effective for iron extraction but not aluminium extraction?",
+      "options": [
+        "Carbon is more reactive than iron, but less reactive than aluminium.",
+        "Carbon is less reactive than iron, but more reactive than aluminium.",
+        "Carbon only reacts with non-metal oxides, not metal oxides.",
+        "Carbon dissolves iron oxide completely but hardens aluminium oxide."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "An electrical engineer requires a material for overhead power lines that can be pulled into long wires, withstand high tension, and conduct electricity efficiently. Which set of properties describes a metal suitable for this task?",
+      "options": [
+        "Soft, brittle, non-conducting, and transparent.",
+        "Good thermal and electrical conductor, strong, malleable, and ductile.",
+        "Hard, brittle, low melting point, and poor conductor.",
+        "Flexible, elastic, highly insulating, and easily melted."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Moist clay can be easily molded into intricate flowerpots. Once fired in a kiln at high temperatures, how do the properties of the material change?",
+      "options": [
+        "It becomes a flexible polymer that melts when reheated.",
+        "It becomes a ductile metallic solid that conducts electricity.",
+        "It becomes a hard and brittle ceramic.",
+        "It turns into a soft alloy that remains pliable at room temperature."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Pure gold is too soft for everyday jewelry, so jewelers melt it alongside copper or silver to form a durable material. What category of material is created when a metal is mixed with other elements?",
+      "options": [
+        "Ceramic",
+        "Alloy",
+        "Composite",
+        "Polymer"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Fiberglass consists of thin strands of glass embedded inside a tough plastic matrix, creating a material that is both light and exceptionally strong. What type of material is fiberglass?",
+      "options": [
+        "Alloy",
+        "Monomer",
+        "Composite",
+        "Pure ceramic"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Small ethene molecules can be made to react together to produce polyethene plastic. Which description accurately explains how a polymer is formed?",
+      "options": [
+        "Small molecules called monomers join together to form very long chains of atoms.",
+        "Large metal grains mix with carbon to form flexible crystalline layers.",
+        "Cross-linked clay particles melt into long continuous metallic sheets.",
+        "Crystalline salts dissolve completely in water to form chain-like networks."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Polymer A softens easily at 70 °C, whereas Polymer B remains solid above 300 °C because significant thermal energy is required to push its molecular chains apart. Why does Polymer B exhibit such a high melting point?",
+      "options": [
+        "Its individual molecules are short and slip past one another easily.",
+        "Its polymer molecules are hard to separate from one another.",
+        "It contains plasticisers that raise the energy required for melting.",
+        "It consists of carbon atoms mixed into metallic monomer structures."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A student classifies materials into natural polymers and synthetic polymers. Which pair correctly identifies one natural polymer and one synthetic polymer?",
+      "options": [
+        "DNA (natural) and Polyethene (synthetic)",
+        "Nylon (natural) and Wool (synthetic)",
+        "Polyester (natural) and Starch (synthetic)",
+        "Clay (natural) and Steel (synthetic)"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Adding a chemical additive to rigid PVC converts it into a flexible material suitable for hosepipes. How does this additive (a plasticiser) alter the behavior of the polymer chains?",
+      "options": [
+        "It forms rigid cross-links that lock adjacent chains permanently in place.",
+        "It gets between polymer molecules and allows them to move over each other more easily.",
+        "It breaks all long polymer chains down into gaseous monomers.",
+        "It coats the polymer chains with a heat-resistant ceramic layer."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Car tires undergo sulfur treatment to create cross-links between polymer chains, preventing the rubber from melting or softening on hot roads. How do cross-links alter the properties of a polymer?",
+      "options": [
+        "They make the polymer softer, more flexible, and lower in density.",
+        "They turn the polymer into a liquid alloy at room temperature.",
+        "They make the polymer harder and less flexible.",
+        "They act as plasticisers that allow molecules to slide freely."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "When zinc metal react with dilute sulfuric acid, bubbles of gas escape and a clear salt solution remains. What products are formed in this reaction?",
+      "options": [
+        "Zinc oxide and oxygen gas",
+        "Zinc sulfate salt solution and hydrogen gas",
+        "Zinc carbonate salt solution and carbon dioxide gas",
+        "Zinc hydroxide salt solution and chlorine gas"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "When a small piece of calcium metal is dropped into water, vigorous bubbling occurs and the liquid turns cloudy white. What are the products of this reaction?",
+      "options": [
+        "Calcium oxide and oxygen gas",
+        "Calcium chloride solution and hydrogen gas",
+        "Calcium hydroxide and hydrogen gas",
+        "Calcium carbonate and steam"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Potassium reacts explosively when touched by water, iron reacts slowly with steam over several hours, and gold shows no reaction with water at all. What rule of the reactivity series explains these different behaviors?",
+      "options": [
+        "The higher the position of a metal in the reactivity series, the more vigorously it is likely to react.",
+        "The lower the position of a metal in the reactivity series, the faster it displaces carbon.",
+        "Metals at the top of the reactivity series react only when catalysts are present.",
+        "Reactivity increases as a metal becomes harder and denser."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
     }
   ]
 }
