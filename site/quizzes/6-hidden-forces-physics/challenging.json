@@ -1,6 +1,6 @@
 {
   "unitKey": "6Hidden forcesPhysics",
-  "generatedAt": "2026-11-15T15:44:33.430980+00:00",
+  "generatedAt": "2026-12-24T15:50:37.098884+00:00",
   "questions": [
     {
       "question": "An iceberg is floating in the ocean with 90% of its volume submerged beneath the water's surface, and only 10% visible above. Based on physical principles, which of the following statements is correct about its state of floating?",
@@ -1981,6 +1981,226 @@
       ],
       "correctAnswerIndex": 2,
       "learningPointIndex": 38
+    },
+    {
+      "question": "A large wooden block rests in a tank of water. Exactly 20% of its volume remains visible above the water surface, while 80% is submerged. Which statement correctly describes the floating status of the block?",
+      "options": [
+        "Only the top 20% is floating, while the submerged 80% is sinking.",
+        "The entire wooden block is floating because a portion of it remains above the surface.",
+        "The block is partially sinking because most of its volume is below the surface.",
+        "The block is neither floating nor sinking because it has reached neutral stability."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A toy boat floats in a shallow tray filled with 3 cm of water. If the water level is increased to 30 cm in the same tray, what happens to how well the boat floats?",
+      "options": [
+        "The boat floats higher because deeper water provides a greater upward force.",
+        "The boat floats at the exact same level, as floating does not depend on water depth.",
+        "The boat sinks lower because the increased volume of water underneath pulls it down.",
+        "The boat sinks to the bottom because depth alters the density of the liquid."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "A solid block of steel weighing 5 kg sinks in water, but when shaped into a hollow bowl of the same 5 kg mass, it floats. Why does the steel bowl float?",
+      "options": [
+        "The steel material becomes less dense when hammered into a thin bowl shape.",
+        "Shaping it into a bowl allows it to push out 5 kg of water without going under.",
+        "The bowl traps air inside it, which creates a new upward magnetic force.",
+        "The bowl spreads its mass over a larger volume of steel, reducing its actual weight."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "On Earth, a student needs to calculate the force required to lift a backpack containing books with a total mass of 4.5 kg vertically upwards at a steady speed. What is the approximate force required?",
+      "options": [
+        "About 0.45 N",
+        "About 4.5 N",
+        "About 45 N",
+        "About 450 N"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "On a planet where the gravitational field strength is 4 N/kg, an explorer has a mass of 70 kg. What is the explorer's weight on this planet?",
+      "options": [
+        "17.5 N",
+        "70 N",
+        "280 N",
+        "700 N"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "A spring extends by 3 cm when a 2 N weight is hung from it. Assuming it stays within its elastic limit, what will its total extension be when a total weight of 6 N is hung from it?",
+      "options": [
+        "5 cm",
+        "6 cm",
+        "9 cm",
+        "12 cm"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "When force against extension for a standard metal spring is plotted on a graph, a straight line passing through the origin is observed. What relationship does this graph show?",
+      "options": [
+        "Extension decreases as force increases.",
+        "Extension is directly proportional to the force applied.",
+        "Extension is inversely proportional to the force applied.",
+        "Extension changes randomly regardless of the applied force."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A student pulls a spring from 10 cm to 15 cm. When she lets go, the spring returns completely to its original 10 cm length. What property does this behavior describe?",
+      "options": [
+        "Plasticity, because it changed length under tension.",
+        "Elasticity, because it returns to its original length when a force is removed.",
+        "Friction, because force was needed to stretch the spring.",
+        "Inelasticity, because it extended under an applied force."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A person uses a crowbar to lift a heavy stone. By applying a small force of 50 N far from the pivot, they exert a force of 400 N on the stone. How is the crowbar acting as a lever?",
+      "options": [
+        "It multiplies a small force into a larger force.",
+        "It multiplies a small distance into a larger force.",
+        "It decreases the force applied to the stone so it lifts smoothly.",
+        "It eliminates the need for a force by changing the stone's mass."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "A indicator mechanism uses a lever designed so that a tiny 2 mm movement at the input end results in a 20 mm sweep at the pointer tip. How is this lever functioning?",
+      "options": [
+        "It multiplies a small movement into a larger movement.",
+        "It converts force directly into electrical energy.",
+        "It multiplies a small force into a smaller movement.",
+        "It keeps both force and movement exactly equal at both ends."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Why does a sharp pin penetrate a board far more easily than a blunt wooden stick pushed with the exact same force?",
+      "options": [
+        "The pin creates a greater total force than the stick.",
+        "The pin concentrates the force over a much smaller area, creating higher pressure.",
+        "The stick spreads the force out, creating higher pressure at its tip.",
+        "The pin reduces the friction between the board and the metal."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A heavy wooden crate weighs 600 N and has a base area of 2 m² touching the ground. What is the pressure exerted by the crate on the ground?",
+      "options": [
+        "300 N/m²",
+        "600 N/m²",
+        "1200 N/m²",
+        "2400 N/m²"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "An engineer calculates that the pressure inside a hydraulic pipe is 5000 newtons per square metre (N/m²). What is another unit name for this pressure?",
+      "options": [
+        "5000 Joules (J)",
+        "5000 Pascals (Pa)",
+        "5000 Watts (W)",
+        "5000 Newtons (N)"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A shipbuilder designs two boats of equal total mass. Boat A has a wide hull with a large surface area, while Boat B has a narrow hull with a small surface area. Why can Boat A support a larger maximum upthrust before submerging?",
+      "options": [
+        "The bigger the surface area of a boat's hull, the bigger the upthrust on it can be.",
+        "Boat A experiences less gravitational force due to its wider base.",
+        "Boat B has a larger surface area, which reduces upthrust.",
+        "Boat A creates higher water pressure underneath its hull."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "A submarine dives from a depth of 10 metres to a depth of 100 metres below the sea surface. Why does the water pressure on the submarine hull increase?",
+      "options": [
+        "The density of water decreases at greater depths.",
+        "Pressure in liquid increases with depth because there is more liquid pushing down.",
+        "Upthrust decreases as the submarine goes deeper.",
+        "Water temperature increases at greater depth, raising pressure."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Mountaineers notice that atmospheric pressure is significantly lower at high altitude than at sea level. What causes this reduction in pressure?",
+      "options": [
+        "Gravity increases with height, pulling air molecules apart.",
+        "Pressure in the atmosphere reduces with height because there is less air pushing down.",
+        "The atmosphere becomes thicker and denser at higher altitudes.",
+        "The temperature drop at high altitude destroys air pressure."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A student adds equal 1 N weights one by one to a rubber band and measures the extension for each weight added. What extension pattern will be observed?",
+      "options": [
+        "The extension increases by the exact same length for each additional 1 N weight.",
+        "The extension increases by different amounts for each equal sized increase in force.",
+        "The extension remains zero until a force of 10 N is reached.",
+        "The overall length of the rubber band decreases as force increases."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "When a gymnast steps onto a wooden beam, the beam bends downwards slightly. How does the beam respond as it is bent further?",
+      "options": [
+        "The upward force decreases because the beam is bent.",
+        "The more a beam bends, the greater the force it pushes back with.",
+        "The upward force becomes zero because the beam is static.",
+        "The upward force remains constant regardless of how much the beam bends."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "When a heavy cabinet is placed on a floor, the floor compresses slightly at the microscopic level. How does the floor generate an upward force to support the mass?",
+      "options": [
+        "The more particles in a floor are squashed together, the greater the force they push back with.",
+        "Particles in the floor expand to push the cabinet upwards.",
+        "Particles in the floor move away from each other to reduce pressure.",
+        "The floor's particles melt slightly to absorb the weight."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "A mechanic uses a spanner of length 0.25 m to loosen a bolt. If the mechanic applies a perpendicular force of 80 N to the end of the spanner, what moment is produced?",
+      "options": [
+        "20 Nm",
+        "80.25 Nm",
+        "320 Nm",
+        "3.125 Nm"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 37
     }
   ]
 }

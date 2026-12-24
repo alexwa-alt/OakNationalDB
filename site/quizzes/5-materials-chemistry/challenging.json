@@ -1,6 +1,6 @@
 {
   "unitKey": "5MaterialsChemistry",
-  "generatedAt": "2026-12-23T16:00:23.987759+00:00",
+  "generatedAt": "2026-12-24T15:49:57.713365+00:00",
   "questions": [
     {
       "question": "A student measures the mass of a black powder before adding it to hydrogen peroxide. After the reaction, she filters, dries, and weighs the powder again. If the powder acted as a catalyst, what will she observe?",
@@ -2420,6 +2420,226 @@
         "Reactivity increases as a metal becomes harder and denser."
       ],
       "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A student measures the mass of a solid catalyst as 2.0 g before a chemical reaction starts. After the reaction finishes completely, what mass and state of the catalyst will remain?",
+      "options": [
+        "2.0 g of the catalyst with its chemical structure completely unchanged",
+        "0.0 g of the catalyst because it was completely consumed",
+        "2.0 g of a newly formed compound after reacting with the reactants",
+        "Less than 2.0 g because a small portion is permanently converted into product"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Adding manganese dioxide to hydrogen peroxide rapidly produces oxygen gas. However, adding manganese dioxide to hydrochloric acid yields no catalytic effect. What property of catalysts does this demonstrate?",
+      "options": [
+        "Catalysts only function when reactants are boiled prior to mixing",
+        "Catalysts are specific to particular chemical reactions",
+        "Catalysts undergo permanent chemical breakdown in acid solutions",
+        "Catalysts require elevated pressure to function in acid-base reactions"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Amylase is a specialized protein produced in the human digestive system that speeds up the breakdown of starch into sugar molecules inside living cells. How is amylase classified?",
+      "options": [
+        "As a synthetic polymer added to food",
+        "As a structural metal matrix",
+        "As a biological catalyst (enzyme)",
+        "As a reactant that is permanently destroyed in digestion"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Iron placed in silver nitrate forms iron nitrate and solid silver. Silver placed in copper sulfate produces no reaction. Zinc placed in copper sulfate produces zinc sulfate and solid copper. Which general principle explains these outcomes?",
+      "options": [
+        "A less reactive metal displaces a more reactive metal from its salt solution",
+        "A more reactive metal displaces a less reactive metal from its salt solution",
+        "Metals can only displace non-metallic elements from liquid salts",
+        "Displacement occurs only if both metals share equal reactivity"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "When a strip of solid magnesium is immersed in a blue aqueous solution of copper sulfate, a reddish-brown solid coats the metal and the blue color fades. What are the products of this reaction?",
+      "options": [
+        "Copper hydroxide solution and magnesium oxide solid",
+        "Magnesium sulfate solution and copper solid",
+        "Copper sulfate crystals and magnesium gas",
+        "Magnesium oxide solid and sulfur dioxide gas"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Metal X displaces Metal Y from an aqueous salt of Y. Metal X cannot displace Metal Z from an aqueous salt of Z. How are these three metals arranged from most reactive to least reactive?",
+      "options": [
+        "Metal Z, Metal X, Metal Y",
+        "Metal Y, Metal X, Metal Z",
+        "Metal X, Metal Z, Metal Y",
+        "Metal Z, Metal Y, Metal X"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Which description accurately defines a metal ore?",
+      "options": [
+        "Any pure element found naturally as unreacted shiny crystals",
+        "A synthetic material made by melting metals with carbon",
+        "Rock containing a metal in a form from which the metal can be extracted",
+        "A liquid mixture of molten minerals formed inside volcanoes"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Heating iron oxide with carbon yields iron metal, whereas heating aluminium oxide with carbon produces no aluminium metal. Why can carbon extract iron from its ore but not extract aluminium?",
+      "options": [
+        "Carbon is more reactive than iron, but less reactive than aluminium",
+        "Carbon is less reactive than iron, but more reactive than aluminium",
+        "Carbon acts as a catalyst for iron ores but degrades aluminium atoms",
+        "Carbon only reacts with non-metals present in iron deposits"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "An industrial cable requires an inner core material that conducts electricity efficiently and can be drawn into thin, flexible wires without breaking. Which group of materials possesses these properties?",
+      "options": [
+        "Ceramics",
+        "Metals",
+        "Polymers",
+        "Composites"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Clay objects are shaped while soft and wet, then baked at extremely high temperatures in a kiln. What structural change and material classification occur during this heating process?",
+      "options": [
+        "It becomes flexible and elastic, forming a synthetic polymer",
+        "It becomes hard and brittle, forming a ceramic",
+        "It becomes malleable and shiny, forming an alloy",
+        "It melts into a low-density fluid, forming a composite"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Brass is made by combining copper and zinc. Steel is made by mixing iron with small amounts of carbon. How are these materials classified?",
+      "options": [
+        "Pure elemental metals",
+        "Synthetic polymers",
+        "Alloys",
+        "Natural ceramics"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Fiberglass consists of thin glass fibers embedded inside a flexible plastic resin matrix, creating a lightweight material with superior toughness compared to either component alone. What type of material is fiberglass?",
+      "options": [
+        "An alloy",
+        "A ceramic",
+        "A composite",
+        "A monomer"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Polythene is produced when thousands of small ethene units bond end-to-end into long chains. What terms correctly describe the small starting units and the resulting long-chain product?",
+      "options": [
+        "Monomers joining together to form a polymer",
+        "Catalysts joining together to form an alloy",
+        "Polymers joining together to form a monomer",
+        "Ceramics joining together to form a composite"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Why do certain structural polymers possess high melting points compared to softer plastic materials?",
+      "options": [
+        "They contain metal atoms that conduct thermal energy out of the structure",
+        "Their long polymer molecules are hard to separate from one another",
+        "Their monomers undergo continuous chemical decay when heated",
+        "They absorb ambient humidity that locks the chains in place"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Starch, cellulose, and proteins occur in living organisms, whereas nylon and polyethene are synthesized in industrial chemical plants. What does this indicate about polymers?",
+      "options": [
+        "Polymers can only be created artificially in laboratories",
+        "Natural polymers do not contain long chains of atoms",
+        "Polymers can be made synthetically, but some also exist naturally",
+        "Synthetic polymers eventually convert into natural ceramics"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Adding a chemical plasticiser to rigid PVC makes the material flexible and bendable. How does the plasticiser cause this change on a molecular level?",
+      "options": [
+        "It forms permanent cross-links between neighboring polymer chains",
+        "It breaks the polymer chains apart into individual short monomer units",
+        "It gets between polymer molecules and allows them to move over each other more easily",
+        "It removes all electrons from the carbon atoms in the polymer backbone"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "During vulcanisation, sulfur atoms form chemical cross-links between rubber polymer molecules. How do these cross-links change the physical properties of the rubber?",
+      "options": [
+        "They make the rubber softer and much easier to melt",
+        "They make the rubber harder and less flexible",
+        "They turn the rubber into a liquid at room temperature",
+        "They turn the rubber into an electrical conductor"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "When granules of zinc metal are added to a beaker containing dilute hydrochloric acid, vigorous fizzing occurs. What products are formed in this chemical reaction?",
+      "options": [
+        "Zinc oxide and water",
+        "Zinc chloride (a metal salt) and hydrogen gas",
+        "Zinc hydroxide and carbon dioxide gas",
+        "Zinc carbonate and oxygen gas"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A small piece of sodium metal placed in water melts into a sphere, moves rapidly across the surface, and releases a gas. What are the products of this reaction?",
+      "options": [
+        "Sodium hydride and oxygen gas",
+        "Sodium oxide and water vapor",
+        "Sodium hydroxide and hydrogen gas",
+        "Sodium chloride and hydrogen gas"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Potassium reacts explosively with cold water, iron reacts very slowly with steam, and gold shows no reaction with water or steam at all. What rule from the reactivity series explains these differences?",
+      "options": [
+        "The higher the position of a metal in the reactivity series, the less vigorously it reacts",
+        "The higher the position of a metal in the reactivity series, the more vigorously it is likely to react",
+        "Reactivity with water is completely independent of a metal's position in the series",
+        "Metals at the top of the reactivity series only react when exposed to pure acid"
+      ],
+      "correctAnswerIndex": 1,
       "learningPointIndex": 22
     }
   ]

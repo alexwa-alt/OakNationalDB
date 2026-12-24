@@ -1,6 +1,6 @@
 {
   "unitKey": "4Plant nutrition and photosynthesisBiology",
-  "generatedAt": "2026-12-23T15:59:41.963154+00:00",
+  "generatedAt": "2026-12-24T15:48:00.568223+00:00",
   "questions": [
     {
       "question": "A student examines a plant cell under a microscope and identifies small, green structures within the cytoplasm. What are these structures, and in which part of the plant are they most abundant?",
@@ -2638,6 +2638,226 @@
         "They produce carbohydrate, which they use for growth and as an energy source",
         "They produce carbon dioxide gas to cool down internal cell structures",
         "They produce water to dissolve nutrients taken from soil"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A student views a cross-section of a green leaf under a microscope. Which cellular structures inside the leaf cells are responsible for containing the machinery where photosynthesis takes place?",
+      "options": [
+        "Chloroplasts",
+        "Stomata",
+        "Cell walls",
+        "Mitochondria"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A scientist isolates different parts of a plant cell to determine where glucose synthesis occurs. In which specific organelle does photosynthesis take place?",
+      "options": [
+        "In the cell membrane",
+        "In the cytoplasm",
+        "In chloroplasts",
+        "In the nucleus"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "If a mutant plant fails to produce chlorophyll inside its chloroplasts, what primary function will it be unable to perform?",
+      "options": [
+        "Absorbing light for photosynthesis",
+        "Absorbing water through its roots",
+        "Taking in carbon dioxide through stomata",
+        "Releasing oxygen gas into the air"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Why is having thin leaves an adaptation that aids photosynthetic efficiency in plants?",
+      "options": [
+        "It minimizes the distance carbon dioxide travels to reach the roots",
+        "It allows light to easily pass through to cells containing chloroplasts",
+        "It provides extra internal space to store manufactured glucose",
+        "It reduces the amount of water lost by evaporation"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Two plants of the same species are grown in identical lighting. Plant A has broad, flat leaves, while Plant B has narrow, curled leaves. Why might Plant A produce more food?",
+      "options": [
+        "Broad leaves absorb more soil minerals per hour",
+        "Broad leaves have a large surface area to absorb light for photosynthesis",
+        "Broad leaves completely prevent oxygen gas from escaping",
+        "Broad leaves take in water directly from the surrounding air"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "During a bright sunny day, a sealed glass container containing a green leaf shows a decrease in carbon dioxide gas levels. What explains this observation?",
+      "options": [
+        "The leaf takes in carbon dioxide gas from the air for photosynthesis",
+        "Carbon dioxide gas diffuses into soil roots to form minerals",
+        "Sunlight breaks down carbon dioxide gas directly into water vapour",
+        "The leaf converts carbon dioxide gas directly into heat energy"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "An aquatic plant in a brightly illuminated tank produces gas bubbles. What gas is being released from the leaves into the surrounding environment?",
+      "options": [
+        "Carbon dioxide gas",
+        "Oxygen gas",
+        "Nitrogen gas",
+        "Hydrogen gas"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "What term describes the biological process in leaves where carbon dioxide gas is taken in from the air and oxygen gas is released?",
+      "options": [
+        "Respiration",
+        "Transpiration",
+        "Gas exchange",
+        "Osmosis"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Under a microscope, microscopic pores are observed on the leaf surface. What are these structures called, and what is their function?",
+      "options": [
+        "Chloroplasts for light absorption",
+        "Vacuoles for water storage",
+        "Stomata for gas exchange",
+        "Veins for mineral transport"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Carbon dioxide moves from the surrounding air, where its concentration is higher, into the inside of a leaf through open stomata. By what mechanism do gas molecules move?",
+      "options": [
+        "Active transport",
+        "Diffusion",
+        "Osmosis",
+        "Capillary action"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Why are green plants categorized as producers in an ecological food chain?",
+      "options": [
+        "They absorb organic nutrients directly from the surrounding soil",
+        "They make their own food using a process called photosynthesis",
+        "They rely on consuming other organisms to obtain food",
+        "They produce soil minerals required by animal species"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A healthy green plant is kept in complete darkness for several days while supplied with abundant water and carbon dioxide. Why does photosynthesis stop?",
+      "options": [
+        "Stomata close permanently in the dark",
+        "Roots cannot absorb water without light",
+        "Photosynthesis can only happen when there is light",
+        "Gas exchange cannot occur during the night"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Which statement best describes the nature of photosynthesis inside plant cells?",
+      "options": [
+        "It is a physical change where light turns directly into sugar",
+        "It is a series of chemical reactions that take place inside cells",
+        "It is a mechanical filtering process of air and water",
+        "It is a process that occurs outside of cells in the plant stem"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A student lists the raw materials needed and the resulting substances produced in photosynthesis. Which option correctly identifies both?",
+      "options": [
+        "Reactants: oxygen and glucose; Products: water and carbon dioxide",
+        "Reactants: carbon dioxide and minerals; Products: glucose and water",
+        "Reactants: water and carbon dioxide; Products: oxygen and glucose (a carbohydrate)",
+        "Reactants: light and oxygen; Products: carbon dioxide and carbohydrate"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "The statement 'carbon dioxide + water -> glucose + oxygen' is taught in science class. What does this word summary represent?",
+      "options": [
+        "A literal step-by-step description of every chemical stage",
+        "A model of the overall process of photosynthesis involving many chemical reactions",
+        "A rule showing that light energy has mass",
+        "Proof that photosynthesis consists of a single reaction"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which combination of resources must a living plant obtain from its environment to remain alive and grow healthy?",
+      "options": [
+        "Light, air, water and minerals",
+        "Glucose, protein, light and oxygen",
+        "Soil, meat, light and carbohydrates",
+        "Carbon dioxide, glucose, warmth and starch"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How does a plant obtain light, gases from air, water, and minerals from its surroundings?",
+      "options": [
+        "Light and minerals through leaves; water and gases through roots",
+        "Light and gases from air through leaves; water and minerals through roots",
+        "All resources are taken in exclusively through the leaves",
+        "All resources are taken in exclusively through the roots"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "A student claims that 'plant food' bought at a garden centre supplies plants with energy just like human food. Why is this claim incorrect?",
+      "options": [
+        "Fertilizers contain glucose which plants cannot digest",
+        "Water and minerals are not food, but plants do need food to stay alive and grow",
+        "Plants do not require any food to stay alive and grow",
+        "Minerals provide light energy rather than chemical food energy"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Unlike animals, how do plants get the food required for their survival?",
+      "options": [
+        "Plants absorb complex food molecules directly from soil",
+        "Plants filter tiny food particles from air through stomata",
+        "Plants do not take in food from their surroundings; they are producers that make their own food",
+        "Plants take in liquid food through root hairs during rainfall"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What type of substance is the food that plants manufacture, and how is it utilized by the plant?",
+      "options": [
+        "Minerals, used to absorb extra sunlight",
+        "Carbohydrate, used for growth and as a source of energy",
+        "Water, used to keep leaves firm",
+        "Carbon dioxide, used to construct cell walls"
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 19

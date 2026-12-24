@@ -1,0 +1,226 @@
+{
+  "unitKey": "7Adaptations, competition, natural selection and evolutionBiology",
+  "generatedAt": "2026-12-24T15:52:07.064509+00:00",
+  "questions": [
+    {
+      "question": "In a practical investigation modeling natural selection, students collect colored cocktail sticks from green grass. Which outcome demonstrates natural selection in action?",
+      "options": [
+        "Collecting more white sticks than green sticks because green sticks are camouflaged",
+        "Collecting equal numbers of green and white sticks because both are equally visible",
+        "Collecting only green sticks because they are easier to spot against the grass",
+        "Collecting sticks using different collecting tools"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "If a green lawn becomes covered in white snow, how does the prediction change in a predator model using green and white cocktail sticks?",
+      "options": [
+        "Green sticks become harder to find than white sticks",
+        "White sticks become harder to find, so predators pick up more green sticks",
+        "Both stick colors become completely invisible to predators",
+        "The total number of sticks on the lawn will double automatically"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "What term describes features that make an organism well suited to survive in its habitat?",
+      "options": [
+        "Adaptations",
+        "Acquired traits",
+        "Lifestyles",
+        "Environmental factors"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Which statement explains how thick fur provides an advantage to an animal living in the Arctic?",
+      "options": [
+        "It enables the animal to swim much faster",
+        "It traps air to reduce heat loss in sub-zero temperatures",
+        "It helps the animal absorb extra sunlight through skin",
+        "It stops the animal from needing any food"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Why do individual organisms in a habitat compete with one another?",
+      "options": [
+        "Because resources required for survival are limited",
+        "Because organisms choose to reduce their population size",
+        "Because organisms share identical genetic information",
+        "Because habitats produce infinite amounts of food"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which group contains only resources that organisms compete for in an ecosystem?",
+      "options": [
+        "Light, minerals, soil type, and weather",
+        "Food, water, space, and mates",
+        "Temperature, humidity, wind, and altitude",
+        "Rock types, water depth, pressure, and daylight hours"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "What does it mean if an individual organism has the best 'fit' to its environment?",
+      "options": [
+        "It is the largest and heaviest organism in its population",
+        "It has features that enable it to compete and survive most successfully",
+        "It has exercised enough to build the largest muscles",
+        "It can change its genetic code whenever weather changes"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "How do scientists explain how a species' characteristics change across generations?",
+      "options": [
+        "By using the theory of evolution by natural selection",
+        "By assuming organisms choose their features before birth",
+        "By measuring growth within a single individual's lifetime",
+        "By observing daily changes in weather patterns"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "What is the scientific definition of a theory?",
+      "options": [
+        "An unverified guess made without collecting evidence",
+        "A general explanation, developed from evidence, that explains many examples",
+        "A rule that applies only to a single observed organism",
+        "A statement that cannot be tested or changed by new evidence"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which statement correctly describes how new advantageous features arise in a species?",
+      "options": [
+        "They are planned in advance by organisms to suit future changes",
+        "They appear randomly and are maintained by natural selection",
+        "They are created deliberately through physical effort",
+        "They develop automatically whenever an organism wishes for them"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "If a dog trains to run fast and develops stronger legs during its life, why is this change not considered evolution?",
+      "options": [
+        "Because running speed is not useful for survival",
+        "Because changes in an individual's features within its lifetime are not evolution",
+        "Because leg training alters the dog's DNA sequence directly",
+        "Because muscle growth only happens in plants"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "What are all fossils made of?",
+      "options": [
+        "Living tissue preserved in cold water",
+        "Mineralised remains of once-living organisms or traces left by them",
+        "Fresh leaves trapped beneath garden soil",
+        "Undecayed soft organs of prehistoric animals"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What conclusion can scientists make when a type of fossil disappears completely from newer rock layers?",
+      "options": [
+        "The organism learned to live without leaving bones",
+        "The species has gone extinct",
+        "The organism turned into gold",
+        "The species moved to another planet"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Why are there limitations when drawing conclusions from fossil evidence?",
+      "options": [
+        "Fossils show every single organism that has ever lived",
+        "Not all organisms form fossils, and soft body parts rarely preserve",
+        "Fossils can only be found on high mountain peaks",
+        "Fossil layers provide no information about ancient environments"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Why can a scar caused by an injury not be passed on to an organism's offspring?",
+      "options": [
+        "Because it is environmental variation, which is not heritable",
+        "Because scars are stored directly inside genetic instructions",
+        "Because offspring heal all scars before they are born",
+        "Because genetic variation erases all physical injuries"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "Which feature is an example of heritable genetic variation?",
+      "options": [
+        "A suntan from bright sunlight",
+        "Camouflaged skin pattern in a lizard species",
+        "A scar from a sharp plant thorn",
+        "Muscles enlarged by physical training"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "In natural selection, what is the main advantage for the 'fittest' individuals in a population?",
+      "options": [
+        "They need less space to live",
+        "They are more likely to survive and reproduce",
+        "They produce fewer offspring than poorly adapted individuals",
+        "They lose their advantageous traits over time"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "Over many generations, what happens to an advantageous heritable feature in a population?",
+      "options": [
+        "It becomes less common among offspring",
+        "It becomes more common in each generation of offspring",
+        "It completely vanishes from the species",
+        "It turns into a non-heritable environmental trait"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "Based on scientific evidence, when did the first living microorganisms appear on Earth?",
+      "options": [
+        "Around 4.5 billion years ago",
+        "Around 3.8 billion years ago",
+        "Around 500 million years ago",
+        "Around 350 thousand years ago"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "According to scientific evidence, approximately how long ago did modern humans first appear?",
+      "options": [
+        "500 million years ago",
+        "200 million years ago",
+        "350 thousand years ago",
+        "10 thousand years ago"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 35
+    }
+  ]
+}
