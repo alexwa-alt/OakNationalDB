@@ -1,0 +1,226 @@
+{
+  "unitKey": "8Carbon cycle and climate changeChemistry",
+  "generatedAt": "2026-12-25T16:03:12.660562+00:00",
+  "questions": [
+    {
+      "question": "What gas is commonly produced when carbon-containing fuels are burned?",
+      "options": [
+        "Carbon dioxide",
+        "Hydrogen",
+        "Oxygen",
+        "Nitrogen"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Which description correctly details the composition of a single molecule of carbon dioxide?",
+      "options": [
+        "One carbon atom and two oxygen atoms",
+        "Two carbon atoms and one oxygen atom",
+        "One carbon atom and one oxygen atom",
+        "Two carbon atoms and two oxygen atoms"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Approximately what percentage of Earth's atmosphere is carbon dioxide?",
+      "options": [
+        "0.04 %",
+        "0.40 %",
+        "4.00 %",
+        "21.00 %"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Carbon dioxide belongs to which group of atmospheric gases?",
+      "options": [
+        "Greenhouse gas",
+        "Noble gas",
+        "Inert gas",
+        "Halogen gas"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "What term is given to the increase in average global temperature caused by excessive greenhouse gases?",
+      "options": [
+        "Global warming",
+        "Ocean acidification",
+        "Atmospheric condensation",
+        "Ozone depletion"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Coal was formed over millions of years from deep sediments of which organic material?",
+      "options": [
+        "Prehistoric plants",
+        "Dead plankton",
+        "Volcanic ash",
+        "Crushed rock shells"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Oil and natural gas formed from the remains of which ancient organisms mixed with sediment?",
+      "options": [
+        "Dead plankton",
+        "Prehistoric trees",
+        "Land animals",
+        "Coral reefs"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Where are underground deposits of oil and natural gas located?",
+      "options": [
+        "In pores of sedimentary rock",
+        "Inside crystals of igneous rock",
+        "In volcanic magma chambers",
+        "Within solid veins of metamorphic rock"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "During the formation of coal, oil, and gas, organic matter decomposed into which compounds?",
+      "options": [
+        "Hydrocarbons",
+        "Carbonates",
+        "Nitrates",
+        "Sulfates"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "What cements sediment grains together during the formation of sedimentary rock?",
+      "options": [
+        "Salts from fluids",
+        "Heat from magma",
+        "Ice crystals",
+        "Melted metal"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "In which type of rock are fossils found?",
+      "options": [
+        "Sedimentary rock",
+        "Igneous rock",
+        "Metamorphic rock",
+        "Volcanic rock"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How are bones buried in sediment gradually turned into fossils?",
+      "options": [
+        "Water dissolves the bones slowly and replaces them with minerals",
+        "Heat melts the bones into glass",
+        "Surrounding rocks absorb the carbon entirely",
+        "High pressure flattens the bones into oil"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "What are the two main gases that make up Earth's atmosphere?",
+      "options": [
+        "78% N2 and 21% O2",
+        "78% O2 and 21% CO2",
+        "50% N2 and 50% O2",
+        "78% CO2 and 21% N2"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What essential function do atmospheric greenhouse gases perform for Earth?",
+      "options": [
+        "They keep Earth's temperature warm enough for human life",
+        "They block all sunshine from reaching the ground",
+        "They absorb oxygen to clean the air",
+        "They create gravity in the atmosphere"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Which test confirms the presence of oxygen gas?",
+      "options": [
+        "It relights a glowing splint",
+        "It turns limewater milky",
+        "It burns with a squeaky pop",
+        "It turns damp litmus paper blue"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "What happens when carbon dioxide gas is tested using limewater?",
+      "options": [
+        "It forms a white precipitate that turns limewater milky",
+        "It turns limewater bright red",
+        "It makes a popping sound",
+        "It extinguishes a flame without changing the liquid"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "What is weathering?",
+      "options": [
+        "The slow breakdown of rocks on Earth's surface while they are in place",
+        "The movement of rock fragments by rivers",
+        "The melting of rocks deep inside Earth",
+        "The deposition of sediments in oceans"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "Which process removes material from where bedrock has been weathered?",
+      "options": [
+        "Erosion",
+        "Weathering",
+        "Compaction",
+        "Cementation"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "How does respiration by living organisms affect atmospheric carbon dioxide levels?",
+      "options": [
+        "It increases the amount of carbon dioxide",
+        "It decreases the amount of carbon dioxide",
+        "It removes all carbon dioxide",
+        "It has no effect on gas levels"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "Which process reduces the amount of carbon dioxide in the atmosphere?",
+      "options": [
+        "Photosynthesis by plants, phytoplankton and some bacteria",
+        "Respiration by animals",
+        "Combustion of fossil fuels",
+        "Decomposition of dead organisms"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 32
+    }
+  ]
+}

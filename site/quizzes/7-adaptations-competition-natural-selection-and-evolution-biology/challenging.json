@@ -1,6 +1,6 @@
 {
   "unitKey": "7Adaptations, competition, natural selection and evolutionBiology",
-  "generatedAt": "2026-11-16T18:43:41.793321+00:00",
+  "generatedAt": "2026-12-25T15:59:40.807793+00:00",
   "questions": [
     {
       "question": "In a classroom activity, students pick up green and white cocktail sticks scattered across a lawn of green grass in 30 seconds. Which of the following best explains what this model demonstrates?",
@@ -1761,6 +1761,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 36
+    },
+    {
+      "question": "In a classroom model, students pick up green and white cocktail sticks from a patch of green grass in a timed test. Why is this activity useful as a scientific model for natural selection?",
+      "options": [
+        "It represents how predator vision acts as a selective pressure favoring camouflaged individuals over time.",
+        "It proves that individual white cocktail sticks will slowly turn green to hide in the grass over several generations.",
+        "It demonstrates that all species have an equal probability of surviving regardless of their physical colors.",
+        "It shows that environmental factors actively force white cocktail sticks to mutate into green ones."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A model uses green and white cocktail sticks on a green lawn to represent a prey population. If predators remove more white sticks than green sticks in each round, what does the model predict about the population over multiple generations?",
+      "options": [
+        "The proportion of green sticks will increase while white sticks become rarer in subsequent generations.",
+        "The total number of white sticks will increase because remaining white sticks adapt by darkening.",
+        "The ratio of green to white sticks will stay identical because predator preference does not change genetic traits.",
+        "Green sticks will eventually disappear because white sticks are forced to reproduce faster to compensate."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "In a simulation using green and white cocktail sticks on a green field, a sudden snowfall covers the ground in white snow. How does this environmental change alter the predicted outcome of the model?",
+      "options": [
+        "Green sticks become more easily seen by predators, so the proportion of white sticks in the population will increase.",
+        "White sticks immediately turn green so that they remain clearly visible against the surrounding snow.",
+        "Both green and white sticks will be caught at equal rates because background color has no impact on predation.",
+        "The population will immediately stop reproducing because natural selection only functions in warm conditions."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Which statement best describes what biologists mean by the term 'adaptations'?",
+      "options": [
+        "Features possessed by a species that make them well suited to survive and reproduce in their specific habitat.",
+        "Physical changes an individual animal intentionally practices during its life to survive tough weather.",
+        "Characteristics acquired through exercise that are passed directly to the next generation of offspring.",
+        "New body structures that an organism purposefully creates in response to a sudden shortage of food."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Desert plants often have broad spreading shallow roots rather than a single deep taproot. How does this specific adaptation provide an advantage in a desert environment?",
+      "options": [
+        "It allows the plant to rapidly absorb water over a wide area from rare, brief surface rainfall.",
+        "It protects the plant from being eaten by burrowing underground desert animals.",
+        "It helps the plant store maximum sunlight during long periods of clear sky weather.",
+        "It enables the plant to transfer its genetic material across vast distances to other desert plants."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Why does competition occur between individual organisms living within the same habitat?",
+      "options": [
+        "Essential resources required for survival are limited in quantity within any given habitat.",
+        "Organisms naturally prefer fighting with each other even when resources are plentiful.",
+        "Habitats constantly expand, forcing organisms to migrate and fight for new territories.",
+        "Ecosystems rely on competition to prevent living organisms from passing on genetic traits."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Two species of flowering plants live in the same meadow. Which set of resources are these plants most likely competing for?",
+      "options": [
+        "Light, water, space, minerals, pollinators, and seed dispersers.",
+        "Mates, shelter, insect prey, territory, and warm temperature.",
+        "Meat, camouflage skin, genetic instructions, and fossil minerals.",
+        "Oxygen gas, deep ocean pressure, body exercise, and lifetime injuries."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "In a forest population of squirrels, some individuals have slightly thicker fur than others. How does variation explain why certain individuals compete more successfully during an unusually harsh winter?",
+      "options": [
+        "Individuals with thicker fur lose less body heat, requiring less food energy to stay warm while resources are scarce.",
+        "Thicker fur allows those individual squirrels to intentionally change their offspring's genes before winter starts.",
+        "Thinner-furred squirrels choose to grow thicker fur within a few days to match the successful individuals.",
+        "Variation ensures that every single squirrel has an identical chance of acquiring food regardless of fur thickness."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Over many generations, the average leg length in a lizard population living on sand dunes increases significantly. What process explains this shift in the common characteristics of the species?",
+      "options": [
+        "Natural selection acting over generations, causing the population to evolve as longer-legged individuals survive better.",
+        "Individual lizards stretching their legs during their lifetimes and passing their longer legs to their offspring.",
+        "A planned adaptation designed by the lizards to ensure the species does not run out of food.",
+        "Environmental injuries accumulated by older lizards changing the genetic instructions in their body cells."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Which statement best explains what a 'scientific theory' is, in the context of the theory of evolution by natural selection?",
+      "options": [
+        "A broad, well-supported explanation developed from extensive evidence that accounts for many observed examples.",
+        "An unverified guess made by a single scientist that lacks experimental evidence or observational support.",
+        "A rule that describes exactly how an individual organism can change its physical traits within its lifetime.",
+        "A complete list of all species that have ever existed on Earth without room for future discovery."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A common misconception is that evolution happens because organisms 'need' a new feature to survive. What is the correct scientific explanation under natural selection?",
+      "options": [
+        "New advantageous traits appear randomly through variation, and natural selection maintains them if they aid survival.",
+        "Species carefully plan physical changes in advance when they detect incoming environmental threats.",
+        "The environment forces organisms to generate specific helpful structures whenever resources become scarce.",
+        "Organisms consciously alter their genetic instructions to match the exact requirements of their surroundings."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "A dog spends its life running on rough ground and develops very tough, calloused paw pads. Why is this change NOT considered an example of evolution?",
+      "options": [
+        "It is a change occurring within an individual's lifetime, which is not heritable evolution of a species across generations.",
+        "The change in the dog's paw pads was caused by a random genetic mutation present since birth.",
+        "Tough paw pads reduce the dog's ability to compete for resources with other dogs in the habitat.",
+        "Evolution can only occur in wild animals, whereas domestic dogs are completely immune to natural selection."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "What are all fossils defined as by scientists?",
+      "options": [
+        "The mineralised remains of once-living organisms or the mineralised traces left behind by them.",
+        "Preserved footprints made exclusively by ancient human beings living thousands of years ago.",
+        "Living cells that have survived undisturbed deep underground inside solid rock layers.",
+        "Decomposed organic matter that has completely disappeared without leaving any physical mark."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "What is a major limitation when drawing conclusions about ancient organisms solely from fossil evidence?",
+      "options": [
+        "Not all organisms form fossils equally, as soft body structures rarely mineralise, leaving gaps in evidence.",
+        "Fossils can only show species that existed less than ten thousand years ago.",
+        "Fossils provide exact genetic code instructions for every organism that ever lived.",
+        "Mineralised fossils actively destroy surrounding rock layers, preventing accurate geological dating."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "A tree growing on a windy cliff face becomes permanently bent due to strong prevailing winds. If seeds from this tree are planted in a sheltered garden, what shape will the offspring trees most likely grow into?",
+      "options": [
+        "Straight trees, because environmental variation caused by wind is not heritable and cannot be passed to offspring.",
+        "Bent trees, because physical changes caused by the environment are automatically passed down to seeds.",
+        "Dwarf trees, because seeds remember the severe stress experienced by the parent plant on the cliff.",
+        "Horizontal trees, because offspring always overcompensate for environmental damage suffered by parents."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "Which of the following traits in a population of wild rabbits is caused by genetic information and can be inherited by offspring?",
+      "options": [
+        "Inherited coat color patterns passed down through genetic instructions.",
+        "A torn ear caused by escaping from a predator during the rabbit's life.",
+        "Stronger leg muscles gained from fleeing hunters every day.",
+        "A scar on the foot resulting from a sharp thorn injury."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "In evolutionary biology, what does it mean to describe certain individuals as the 'fittest'?",
+      "options": [
+        "They possess heritable features best adapted to their environment, making them more likely to survive and reproduce.",
+        "They are the largest and most aggressive individuals in the population that win all physical fights.",
+        "They exercise more than other individuals to build physical strength within their lifetime.",
+        "They can survive in any habitat on Earth without needing food, water, or light resources."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "How does natural selection lead to an advantageous feature becoming more common in a population over successive generations?",
+      "options": [
+        "Better adapted individuals survive to reproduce, passing advantageous heritable features to their offspring.",
+        "Less adapted individuals choose to adopt the advantageous feature by observing successful group members.",
+        "The environment directly alters the DNA of every living individual simultaneously to match the beneficial feature.",
+        "Offspring born without the advantageous feature automatically mutate to acquire it before reaching adulthood."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "How can human activities, such as polluting a river with dark industrial waste, alter natural selection in a population of river fish?",
+      "options": [
+        "It alters environmental conditions, favoring fish with darker coloration that are better camouflaged from predators.",
+        "It forces all fish to intentionally change their genetic instructions to stop breathing water.",
+        "It removes all selective pressures so that every fish has an identical survival rate regardless of traits.",
+        "It causes evolution to stop completely because natural selection cannot operate in polluted environments."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "Based on scientific evidence regarding Earth's timeline, which sequence correctly places evolutionary events in order from oldest to most recent?",
+      "options": [
+        "First land plants (500 mya) -> First mammals (200 mya) -> Modern humans (350 thousand years ago).",
+        "Modern humans (350 thousand years ago) -> First mammals (200 mya) -> First land plants (500 mya).",
+        "First mammals (200 mya) -> First land plants (500 mya) -> Modern humans (350 thousand years ago).",
+        "First land plants (500 mya) -> Modern humans (350 thousand years ago) -> First mammals (200 mya)."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 35
     }
   ]
 }

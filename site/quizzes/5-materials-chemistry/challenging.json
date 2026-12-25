@@ -1,6 +1,6 @@
 {
   "unitKey": "5MaterialsChemistry",
-  "generatedAt": "2026-12-24T15:49:57.713365+00:00",
+  "generatedAt": "2026-12-25T15:55:04.423688+00:00",
   "questions": [
     {
       "question": "A student measures the mass of a black powder before adding it to hydrogen peroxide. After the reaction, she filters, dries, and weighs the powder again. If the powder acted as a catalyst, what will she observe?",
@@ -2638,6 +2638,226 @@
         "The higher the position of a metal in the reactivity series, the more vigorously it is likely to react",
         "Reactivity with water is completely independent of a metal's position in the series",
         "Metals at the top of the reactivity series only react when exposed to pure acid"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A chemist weighs 2.0 g of black manganese dioxide powder and adds it to hydrogen peroxide solution. Oxygen gas bubbles off rapidly. After the reaction finishes, the chemist filters, dries, and weighs the black powder. What result and conclusion should be expected?",
+      "options": [
+        "The powder weighs 2.0 g because a catalyst is not used up or chemically changed.",
+        "The powder weighs less than 2.0 g because part of the catalyst was converted into gas.",
+        "The powder weighs more than 2.0 g because it absorbed liquid reactants.",
+        "The powder weighs 0.0 g because catalysts are completely consumed during reactions."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Catalyst X increases the rate of decomposition of hydrogen peroxide, but has no effect on the breakdown of starch into sugar. Why does Catalyst X fail to speed up the starch reaction?",
+      "options": [
+        "Catalysts only work on liquid reactants, not on solutions containing starch.",
+        "Catalysts are specific to particular reactions, so different reactions require different catalysts.",
+        "Catalyst X was completely used up in the hydrogen peroxide container beforehand.",
+        "Starch reactions do not require energy to take place."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Which statement accurately describes the function of enzymes in living organisms?",
+      "options": [
+        "They are non-biological catalysts that get converted into cell structures during growth.",
+        "They are biological catalysts that speed up reactions in living cells.",
+        "They are chemical reactants that provide the raw elements needed to build proteins.",
+        "They are energy sources that burn up to maintain body temperature in living cells."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Solid metal X is placed into an aqueous solution of metal Y nitrate. A dark coating of metal Y forms on metal X, and the blue solution fades. What does this observation prove?",
+      "options": [
+        "Metal Y is more reactive than metal X and has displaced it from solution.",
+        "Metal X is more reactive than metal Y and has displaced metal Y from its salt solution.",
+        "Both metals have equal reactivity, causing them to bond together.",
+        "Liquid water reacted with metal X to produce a new synthetic polymer."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A student places a strip of shiny magnesium ribbon into blue copper sulfate solution. After several minutes, a reddish-brown solid appears and the solution turns clear. What are the products of this chemical reaction?",
+      "options": [
+        "Copper sulfate and magnesium oxide",
+        "Magnesium sulfate solution and copper",
+        "Magnesium hydride and copper oxide",
+        "Copper hydroxide solution and magnesium gas"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "In a lab experiment, Metal P displaces Metal Q from its salt solution, but Metal P cannot displace Metal R from its salt solution. How should these three metals be ordered from most reactive to least reactive?",
+      "options": [
+        "Q, P, R",
+        "R, P, Q",
+        "P, R, Q",
+        "R, Q, P"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A mining company extracts rock from the ground that contains a useful iron compound in a form that can be extracted. What term best describes this rock?",
+      "options": [
+        "Synthetic polymer",
+        "Metal ore",
+        "Ceramic composite",
+        "Metal alloy"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Copper can be extracted from copper oxide by heating it with carbon, but magnesium cannot be extracted from magnesium oxide using carbon. Why is carbon effective for copper extraction but not for magnesium extraction?",
+      "options": [
+        "Carbon is more reactive than copper, but less reactive than magnesium.",
+        "Carbon is less reactive than copper, but more reactive than magnesium.",
+        "Carbon acts as a biological enzyme only when mixed with copper.",
+        "Magnesium is a non-metal and therefore cannot form an ore."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "An engineer needs a material to make overhead electrical wiring. The material must be drawn into thin wires without breaking, withstand high tension, and conduct electricity efficiently. Which set of properties describes why a metal is chosen?",
+      "options": [
+        "Brittle, soft when heated, and insulating",
+        "Ductile, strong, and a good electrical conductor",
+        "Malleable, liquid at room temperature, and flexible when cooled",
+        "Translucent, elastic, and a poor thermal conductor"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Clay is shaped into soft pots while moist, then fired in a hot kiln. After heating, the pots cannot be remoulded and will shatter if dropped. Which category of material does this describe?",
+      "options": [
+        "Ceramics, which are made from soft substances that become hard and brittle when heated.",
+        "Polymers, which become soft and malleable when exposed to intense heat.",
+        "Alloys, which are mixtures of metals formed by baking clay particles.",
+        "Composites, which consist of flexible plastic chains reinforced with metal wire."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Pure gold is often too soft for making durable jewelry, so jewelers mix it with small amounts of copper or silver to make it harder. What type of material is produced by this mixture?",
+      "options": [
+        "A natural polymer",
+        "An alloy",
+        "A ceramic",
+        "A synthetic monomer"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "Fiberglass consists of thin glass fibers embedded inside a tough plastic matrix, creating a lightweight material that is much stronger than plastic alone. What class of material is fiberglass?",
+      "options": [
+        "An alloy made of two molten metals",
+        "A composite material combining materials to create improved properties",
+        "A single monomer chain with cross-links",
+        "A simple metal ore extract"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Which statement correctly describes the microscopic structure of a polymer?",
+      "options": [
+        "It consists of small individual metal atoms arranged in a loose lattice structure.",
+        "It consists of small molecules called monomers that join together to form very long chains of atoms.",
+        "It is made of giant networks of ceramic molecules held together by liquid plasticisers.",
+        "It consists of short metal chains mixed with carbon atoms."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Polymer A melts at 80 degrees Celsius, while Polymer B requires temperatures above 300 degrees Celsius to melt. What structural feature explains why Polymer B has such a high melting point?",
+      "options": [
+        "Its polymer molecules are hard to separate from one another.",
+        "Its polymer molecules contain weak plasticisers that trap heat.",
+        "Its monomer molecules are completely destroyed when cooled.",
+        "It is composed entirely of unbonded single metal atoms."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A student categorizes materials into natural and synthetic polymers. Which pair correctly places a natural polymer alongside a synthetic polymer?",
+      "options": [
+        "Wood resin (natural) and DNA (natural)",
+        "Polyethene (synthetic) and PVC (synthetic)",
+        "Cellulose (natural) and polyethene (synthetic)",
+        "Copper (natural) and nylon (synthetic)"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "A manufacturer adds a liquid substance to a rigid polymer to make flexible plastic tubing for medical hoses. How does this plasticiser work?",
+      "options": [
+        "It forms strong cross-links between polymer chains, locking them permanently into place.",
+        "It gets between polymer molecules and allows them to move over each other more easily.",
+        "It breaks all covalent bonds, turning the polymer back into individual monomers.",
+        "It reacts with oxygen to convert the polymer into a hard ceramic."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Two plastic car bumpers are tested: Bumper X bends easily upon impact, while Bumper Y is very hard and rigid. Chemical analysis shows Bumper Y has chemical cross-links between polymer chains. How do cross-links affect the properties of a polymer?",
+      "options": [
+        "They make the polymer softer and more flexible.",
+        "They make the polymer harder and less flexible.",
+        "They lower the melting point of the material drastically.",
+        "They cause the polymer to dissolve rapidly in water."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "When dilute hydrochloric acid is poured over zinc granules, bubbles of gas are produced rapidly and zinc chloride solution forms. What gas is evolved in this reaction?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Hydrogen",
+        "Chlorine"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A small piece of potassium metal is dropped into a trough of cold water. It melts into a ball, fizzes violently across the surface, and produces a gas that ignites with a lilac flame. What are the chemical products of this reaction?",
+      "options": [
+        "Potassium oxide and carbon dioxide",
+        "Potassium hydroxide and hydrogen gas",
+        "Potassium salt and oxygen gas",
+        "Potassium hydride and water vapor"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Metal A reacts violently with cold water, Metal B reacts steadily with dilute acid but not cold water, and Metal C shows no reaction even with hot acid. What does this reveal about their positions in the reactivity series?",
+      "options": [
+        "Metal C is highest, followed by Metal B, and Metal A is lowest.",
+        "The higher the position of a metal in the reactivity series, the more vigorously it reacts, so Metal A is highest, then Metal B, then Metal C.",
+        "Metal B is highest, followed by Metal A, and Metal C is lowest.",
+        "All three metals occupy the exact same position in the reactivity series."
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 22
