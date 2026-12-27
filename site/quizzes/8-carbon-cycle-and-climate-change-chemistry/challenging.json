@@ -1,6 +1,6 @@
 {
   "unitKey": "8Carbon cycle and climate changeChemistry",
-  "generatedAt": "2026-11-17T17:45:39.915359+00:00",
+  "generatedAt": "2026-12-27T15:30:33.624548+00:00",
   "questions": [
     {
       "question": "A chemical analyst is modeling the molecular structure of a greenhouse gas. They represent the molecule with three spheres: a central black sphere bonded to two red spheres on either side. What chemical formula and composition does this model represent?",
@@ -1320,6 +1320,226 @@
         "It breaks down into pure carbon dust when exposed to starlight"
       ],
       "correctAnswerIndex": 0,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "A chemist analyzes a pure sample of carbon dioxide gas. Which statement accurately describes its chemical composition and structure?",
+      "options": [
+        "It is an element composed of molecules containing two carbon atoms and one oxygen atom.",
+        "It is a mixture of unbonded carbon and oxygen atoms in a one-to-two ratio.",
+        "It is a compound with molecules that each contain one carbon atom and two oxygen atoms.",
+        "It is a compound made of molecules that each contain two carbon atoms and two oxygen atoms."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "A team of meteorologists samples clean, dry air from Earth's atmosphere. What proportion of this atmospheric sample is carbon dioxide?",
+      "options": [
+        "About 0.04 %",
+        "About 0.4 %",
+        "About 4.0 %",
+        "About 21 %"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Which statement correctly describes how an increase in atmospheric greenhouse gases affects global climate?",
+      "options": [
+        "An excess of greenhouse gases in the atmosphere causes global warming by increasing average global temperature.",
+        "Greenhouse gases reflect all solar radiation away, causing a rapid decrease in global temperature.",
+        "Greenhouse gases destroy atmospheric nitrogen, resulting in lower global pressure systems.",
+        "Greenhouse gases condense into clouds that permanently freeze the polar ice caps."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A geologist examines a coal seam located within sedimentary rock layers. What was the primary organic material that originally formed this coal?",
+      "options": [
+        "Microscopic oceanic plankton mixed with sea salt",
+        "Deep volcanic ash trapped in coastal swamps",
+        "Deep sediments of organic matter made of prehistoric plants",
+        "Calcified shells of prehistoric marine mollusks"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "How does the origin of crude oil and natural gas differ from the origin of coal?",
+      "options": [
+        "Oil and natural gas formed from land plants, whereas coal formed from ocean plankton.",
+        "Oil and natural gas formed from dead plankton in sediments, whereas coal formed from prehistoric plants.",
+        "Oil and natural gas formed from volcanic minerals, whereas coal formed from animal bones.",
+        "Oil and natural gas formed from glacier ice melt, whereas coal formed from granite dust."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Where are deposits of crude oil and natural gas located underground within geological formations?",
+      "options": [
+        "In large open underground caverns filled with liquid",
+        "In the pores of sedimentary rock",
+        "Inside solid, non-porous crystals of igneous rock",
+        "Chemically bound within impenetrable metamorphic slate"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which combination of geological processes transforms loose sediment into solid sedimentary rock over time?",
+      "options": [
+        "Sediment melts completely under extreme heat and cools into solid rock.",
+        "Sediment freezes under high pressure and binds without any minerals.",
+        "Sediment is buried and compressed, and salts from fluids cement the grains together.",
+        "Sediment reacts with atmospheric nitrogen to form a hardened crust."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "How do geologists utilize rock strata found in undisturbed sedimentary formations?",
+      "options": [
+        "To determine the exact day a rock formed based on color alone",
+        "To create a relative timeline and gain clues about past environmental conditions",
+        "To demonstrate that all rock layers formed simultaneously in recent history",
+        "To prove that ancient environments had no moisture or atmospheric gases"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A paleontologist searches for preserved fossils in three rock samples: basalt (igneous), slate (metamorphic), and sandstone (sedimentary). Where will fossils be found?",
+      "options": [
+        "In sandstone (sedimentary rock) only",
+        "In all three rock samples equally",
+        "In basalt and slate, but never in sandstone",
+        "In basalt (igneous rock) only"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "What happens at a microscopic level when a buried animal bone turns into a fossil over millions of years?",
+      "options": [
+        "The bone turns directly into liquid crude oil due to intense pressure.",
+        "Water very slowly dissolves the bone material and replaces it with minerals from the water.",
+        "The bone absorbs oxygen from the air and converts into carbon dioxide gas.",
+        "Bacteria freeze the bone structure, preserving its original tissue permanently."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Which description accurately represents the main gaseous composition of Earth's atmosphere?",
+      "options": [
+        "50 % carbon dioxide and 50 % oxygen",
+        "78 % nitrogen and 21 % oxygen, with very small amounts of other gases and particles",
+        "99 % oxygen, with 1 % trace argon gas",
+        "78 % carbon dioxide and 21 % nitrogen, with small amounts of oxygen"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "Why are naturally occurring greenhouse gases essential to Earth's biosphere?",
+      "options": [
+        "They prevent all sunlight from reaching the surface, keeping Earth cool.",
+        "They keep Earth's surface temperature warm enough to support human life.",
+        "They react with nitrogen gas to create fresh water in the air.",
+        "They prevent ocean water from evaporating into the atmosphere."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "A student collects a gas produced by a plant in sunlight. Which lab test would confirm the gas is oxygen?",
+      "options": [
+        "It turns clear limewater milky white.",
+        "It relights a glowing splint.",
+        "It makes a squeaky pop sound with a lighted splint.",
+        "It turns damp red litmus paper blue."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "An unknown gas is bubbled through a container of clear limewater. The solution turns milky white. What gas is present?",
+      "options": [
+        "Oxygen",
+        "Nitrogen",
+        "Carbon dioxide",
+        "Hydrogen"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "Which scenario provides an example of weathering rather than erosion?",
+      "options": [
+        "A river transporting pebbles downstream",
+        "Strong winds lifting dry topsoil from a field",
+        "Acidic rainwater slowly breaking down limestone while the rock remains in place",
+        "A glacier pulling rock debris down a mountain valley"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "What is the key difference between rock weathering and rock erosion?",
+      "options": [
+        "Weathering breaks down rock in place, whereas erosion removes and moves the material away.",
+        "Weathering only occurs underwater, whereas erosion only occurs in dry deserts.",
+        "Weathering creates new minerals, whereas erosion melts rock into lava.",
+        "Weathering is caused by gravity alone, whereas erosion is caused only by plants."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "How does burning carbon-containing fuels (combustion) impact the atmospheric carbon balance?",
+      "options": [
+        "It decreases atmospheric carbon dioxide levels.",
+        "It increases the amount of carbon dioxide in the atmosphere.",
+        "It removes carbon dioxide by turning it into solid mineral rock.",
+        "It has no impact because carbon is destroyed during burning."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "What direct effect does cellular respiration by living organisms have on the atmosphere?",
+      "options": [
+        "It reduces the amount of carbon dioxide in the atmosphere.",
+        "It converts atmospheric carbon dioxide into liquid water.",
+        "It increases the amount of carbon dioxide in the atmosphere.",
+        "It traps carbon dioxide inside sedimentary rocks."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "Which process naturally removes carbon dioxide gas from the atmosphere?",
+      "options": [
+        "Combustion of fossil fuels",
+        "Respiration by animals",
+        "Decomposition of dead organisms",
+        "Photosynthesis by plants, phytoplankton, and some bacteria"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "What happens when atmospheric carbon dioxide comes into contact with ocean surface waters?",
+      "options": [
+        "Carbon dioxide cannot enter ocean water because it is completely insoluble.",
+        "Carbon dioxide can dissolve in the oceans.",
+        "Carbon dioxide immediately solidifies into floating coal chunks.",
+        "Carbon dioxide reacts with water to form pure nitrogen gas."
+      ],
+      "correctAnswerIndex": 1,
       "learningPointIndex": 33
     }
   ]

@@ -1,0 +1,226 @@
+{
+  "unitKey": "10Disease and drugsBiology",
+  "generatedAt": "2026-12-27T15:31:35.816690+00:00",
+  "questions": [
+    {
+      "question": "Which of the following best describes asthma?",
+      "options": [
+        "A non-infectious disease causing breathing difficulties",
+        "An infectious disease caused by a virus",
+        "A bacterial infection of the stomach",
+        "A disease spread directly from person to person"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "What happens to the bronchial tubes in the lungs during an asthma attack?",
+      "options": [
+        "They widen to let more air in",
+        "They narrow and make breathing harder",
+        "They fill completely with blood",
+        "They break down into smaller sacs"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "What device is commonly used to administer medication to treat asthma symptoms?",
+      "options": [
+        "Inhaler",
+        "Syringe",
+        "Bandage",
+        "Stethoscope"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Which of these is a recognized risk factor for developing asthma?",
+      "options": [
+        "Air pollution",
+        "Drinking tap water",
+        "Sunburn",
+        "High salt intake"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "How do infectious diseases differ from non-infectious diseases?",
+      "options": [
+        "Infectious diseases can be passed from one organism to another",
+        "Infectious diseases are never caused by micro-organisms",
+        "Infectious diseases only affect elderly individuals",
+        "Infectious diseases cannot be treated with any medicine"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "What type of organisms cause infectious diseases?",
+      "options": [
+        "Pathogens such as viruses and some bacteria",
+        "Hormones produced by the pancreas",
+        "Toxins found only in plant roots",
+        "Excess nutrients in the bloodstream"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Which statement is true regarding non-infectious diseases?",
+      "options": [
+        "They cannot be passed from one organism to another",
+        "They are always caused by airborne viruses",
+        "They are spread through physical contact",
+        "They are transmitted by insect bites"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which pair of lifestyle choices increases the risk of developing lifestyle diseases?",
+      "options": [
+        "Eating an unbalanced diet and not getting enough exercise",
+        "Drinking plenty of water and sleeping eight hours",
+        "Exercising daily and eating balanced meals",
+        "Washing hands frequently and staying active"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "What are medicines?",
+      "options": [
+        "Drugs that people take when they are ill",
+        "Chemicals used only to flavor food",
+        "Substances used to increase heart rate during sports",
+        "Poisons produced naturally by fungi"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which of the following substances are consumed by people for recreation?",
+      "options": [
+        "Caffeine, nicotine, and alcohol",
+        "Penicillin and aspirin",
+        "Insulin and paracetamol",
+        "Antibiotics and vaccines"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Into which two main categories can recreational drugs be classified based on their general effects?",
+      "options": [
+        "Depressants or stimulants",
+        "Vitamins or minerals",
+        "Antibiotics or antivirals",
+        "Solid or gaseous"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How do depressants affect the human body?",
+      "options": [
+        "They slow down thinking and reaction times",
+        "They speed up reaction times significantly",
+        "They cause muscles to rebuild faster",
+        "They increase alertness and energy levels"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "What is a long-term risk associated with drinking alcohol?",
+      "options": [
+        "Damage to the brain and liver",
+        "Improved liver function",
+        "Increased lung capacity",
+        "Strengthened heart muscle"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "What effect do stimulant drugs have on the user?",
+      "options": [
+        "They make you feel more alert and speed up reaction times",
+        "They make you feel sleepy and slow down reaction times",
+        "They reduce heart rate and blood pressure",
+        "They impair hearing and vision completely"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Which legal stimulant is commonly present in foods and drinks like coffee and tea?",
+      "options": [
+        "Caffeine",
+        "Nicotine",
+        "Ethanol",
+        "Aspirin"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Which pair of substances are examples of illegal stimulants used as recreational drugs?",
+      "options": [
+        "Cocaine and ecstasy",
+        "Caffeine and nicotine",
+        "Alcohol and paracetamol",
+        "Aspirin and ibuprofen"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What addictive substance found in tobacco leaves affects the human body?",
+      "options": [
+        "Nicotine",
+        "Caffeine",
+        "Tar",
+        "Carbon monoxide"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "Which set of conditions can all be caused by smoking?",
+      "options": [
+        "Asthma, COPD, lung cancer, and heart disease",
+        "Diabetes, malaria, scurvy, and rickets",
+        "Influenza, chickenpox, measles, and mumps",
+        "Anaemia, arthritis, eczema, and polio"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "Which group contains substances commonly associated with solvent abuse?",
+      "options": [
+        "Paint thinner, glue, and nitrous oxide",
+        "Caffeine, sugar, and salt",
+        "Alcohol, tobacco, and aspirin",
+        "Water, vinegar, and bleach"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "What harmful chemical is consumed when vaping, similar to smoking tobacco?",
+      "options": [
+        "Nicotine",
+        "Tar",
+        "Carbon dioxide",
+        "Caffeine"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 36
+    }
+  ]
+}

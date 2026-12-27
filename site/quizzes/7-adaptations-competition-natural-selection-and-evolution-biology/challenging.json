@@ -1,6 +1,6 @@
 {
   "unitKey": "7Adaptations, competition, natural selection and evolutionBiology",
-  "generatedAt": "2026-12-25T15:59:40.807793+00:00",
+  "generatedAt": "2026-12-27T15:29:55.419744+00:00",
   "questions": [
     {
       "question": "In a classroom activity, students pick up green and white cocktail sticks scattered across a lawn of green grass in 30 seconds. Which of the following best explains what this model demonstrates?",
@@ -1980,6 +1980,226 @@
         "First land plants (500 mya) -> Modern humans (350 thousand years ago) -> First mammals (200 mya)."
       ],
       "correctAnswerIndex": 0,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "In a practical demonstration of natural selection, students drop 50 green and 50 white cocktail sticks onto a patch of green grass and have 30 seconds to collect as many as possible. Why is this activity considered a model of natural selection?",
+      "options": [
+        "It accurately replicates every genetic mechanism involved in animal reproduction.",
+        "It simulates predator choice where visible prey are captured more easily than camouflaged prey.",
+        "It proves that white cocktail sticks will eventually mutate into green cocktail sticks.",
+        "It demonstrates that organisms consciously change their colour to hide from predators."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Using the cocktail stick model (green and white sticks on green grass collected by predators), what prediction can be made about the population of sticks remaining after several rounds of predation and reproduction of survivors?",
+      "options": [
+        "The proportion of green sticks in the remaining population will increase over time.",
+        "The total number of white sticks will increase while green sticks become extinct.",
+        "Both colours will remain in equal proportions because predators pick randomly.",
+        "White sticks will develop green spots to adapt to the green grass environment."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "If the green grass lawn becomes covered in white snow, how does this environmental change affect the prediction made by the natural selection cocktail stick model?",
+      "options": [
+        "Green sticks now have a selective advantage, so green sticks will become more common.",
+        "Predators will stop searching for sticks because color no longer matters.",
+        "White sticks now have a selective advantage, so the proportion of white sticks will increase.",
+        "Neither stick color will be picked because both are equally hidden in snow."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Fennec foxes live in hot deserts and have very large ears containing many blood vessels. How does this specific adaptation provide a survival advantage in their environment?",
+      "options": [
+        "It allows them to collect rainwater directly through their ear canals.",
+        "It helps radiate excess body heat into the surrounding air to cool the fox down.",
+        "It traps a thick layer of insulating air around the head to prevent heat loss.",
+        "It reflects sun rays away from the eyes so they can hunt during bright mid-day sun."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Why does competition occur between individual organisms living within the same habitat?",
+      "options": [
+        "Organisms actively try to reduce the overall population size of their species.",
+        "Essential resources required for survival are present in limited quantities.",
+        "Environments provide unlimited resources, so organisms fight to establish dominance.",
+        "Species choose to compete to ensure only the largest individuals reproduce."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Two species of flowering plants grow close together in a dense woodland canopy. Which pair of resources are these plants most likely competing for?",
+      "options": [
+        "Light and space to expand root systems and leaves",
+        "Food organisms and sheltered nesting burrows",
+        "Mates and body warmth from the soil",
+        "Oxygen gas from the soil and meat prey"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "In a dry ecosystem, two individual plants of the same species grow side by side. Plant A has a deeper root system than Plant B. How does this variation affect their ability to compete?",
+      "options": [
+        "Plant B will compete better because it spends less energy growing deep roots.",
+        "Plant A is better adapted to reach deep water reserves, competing more successfully during drought.",
+        "Both plants will obtain equal amounts of water because variation does not affect competition.",
+        "Plant A will mutate to stop growing leaves to save water."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Which statement best describes how natural selection causes a species to evolve over multiple generations?",
+      "options": [
+        "Individuals alter their own physical traits to survive, then pass those altered traits on.",
+        "Beneficial traits become more common in the population as better-adapted individuals survive and reproduce.",
+        "Unfavourable traits are deliberately discarded by organisms before they reproduce.",
+        "Every individual in the population changes its genetic code simultaneously in response to danger."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "In science, what is the definition of a scientific theory, such as the theory of evolution by natural selection?",
+      "options": [
+        "A temporary guess made by a scientist before any experiments or observations are carried out.",
+        "An absolute truth that can never be questioned or modified by new evidence.",
+        "A well-tested, general explanation supported by extensive evidence that explains many observed examples.",
+        "An opinion held by the majority of non-scientists without requiring physical evidence."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which statement correctly explains how new advantageous features appear in a population undergoing evolution?",
+      "options": [
+        "Organisms plan ahead and develop new features specifically to prepare for future climate changes.",
+        "New advantageous features appear randomly and are maintained because they aid survival and reproduction.",
+        "The environment forces organisms to generate specific helpful traits when life becomes difficult.",
+        "Evolution guarantees that every offspring produced is better adapted than its parents."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "A dog loses one of its legs in an accident, but learns to run quickly on three legs. Why is this change in the dog's physical ability NOT considered evolution?",
+      "options": [
+        "Because evolution only applies to plants and microorganisms, not mammals.",
+        "Because the change occurred within an individual's lifetime and is not a heritable genetic change.",
+        "Because running on three legs is an advantageous adaptation that will be inherited by its puppies.",
+        "Because physical injuries always decrease an animal's lifespan instantly."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Which of the following describes what all fossils fundamentally are?",
+      "options": [
+        "Preserved soft muscular tissues that have not decayed over millions of years.",
+        "Mineralised remains of once-living organisms or traces left behind by organisms.",
+        "Models carved into rocks by ancient human ancestors to record wildlife.",
+        "Hardened digestive waste that contains whole un-decayed bone structures."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Scientists find a fossilised tooth of an extinct animal. Which statement highlights a limitation of fossil evidence when studying this organism?",
+      "options": [
+        "Fossils cannot prove that the animal ever existed on Earth.",
+        "The fossil record is complete and shows every single day of the animal's life cycle.",
+        "Fossils rarely preserve soft tissues or detailed behaviours, leaving gaps in complete understanding.",
+        "Minerals in rocks destroy all information about the animal's approximate age in history."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "A gardener trims a hedge into a spherical shape. The seeds from this hedge are planted and grown naturally. What shape will the new bushes grow into, and why?",
+      "options": [
+        "Spherical, because the parent plant passed on the trimmed shape to its seeds.",
+        "Normal natural shape, because environmental variation created during a lifetime is not heritable.",
+        "Spherical, because seeds store memories of the parent plant's physical shape.",
+        "Flat, because trimming prevents seeds from inheriting any growth instructions."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "Which example represents genetic variation that can be passed on from parents to offspring?",
+      "options": [
+        "A scar on a person's skin caused by a childhood injury.",
+        "A plant's stunted height caused by growing in nutrient-poor soil.",
+        "Natural camouflage patterns on a snake's skin determined by DNA.",
+        "Increased muscle mass in an athlete developed through weight training."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "In evolutionary biology, what does it mean for an individual to be described as the fittest?",
+      "options": [
+        "It is the physically strongest and most aggressive individual in the population.",
+        "It has heritable features best suited to its environment, making it more likely to survive and reproduce.",
+        "It exercises more frequently than other members of its species.",
+        "It lives longer than all other organisms, even if it never produces offspring."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "How does natural selection lead to an advantageous feature becoming more common in a population over successive generations?",
+      "options": [
+        "Individuals without the feature choose to leave the habitat, leaving only adapted ones behind.",
+        "Individuals with the advantageous feature survive and reproduce, passing the heritable trait to offspring.",
+        "The feature is physically copied from one adult to another through daily contact.",
+        "Unadapted individuals mutate their genes to acquire the advantageous feature before dying."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "Due to industrial pollution, tree trunks in a forest become covered in dark soot. How is natural selection in a population of light and dark moths affected by this human activity?",
+      "options": [
+        "Dark moths become more visible to predators, causing dark moth numbers to drop.",
+        "Light moths gain a selective advantage because soot provides extra nutrients.",
+        "Dark moths become better camouflaged against soot, surviving more often and increasing in proportion.",
+        "Moths stop reproducing until humans clean the soot off the trees."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "Based on scientific evidence, which statement accurately describes the age range of fossils discovered on Earth?",
+      "options": [
+        "The oldest fossils are around 3.5 billion years old, while the newest fossils are around 10 thousand years old.",
+        "All fossils were formed simultaneously exactly 4.5 billion years ago.",
+        "The oldest fossils are only 10 thousand years old, whereas the newest are 3.5 billion years old.",
+        "Fossils only form from modern organisms that died within the last 100 years."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "According to fossil and geological evidence, which of the following lists evolutionary events in correct chronological order, from earliest to most recent?",
+      "options": [
+        "Modern humans appeared -> First land plants appeared -> First mammals appeared",
+        "First land plants appeared -> First mammals appeared -> Modern humans appeared",
+        "First mammals appeared -> Modern humans appeared -> First land plants appeared",
+        "Modern humans appeared -> First mammals appeared -> First land plants appeared"
+      ],
+      "correctAnswerIndex": 1,
       "learningPointIndex": 35
     }
   ]

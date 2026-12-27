@@ -1,6 +1,6 @@
 {
   "unitKey": "9WavesPhysics",
-  "generatedAt": "2026-11-17T17:49:36.244901+00:00",
+  "generatedAt": "2026-12-27T15:31:08.828908+00:00",
   "questions": [
     {
       "question": "When a sound wave reaches the human ear, which sequence of structures is set into vibration first, second, and third?",
@@ -1320,6 +1320,226 @@
         "Echo formation"
       ],
       "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "Sound waves enter the ear canal. Which sequence correctly describes the mechanical path of vibrations through the human ear structure before signals reach the nerve?",
+      "options": [
+        "Eardrum -> tiny bones -> cochlea",
+        "Cochlea -> tiny bones -> eardrum",
+        "Tiny bones -> eardrum -> cochlea",
+        "Eardrum -> cochlea -> tiny bones"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A person hears a sound. What role do the specialised cells within the cochlea perform in this process?",
+      "options": [
+        "They amplify the movement of tiny bones in the middle ear.",
+        "They detect vibrations and cause electrical signals to be sent along a nerve.",
+        "They send physical air vibrations directly into the brain tissue.",
+        "They absorb sound energy to prevent damage to the auditory nerve."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "If the nerve connecting the ear to the brain is completely severed, how is sound perception affected?",
+      "options": [
+        "The brain still creates the sensation of sound because the cochlea vibrates.",
+        "Sound waves are heard at half their original volume.",
+        "The sensation of hearing is lost because the brain receives no signals from the ear.",
+        "Only high-frequency sounds can be perceived by the brain."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A sound test produces four sound waves with frequencies of 15 Hz, 3 kHz, 15 kHz, and 25 kHz. Which frequency will a healthy human ear be most sensitive to?",
+      "options": [
+        "15 Hz",
+        "15 kHz",
+        "3 kHz",
+        "25 kHz"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "When a loudspeaker cone moves rapidly back and forth in air, how does it initiate a sound wave?",
+      "options": [
+        "It pushes air particles so they travel all the way from the speaker to the listener.",
+        "It heats up the air, causing convection currents that transfer sound energy.",
+        "It causes nearby air particles to vibrate, passing vibrations to adjacent air particles.",
+        "It creates a permanent vacuum around the speaker cone."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A student observes a dust particle floating in air while a loudspeaker plays a steady sound. What is the motion of the air particle as the wave passes?",
+      "options": [
+        "It travels continuously forward in the direction of the sound wave.",
+        "It moves in a circle around the sound source.",
+        "It oscillates up and down perpendicular to the direction of sound travel.",
+        "It vibrates back and forth parallel to the direction of wave travel."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Why is sound classified as a longitudinal wave rather than a transverse wave?",
+      "options": [
+        "The direction of particle vibration is perpendicular to the direction of energy transfer.",
+        "The direction of vibration is parallel to the direction of energy transfer.",
+        "Sound energy travels in all directions from a point source simultaneously.",
+        "Sound waves can travel through a vacuum without any particles present."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Why does sound travel faster through liquid water than through air?",
+      "options": [
+        "Water particles are spread further apart, allowing sound to travel without friction.",
+        "Water particles are very close together, so vibrations are easily passed on.",
+        "Water particles travel faster across distance than air particles do.",
+        "Water absorbs sound waves completely, accelerating their speed."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Comparing sound transmission in iron (a solid) and liquid water, why does sound travel even faster in iron?",
+      "options": [
+        "Iron particles have weaker bonds, so they swing back and forth more freely.",
+        "Iron particles move from one end of the solid to the other alongside the wave.",
+        "Iron has strong forces between particles, meaning vibrations travel even faster.",
+        "Iron reflects all sound waves back into the surrounding air."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A sound wave pulse is produced simultaneously in air, a metal bar, and a pool of water. Which list orders the speed of the wave in these media from slowest to fastest?",
+      "options": [
+        "Air, water, metal bar",
+        "Metal bar, water, air",
+        "Water, air, metal bar",
+        "Air, metal bar, water"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A climber stands 170 m in front of a flat, hard cliff face and claps once. A short time later, she hears the clap again. What causes this echo?",
+      "options": [
+        "The sound wave passes through the cliff and comes out the other side.",
+        "The air particles near the cliff stop vibrating completely.",
+        "The sound wave reflects from the hard surface and travels back to be heard again.",
+        "The sound wave bends around the top of the cliff and creates a second wave."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A pulse of sound travels through a metal track to a sensor placed 1020 metres away. If the speed of sound in the metal track is 5100 m/s, how long does the pulse take to reach the sensor?",
+      "options": [
+        "2.0 seconds",
+        "5.0 seconds",
+        "0.2 seconds",
+        "5.2 seconds"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Two students measure the speed of sound in air by recording the time taken for a bang to travel across a distance. Why is measuring over 300 metres better than measuring over 10 metres?",
+      "options": [
+        "Sound travels at a faster speed across longer distances.",
+        "Measuring longer distances and times means errors are a smaller proportion of the measurements.",
+        "Air particles stop vibrating over shorter distances.",
+        "Longer distances prevent sound waves from reflecting off surrounding obstacles."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "An earthquake releases seismic sound waves at a frequency of 12 Hz. Why can humans usually not hear this sound?",
+      "options": [
+        "The frequency is above 20 000 Hz, making it ultrasound.",
+        "The wave amplitude is too small for any medium to transfer.",
+        "Human ears can only detect sound waves in liquids.",
+        "The frequency is below 20 Hz, making it infrasound."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Why can ultrasound be used in medical applications to scan internal tissues?",
+      "options": [
+        "Ultrasound waves pass through the body without transferring any energy.",
+        "Ultrasound waves cause objects to vibrate and transfer energy, but do not cause harm to the human body.",
+        "Ultrasound destroys living cells immediately upon contact without heating them.",
+        "Ultrasound is a form of light radiation that is absorbed by skin cells."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "How can ultrasound be used to form an image of structures inside the human body?",
+      "options": [
+        "It sends electrical signals directly into internal nerve cells.",
+        "It measures the change in temperature as sound is absorbed by skin cells.",
+        "It reflects from boundaries between different tissues inside the body.",
+        "It uses light rays to shine through opaque skin tissues."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Which option correctly identifies two practical applications of ultrasound vibrations?",
+      "options": [
+        "Cleaning delicate objects and helping to treat injuries in physiotherapy.",
+        "Generating electrical power in grids and boiling large volumes of water.",
+        "Sterilising food using heat radiation and measuring atmospheric pressure.",
+        "Magnifying light images in microscopes and broadcasting radio signals."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A toy duck floats on a pond while water waves pass beneath it. What is the motion of the water and duck as the wave moves forward?",
+      "options": [
+        "The duck and water move forward across the pond in the direction of wave travel.",
+        "Each bit of water and the duck move up and down (oscillate), not forward.",
+        "The duck sinks underwater and travels backward against the wave.",
+        "The duck stays completely still while water slides continuously beneath it."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "A water wave travels horizontally across a ripple tank. Why is a water wave described as a transverse wave?",
+      "options": [
+        "The direction of particle oscillation is parallel to the direction of energy transfer.",
+        "The direction of particle oscillation is at 45 degrees to the direction of energy transfer.",
+        "The direction of oscillation is 90 degrees to the direction of energy transfer.",
+        "The water particles do not oscillate at all."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Two sets of water waves meet in a ripple tank. At certain points, the water surface becomes completely flat, while at other points, the peaks become larger. What is this effect called?",
+      "options": [
+        "Reflection from hard surfaces",
+        "Change of wave speed",
+        "Conversion of transverse waves into longitudinal waves",
+        "Wave superposition, where waves add up or cancel out"
+      ],
+      "correctAnswerIndex": 3,
       "learningPointIndex": 23
     }
   ]
