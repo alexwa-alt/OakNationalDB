@@ -1,6 +1,6 @@
 {
   "unitKey": "10Disease and drugsBiology",
-  "generatedAt": "2026-11-17T17:50:39.847234+00:00",
+  "generatedAt": "2026-12-28T19:26:39.386102+00:00",
   "questions": [
     {
       "question": "A patient experiencing an asthma attack finds it much harder to move air into and out of their lungs. Which of the following physical changes in the respiratory system directly explains this sudden difficulty?",
@@ -1321,6 +1321,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 38
+    },
+    {
+      "question": "During an asthma attack, a person experiences severe difficulty breathing. What structural change is occurring inside their gas exchange system at that moment?",
+      "options": [
+        "The alveoli rupture and decrease in surface area.",
+        "The bronchial tubes narrow, restricting airflow.",
+        "The lungs fill completely with liquid.",
+        "The diaphragm muscles stop contracting entirely."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "A doctor is investigating factors that increase the likelihood of a person developing asthma. Which of the following is a recognized risk factor for this non-infectious condition?",
+      "options": [
+        "Eating a diet high in dietary fiber.",
+        "Frequent exposure to air pollution.",
+        "Consuming small amounts of caffeine.",
+        "Washing hands with antibacterial soap."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A student catches influenza from a classmate, whereas another student develops heart disease. Why is influenza classified as an infectious disease while heart disease is non-infectious?",
+      "options": [
+        "Influenza is caused by poor dietary choices.",
+        "Influenza is caused by pathogens that can pass from one organism to another.",
+        "Heart disease spreads directly from person to person through cough droplets.",
+        "Heart disease is caused by airborne bacterial pathogens."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Which statement correctly contrasts non-infectious diseases with infectious diseases?",
+      "options": [
+        "Non-infectious diseases spread rapidly through cough droplets in the air.",
+        "Non-infectious diseases are always caused by viral microorganisms.",
+        "Non-infectious diseases cannot be passed from one organism to another.",
+        "Non-infectious diseases only affect the gas exchange system."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "A person eats an unbalanced diet rich in sugar and fats while maintaining a sedentary lifestyle. What impact do these choices have on their health?",
+      "options": [
+        "They eliminate their risk of circulatory system problems.",
+        "They increase their risk of developing non-infectious lifestyle diseases.",
+        "They guarantee they will contract an infectious bacterial illness.",
+        "They prevent their airway tubes from narrowing."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Which combination of daily habits is effective in helping a person prevent lifestyle diseases?",
+      "options": [
+        "Exercising regularly, eating a balanced diet, and avoiding smoking and alcohol.",
+        "Taking antibiotics daily, drinking caffeine, and avoiding exercise.",
+        "Inhaling solvents, eating a balanced diet, and avoiding physical activity.",
+        "Smoking tobacco, exercising regularly, and drinking high amounts of alcohol."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "How are recreational drugs broadly classified based on their primary physiological effects on the body?",
+      "options": [
+        "As infectious or non-infectious agents.",
+        "As depressants or stimulants.",
+        "As vitamins or minerals.",
+        "As solvents or pathogens."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "A person consumes a drug and notices that their thinking speed slows down and their reaction times increase. What type of drug did they take?",
+      "options": [
+        "A stimulant.",
+        "A depressant.",
+        "An antibiotic.",
+        "A vaccine."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Alcohol is a legal recreational depressant. What are the known risks to human organs from long-term alcohol consumption?",
+      "options": [
+        "Improved liver function and faster brain processing speed.",
+        "Damage to the brain and liver.",
+        "Increased surface area of the alveoli.",
+        "Immunity to viral and bacterial pathogens."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "An athlete takes a substance and notices they feel significantly more alert with quicker thinking and reaction times. Which class of drug produces these effects?",
+      "options": [
+        "Depressants.",
+        "Solvents.",
+        "Stimulants.",
+        "Pathogens."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Which pair of substances consists entirely of illegal stimulants used as recreational drugs?",
+      "options": [
+        "Caffeine and alcohol.",
+        "Cocaine and ecstasy.",
+        "Nicotine and glue.",
+        "Nitrous oxide and paint thinner."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "Tobacco leaves contain a specific substance that makes smoking highly habit-forming and difficult to stop. What is this chemical?",
+      "options": [
+        "Carbon dioxide.",
+        "Tar.",
+        "Nicotine.",
+        "Caffeine."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "A doctor warns a patient about the long-term dangers of smoking tobacco. Which group of health conditions are all known to have an increased risk due to smoking?",
+      "options": [
+        "Asthma, COPD, lung cancer, and heart disease.",
+        "Influenza, measles, chickenpox, and cholera.",
+        "Low birth weight, food allergies, and bacterial infections.",
+        "Diabetes, eczema, malaria, and scurvy."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "What is the specific term used to describe the act of inhaling household or industrial chemical vapors to achieve intoxication?",
+      "options": [
+        "Vaping.",
+        "Solvent abuse.",
+        "Pathogen inhalation.",
+        "Alcoholism."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "Which group of chemical products contains common examples of substances involved in solvent abuse?",
+      "options": [
+        "Coffee, tea, and energy drinks.",
+        "Paint thinner, glue, and nitrous oxide.",
+        "Cigarettes, cigars, and chewing tobacco.",
+        "Aspirin, ibuprofen, and paracetamol."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "Why is solvent abuse considered extremely dangerous for an individual?",
+      "options": [
+        "It causes an immediate, permanent boost to kidney function.",
+        "It carries risks of long-term health problems and can lead to death.",
+        "It acts as an infectious pathogen that spreads to nearby people.",
+        "It increases the surface area of the lungs."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "A person switches from smoking cigarettes to using an e-cigarette (vaping), believing it poses no health risks. Why is this view incorrect?",
+      "options": [
+        "Vaping exposes the lung tissue directly to bacterial pathogens.",
+        "Like smoking, vaping involves consuming nicotine, which is detrimental to health.",
+        "Vaping causes immediate permanent paralysis of the diaphragm.",
+        "Vaping acts as a strong depressant that slows reaction times to zero."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 36
+    },
+    {
+      "question": "A student claims that medical science has fully established all long-term health consequences of vaping. Why is this statement incorrect?",
+      "options": [
+        "Electronic cigarettes have been widely studied for over a century.",
+        "The long-term health effects of vaping are not yet fully known.",
+        "Vaping devices emit no vapor or chemical substances.",
+        "Non-infectious conditions do not require scientific evaluation."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 37
+    },
+    {
+      "question": "As new evidence regarding e-cigarettes is gathered over time, official medical guidance on vaping may change. What key principle of science does this demonstrate?",
+      "options": [
+        "Scientific ideas remain unchanged regardless of new findings.",
+        "Scientific ideas are updated as new evidence emerges.",
+        "Scientific conclusions are based on single unrepeated tests.",
+        "Scientific methods only apply to infectious diseases."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 38
+    },
+    {
+      "question": "When a person becomes ill, a healthcare professional may give them specific chemical substances to treat their illness. What general term is used for these substances?",
+      "options": [
+        "Stimulants.",
+        "Depressants.",
+        "Medicines.",
+        "Solvents."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
     }
   ]
 }

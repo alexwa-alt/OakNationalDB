@@ -1,6 +1,6 @@
 {
   "unitKey": "8Carbon cycle and climate changeChemistry",
-  "generatedAt": "2026-12-27T15:30:33.624548+00:00",
+  "generatedAt": "2026-12-28T19:16:27.562526+00:00",
   "questions": [
     {
       "question": "A chemical analyst is modeling the molecular structure of a greenhouse gas. They represent the molecule with three spheres: a central black sphere bonded to two red spheres on either side. What chemical formula and composition does this model represent?",
@@ -1541,6 +1541,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 33
+    },
+    {
+      "question": "A scientist analyzes a gas released during the complete combustion of wood. She finds that each molecule consists of one carbon atom chemically bonded to two oxygen atoms. Which statement correctly identifies and describes this gas?",
+      "options": [
+        "It is an element represented by the symbol CO2.",
+        "It is a compound called carbon dioxide.",
+        "It is a mixture composed of separate carbon and oxygen gases.",
+        "It is a hydrocarbon created during combustion."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Air samples collected from a pristine environment are tested for atmospheric composition. If carbon dioxide accounts for roughly 0.04% of Earth's atmosphere, how does its concentration compare to the major components?",
+      "options": [
+        "It is the second most abundant gas after nitrogen.",
+        "It makes up a very small fraction of the atmosphere compared to nitrogen and oxygen.",
+        "It is present in equal amounts to atmospheric oxygen gas.",
+        "It makes up nearly half of all non-nitrogen gases."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "If human activity causes a sustained release of excess greenhouse gases into the atmosphere, what global outcome is predicted?",
+      "options": [
+        "Global temperatures decrease due to blocked solar radiation.",
+        "An increase in average global temperature occurs, known as global warming.",
+        "The atmospheric nitrogen content drops below 50%.",
+        "Oceans completely stop absorbing atmospheric carbon dioxide."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A geologist examines a dark rock that is primarily made of carbon with minor impurities and burns easily. Which statement correctly describes the formation of this coal?",
+      "options": [
+        "It formed from dead plankton trapped in ocean sediments.",
+        "It formed from deep sediments of organic matter derived from prehistoric plants.",
+        "It formed from rapidly cooled volcanic lava containing trapped minerals.",
+        "It formed from dissolved minerals in river water that crystallized on land."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Underground crude oil and natural gas reserves are extracted worldwide. What original organic material laid the foundation for these fossil fuels millions of years ago?",
+      "options": [
+        "Prehistoric trees and swamp plants",
+        "Dead plankton mixed into ocean sediments",
+        "Mineralized skeletal remains of land animals",
+        "Modern seaweeds growing near coastlines"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "When energy companies target underground formations for oil and natural gas, where are these fuels physically located within sedimentary rocks?",
+      "options": [
+        "Bound inside solid crystal structures of quartz",
+        "Trapped within the tiny pores of sedimentary rock",
+        "Formed as distinct liquid lakes directly on top of igneous rock",
+        "Encased inside whole petrified fossils"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Sediments accumulating at the bottom of a lake gradually transform into solid sedimentary rock over millions of years. Which pair of processes is required for this transition?",
+      "options": [
+        "Melting by lava followed by rapid cooling",
+        "Burial and compression combined with cementation by mineral salts from fluids",
+        "Bacterial breakdown followed by exposure to open air",
+        "Complete evaporation of water without any compression"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Geologists examine exposed rock cliff faces displaying horizontal sediment layers (strata). How do these strata assist geologists in understanding Earth's history?",
+      "options": [
+        "They prove that igneous rocks are older than sedimentary layers.",
+        "They allow creation of a relative timeline and provide clues about past depositional environments.",
+        "They show that past atmospheres consisted entirely of carbon dioxide.",
+        "They demonstrate that erosion stops once rock layers are formed."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A student examines samples of granite (igneous), basalt (igneous), slate (metamorphic), and shale (sedimentary). In which rock sample could the student find preserved fossils?",
+      "options": [
+        "Granite, because it cools slowly underground.",
+        "Basalt, because lava preserves hard structures.",
+        "Slate, because heat hardens delicate bones.",
+        "Shale, because fossils are found only in sedimentary rock."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Over millions of years, an animal bone buried deep within wet sediment turns into a rock-like fossil. Which process best describes how this mineralization occurs?",
+      "options": [
+        "The original bone burns away, leaving behind pure carbon.",
+        "Water very slowly dissolves the bone material and replaces it with minerals from the water.",
+        "Heat converts the bone directly into hydrocarbon gas.",
+        "Oxygen gas in the rock reacts with bone tissue to form carbon dioxide."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "Which set of percentages correctly describes the main gas composition of clean, dry air in Earth's atmosphere?",
+      "options": [
+        "50% Carbon dioxide, 40% Oxygen, 10% Nitrogen",
+        "78% Nitrogen, 21% Oxygen, with very small amounts of other gases and particles",
+        "78% Oxygen, 21% Nitrogen, with minor trace gases",
+        "99% Carbon dioxide, 1% Nitrogen and Oxygen combined"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "What is the primary benefit of natural greenhouse gases present in Earth's atmosphere?",
+      "options": [
+        "They block all solar radiation from entering the atmosphere.",
+        "They keep Earth's temperature warm enough to support human life.",
+        "They generate oxygen gas needed for respiration.",
+        "They permanently prevent all weathering of continental rocks."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "A gas produced in an experiment is bubbled through a clear solution of limewater. The solution turns milky as a white precipitate forms. Which gas produced this reaction?",
+      "options": [
+        "Oxygen",
+        "Carbon dioxide",
+        "Nitrogen",
+        "Hydrogen"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "A large boulder resting on a mountain slope slowly develops deep cracks and breaks apart over decades while remaining in place. This breakdown is an example of:",
+      "options": [
+        "Erosion, because rock material is actively transported across distances.",
+        "Weathering, because the rock breaks down in place on Earth's surface.",
+        "Cementation, because dissolved salts glue rock particles together.",
+        "Combustion, because trapped heat turns rock into gas."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "A fast-flowing river washes away loose sand and broken rock fragments from a riverbank. What process is responsible for carrying away this broken material?",
+      "options": [
+        "Weathering",
+        "Erosion",
+        "Photosynthesis",
+        "Compaction"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "Which activity directly transfers carbon into the atmosphere as carbon dioxide gas?",
+      "options": [
+        "Photosynthesis by marine phytoplankton",
+        "Combustion of carbon-containing fuels",
+        "Dissolving gas into cold ocean surface waters",
+        "Compaction of marine sediments into sedimentary rock"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "How does the process of cellular respiration carried out by living organisms impact atmospheric carbon dioxide levels?",
+      "options": [
+        "It removes carbon dioxide by converting it into stored sugar.",
+        "It increases the amount of carbon dioxide in the atmosphere.",
+        "It maintains an exact zero net change in atmospheric gas concentrations.",
+        "It converts carbon dioxide directly into underground mineral deposits."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "Which collection of organisms actively reduces atmospheric carbon dioxide by converting it through photosynthesis?",
+      "options": [
+        "Animals, fungi, and non-photosynthetic soil bacteria",
+        "Plants, phytoplankton, and some bacteria",
+        "Prehistoric plankton trapped inside deep rock strata",
+        "Decomposing fungi feeding on fallen forest trees"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "Besides uptake by living land plants, how is carbon dioxide removed directly from Earth's atmosphere by physical processes?",
+      "options": [
+        "It crystallizes directly into granite rocks.",
+        "It turns into liquid fuel in deep volcanic vents.",
+        "It dissolves directly into the oceans.",
+        "It freezes onto high mountain glaciers permanently."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "A field geologist discovers a rock layer with crushed, distorted fossil remnants caused by severe tectonic folding. What principle regarding fossils does this observation illustrate?",
+      "options": [
+        "Fossils cannot be altered once formed in sedimentary rock.",
+        "Geological activities can break or completely destroy fossils.",
+        "Tectonic pressure transforms fossils back into living tissue.",
+        "Geological stress only creates new fossils and never damages old ones."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
     }
   ]
 }
