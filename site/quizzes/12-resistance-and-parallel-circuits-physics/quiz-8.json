@@ -1,0 +1,226 @@
+{
+  "unitKey": "12Resistance and parallel circuitsPhysics",
+  "generatedAt": "2026-12-29T16:51:25.160816+00:00",
+  "questions": [
+    {
+      "question": "How does the brightness of two identical bulbs connected in parallel compare to two identical bulbs connected in series using the same battery?",
+      "options": [
+        "They are dimmer in parallel",
+        "They are brighter in parallel",
+        "They have identical brightness",
+        "They do not light up at all in parallel"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Compared to two bulbs connected in series, what happens to the total current supplied by the same battery when two bulbs are connected in parallel?",
+      "options": [
+        "The total current is smaller in parallel",
+        "The total current is zero in parallel",
+        "The total current is bigger in parallel",
+        "The total current stays exactly the same"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "What happens to the lifespan of a battery when it powers two bulbs connected in parallel compared to two bulbs in series?",
+      "options": [
+        "The battery will run out faster in parallel",
+        "The battery will run out slower in parallel",
+        "The battery will last for an infinite time",
+        "The battery lifespan remains completely unchanged"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Which instrument and unit are used to measure electrical current in a circuit?",
+      "options": [
+        "A voltmeter measuring in volts (V)",
+        "An ammeter measuring in amps (A)",
+        "An ohmmeter measuring in ohms (Ω)",
+        "A wattmeter measuring in watts (W)"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "What is electrical resistance?",
+      "options": [
+        "A measure of how much energy a battery holds",
+        "A measure of how fast electrons move through a vacuum",
+        "A measure of how difficult it is for a current to flow",
+        "A measure of the total number of loops in a circuit"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Which unit is used to measure electrical resistance?",
+      "options": [
+        "Amps (A)",
+        "Volts (V)",
+        "Watts (W)",
+        "Ohms (Ω)"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "In a scientific investigation, what do we call the variables that are deliberately kept constant?",
+      "options": [
+        "Independent variables",
+        "Dependent variables",
+        "Control variables",
+        "Continuous variables"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "How does increasing the length of a wire affect its electrical resistance?",
+      "options": [
+        "The longer the wire, the greater its resistance",
+        "The longer the wire, the smaller its resistance",
+        "The length of a wire does not affect its resistance",
+        "Increasing length causes resistance to drop to zero"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "What is electric current inside a metal wire?",
+      "options": [
+        "A flow of positive protons moving around nucleus spaces",
+        "A flow of electrons moving through spaces between metal ions",
+        "A movement of whole atoms from one end to another",
+        "A beam of light traveling along the outer surface"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "If the length of a uniform wire is doubled, what happens to its electrical resistance?",
+      "options": [
+        "It stays the same",
+        "It doubles",
+        "It halves",
+        "It quadruples"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "How can each loop in a parallel circuit be traced?",
+      "options": [
+        "From one end of the cell or battery to the other end",
+        "From one bulb to another without passing the battery",
+        "Only halfway through the circuit before stopping",
+        "In a continuous spiral that never returns to the battery"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "What is electrical power defined as?",
+      "options": [
+        "The total electrical charge stored inside a battery",
+        "The measure of the amount of energy used by or supplied to a device in one second",
+        "The total resistance overcome by current in one minute",
+        "The force pushing electrons through a component"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "What unit is used to measure power?",
+      "options": [
+        "Joules (J)",
+        "Volts (V)",
+        "Watts (W)",
+        "Ohms (Ω)"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "How is energy consumption in kilowatt-hours (kWh) calculated for an electrical device?",
+      "options": [
+        "Multiplying power in kilowatts by time in hours",
+        "Dividing power in watts by time in seconds",
+        "Multiplying voltage in volts by current in amps",
+        "Adding power in kilowatts to time in hours"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "How is energy usage calculated on electricity bills?",
+      "options": [
+        "In units equal to 1 watt-second",
+        "In units equal to 1 kilowatt-hour (kWh)",
+        "Based solely on maximum current in amps",
+        "Based on the peak voltage supplied to the house"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "In a parallel circuit, how does the current in individual branches relate to the total current through the battery?",
+      "options": [
+        "The branch currents subtract from one another",
+        "The branch currents are always equal to zero",
+        "The current through each branch adds up to the total current through the battery",
+        "The branch currents are multiplied together to give total current"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "How does the thickness of a wire affect its electrical resistance?",
+      "options": [
+        "The thicker the wire, the smaller its resistance",
+        "The thicker the wire, the greater its resistance",
+        "Thickness has no effect on resistance",
+        "Thicker wires always have infinite resistance"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "What happens to the electrical resistance of a wire if its cross-sectional area is doubled?",
+      "options": [
+        "Its resistance doubles",
+        "Its resistance halves",
+        "Its resistance stays unchanged",
+        "Its resistance increases four times"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "What unit is voltage (or potential difference) measured in?",
+      "options": [
+        "Amps (A)",
+        "Ohms (Ω)",
+        "Volts (V)",
+        "Watts (W)"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 38
+    },
+    {
+      "question": "How does the voltage across each branch of a parallel circuit compare to the battery's voltage?",
+      "options": [
+        "It is split equally among the branches",
+        "It is zero across every branch",
+        "It is double the battery voltage",
+        "It is the same as the voltage across the cell or battery"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 41
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "unitKey": "9WavesPhysics",
-  "generatedAt": "2026-12-28T19:16:57.652813+00:00",
+  "generatedAt": "2026-12-29T16:49:47.159934+00:00",
   "questions": [
     {
       "question": "When a sound wave reaches the human ear, which sequence of structures is set into vibration first, second, and third?",
@@ -1758,6 +1758,226 @@
         "The waves superpose, adding up to create a combined higher crest.",
         "The waves permanently cancel out and disappear entirely from the tank.",
         "The wave speed drops to zero and stays zero permanently."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "When a sound wave enters the human ear, which option correctly lists the path of mechanical vibrations before electrical signals are created?",
+      "options": [
+        "Eardrum -> tiny bones -> cochlea",
+        "Cochlea -> tiny bones -> eardrum",
+        "Eardrum -> nerve -> cochlea",
+        "Tiny bones -> eardrum -> cochlea"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A patient has damaged the specialised cells inside their cochlea. What specific step in the process of hearing is directly disrupted by this damage?",
+      "options": [
+        "The mechanical vibration of the eardrum and tiny ear bones",
+        "The conversion of mechanical vibrations into electrical signals sent to the brain",
+        "The reflection of sound waves back out of the outer ear canal",
+        "The interpretation of sound frequency by the brain's cerebral cortex"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Which of the following sound frequencies would human ears be most sensitive to?",
+      "options": [
+        "10 Hz",
+        "500 Hz",
+        "3000 Hz",
+        "25000 Hz"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A loudspeaker plays a continuous low note in a room. Which statement accurately describes the motion of a single air particle 1 metre in front of the speaker?",
+      "options": [
+        "It travels continuously away from the speaker towards the back of the room",
+        "It vibrates back and forth parallel to the direction the sound is travelling",
+        "It moves in a circle around its fixed resting position",
+        "It vibrates up and down at a 90-degree angle to the direction of sound travel"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Sound is classified as a longitudinal wave. What does this mean regarding its energy transfer and particle movement?",
+      "options": [
+        "Particles vibrate perpendicular to the direction of energy transfer",
+        "Energy moves in a circle while particles remain completely stationary",
+        "Particles vibrate parallel to the direction of energy transfer",
+        "Energy travels backwards while particles travel forwards"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Why does sound travel noticeably faster through a pool of water than through the air above it?",
+      "options": [
+        "Water particles are much lighter than air particles, allowing them to travel faster",
+        "Water particles are packed very close together, so vibrations are easily passed on",
+        "Water absorbs sound energy faster, pushing the wave forward with greater force",
+        "Air particles have stronger forces holding them together, which slows down wave propagation"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Comparing the speed of sound in liquid water and solid iron, sound travels faster in solid iron because:",
+      "options": [
+        "Iron particles have more space to move, allowing larger amplitude vibrations",
+        "The strong forces between particles in iron allow vibrations to travel even faster",
+        "Iron particles travel along with the sound wave, unlike liquid water particles",
+        "Iron is denser, which slows down the vibrations less than in liquids"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "A sound pulse travels 1020 metres through air in 3 seconds. What is the speed of sound in this environment?",
+      "options": [
+        "3060 m/s",
+        "340 m/s",
+        "1020 m/s",
+        "170 m/s"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A hiker stands 170 metres away from a tall cliff face and shouts. If the speed of sound in air is 340 m/s, how long after shouting will the hiker hear the echo?",
+      "options": [
+        "0.5 seconds",
+        "1.0 second",
+        "2.0 seconds",
+        "4.0 seconds"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A sound wave with a speed of 1500 m/s travels through water for 0.4 seconds. What distance does the sound wave travel in this time?",
+      "options": [
+        "3750 m",
+        "600 m",
+        "300 m",
+        "1500 m"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Two students design an experiment to measure the speed of sound in air. Why is measuring over a distance of 400 metres better than over 20 metres?",
+      "options": [
+        "Sound travels at a higher speed over longer distances",
+        "Timing errors represent a smaller proportion of the total measured time",
+        "Shorter distances cause sound waves to change from longitudinal to transverse waves",
+        "It eliminates the reflection of sound waves from nearby objects completely"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which of the following sound frequencies is classified as infrasound and cannot be heard by a healthy human ear?",
+      "options": [
+        "12 Hz",
+        "120 Hz",
+        "1200 Hz",
+        "12000 Hz"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "An ultrasound scanner emits sound waves to inspect a material. Which frequency could this scanner be using?",
+      "options": [
+        "5 Hz",
+        "500 Hz",
+        "15 000 Hz",
+        "25 000 Hz"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Why is ultrasound considered safe for medical imaging of human tissues compared to harmful radiation like X-rays?",
+      "options": [
+        "Ultrasound waves pass through the body without transferring any energy to tissues",
+        "Ultrasound waves cause objects to vibrate and transfer energy, but do not cause harm to the human body",
+        "Ultrasound waves convert into visible light inside the body, which is harmless",
+        "Ultrasound waves travel so fast that they leave the body before interacting with cell tissue"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "How does an ultrasound scanner construct an image of an unborn baby inside the womb?",
+      "options": [
+        "By measuring the heat produced as ultrasound is absorbed evenly by all body tissues",
+        "By detecting ultrasound waves that reflect back from boundaries between different tissues",
+        "By catching light waves emitted when ultrasound collides with body organs",
+        "By sending continuous ultrasound waves right through the body without any reflection"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Beyond imaging, which of the following is a non-medical or therapeutic application of ultrasound vibrations?",
+      "options": [
+        "Magnetising soft iron cores in electric motors",
+        "Cleaning delicate objects and helping to treat injuries in physiotherapy",
+        "Increasing the temperature of food rapidly in microwave ovens",
+        "Neutralising bacterial infections by heating body fluids to high temperatures"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A toy duck floats on the surface of a pond as ripples move across the water. How does the toy duck move as a ripple passes beneath it?",
+      "options": [
+        "It travels horizontally across the pond in the direction of the wave",
+        "It moves up and down (oscillates), not forward",
+        "It sinks to the bottom of the pond and stays there",
+        "It moves backwards against the direction of the wave travel"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "Water waves are classified as transverse waves. Which statement correctly describes the movement of water particles relative to wave movement?",
+      "options": [
+        "Water particles oscillate parallel to the direction of energy transfer",
+        "Water particles oscillate at a 90° angle to the direction of energy transfer",
+        "Water particles travel in the same direction as energy transfer at the same speed",
+        "Water particles remain entirely still while energy moves in a circular path"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "A water wave has a crest that rises 0.4 m above the calm rest position and a trough that dips 0.4 m below it. What is the amplitude of this wave?",
+      "options": [
+        "0.2 m",
+        "0.4 m",
+        "0.8 m",
+        "0.0 m"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "Two ocean waves meet each other head-on. At the exact moment their peaks overlap, the resulting water surface rises much higher than either individual peak. This phenomenon is an example of:",
+      "options": [
+        "Wave refraction",
+        "Wave superposition",
+        "Wave dispersion",
+        "Wave reflection"
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 23

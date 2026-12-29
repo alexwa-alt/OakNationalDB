@@ -1,6 +1,6 @@
 {
   "unitKey": "10Disease and drugsBiology",
-  "generatedAt": "2026-12-28T19:26:39.386102+00:00",
+  "generatedAt": "2026-12-29T16:50:31.263434+00:00",
   "questions": [
     {
       "question": "A patient experiencing an asthma attack finds it much harder to move air into and out of their lungs. Which of the following physical changes in the respiratory system directly explains this sudden difficulty?",
@@ -1541,6 +1541,226 @@
       ],
       "correctAnswerIndex": 2,
       "learningPointIndex": 13
+    },
+    {
+      "question": "A student experiences sudden chest tightness and a whistling sound when breathing out during exercise. What physical change is occurring in their airways during this asthma attack?",
+      "options": [
+        "The alveoli rupture and fill with liquid.",
+        "The bronchial tubes become narrower, restricting airflow.",
+        "The diaphragm stops moving completely.",
+        "The trachea expands to double its normal diameter."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Two students sitting together in class get sick. Student A has influenza caused by a virus, while Student B has diabetes. Why is Student A's condition classified as infectious, whereas Student B's is not?",
+      "options": [
+        "Student B's condition can spread through coughing, but Student A's requires physical contact.",
+        "Student A's condition can be passed to another person, whereas Student B's cannot.",
+        "Student A's condition is caused by a poor diet, whereas Student B's is caused by bacteria.",
+        "Both conditions are infectious, but influenza symptoms appear much slower."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Which of the following correctly pairs a pathogen type with an infectious disease process?",
+      "options": [
+        "Viruses and certain bacteria causing harm by invading the body as pathogens.",
+        "All single-celled organisms acting as non-infectious toxins in the blood.",
+        "Nutrients in food acting as biological pathogens during digestion.",
+        "White blood cells mutating to form infectious airborne particles."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "A patient is diagnosed with coronary heart disease. Their doctor explains that family members cannot catch this disease by standing near the patient. Why is this statement true?",
+      "options": [
+        "Heart disease is carried only through insect bites.",
+        "Non-infectious diseases are only transmitted through contaminated water.",
+        "Non-infectious diseases cannot be transmitted from one organism to another.",
+        "The pathogen causing heart disease dies immediately in open air."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which pair of habits directly elevates an individual's risk of developing lifestyle diseases affecting the circulatory system?",
+      "options": [
+        "Eating a high-sugar, high-fat diet and maintaining a low level of daily physical activity.",
+        "Drinking plenty of water and engaging in regular aerobic exercise.",
+        "Consuming balanced meals and getting adequate sleep each night.",
+        "Practicing hand hygiene and washing fresh vegetables before consumption."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "Recreational drugs are broadly grouped based on their effect on the central nervous system. How are depressants distinguished from stimulants?",
+      "options": [
+        "Depressants are always legal, while stimulants are always illegal.",
+        "Depressants slow down body functions and reaction times, whereas stimulants speed them up.",
+        "Depressants increase heart rate, while stimulants decrease heart rate.",
+        "Depressants are taken only as prescribed medicines, while stimulants are purely recreational."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "A driver consumes a substance that causes their reaction time to increase from 0.7 seconds to 1.5 seconds. What type of drug did they likely consume, and what is its effect on the brain?",
+      "options": [
+        "A stimulant, because it speeds up the processing of sensory information.",
+        "An antibiotic, because it clears bacteria from the nervous system.",
+        "A depressant, because it slows down brain function and response times.",
+        "A painkiller, because it completely blocks all involuntary reflexes."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Alcohol is a legally available recreational drug. Which statement accurately describes its classification and long-term health risks?",
+      "options": [
+        "It is a depressant that can cause long-term damage to the brain and liver.",
+        "It is a stimulant that damages the respiratory alveoli over time.",
+        "It is a non-addictive medicine that enhances long-term memory.",
+        "It is a solvent that exclusively damages the muscular system."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "After consuming a stimulant, a person notices they feel more alert. What effect does this substance have on their cognitive processing and reaction times?",
+      "options": [
+        "It induces drowsiness and significantly slows reaction times.",
+        "It has no effect on alertness or nervous system processing speeds.",
+        "It permanently prevents nerve impulses from reaching the brain.",
+        "It increases alertness and can lead to quicker reaction times."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A student drinks a large energy drink containing caffeine while studying. Which statement correctly identifies caffeine's legal status and drug classification?",
+      "options": [
+        "Caffeine is an illegal depressant that decreases heart rate.",
+        "Caffeine is a legal stimulant found in common foods and beverages.",
+        "Caffeine is a legal medicine used solely to treat bacterial infections.",
+        "Caffeine is an illegal solvent that impairs motor coordination."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Which of the following lists contains substances that are classified as illegal recreational stimulants?",
+      "options": [
+        "Caffeine and alcohol",
+        "Nicotine and paint thinner",
+        "Cocaine and ecstasy",
+        "Penicillin and paracetamol"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "Why do many people find it difficult to stop smoking tobacco products once they have started?",
+      "options": [
+        "Tobacco leaves contain nicotine, which is a highly addictive substance.",
+        "Tobacco smoke coats the stomach with insoluble sugar crystals.",
+        "Burning tobacco leaves produces carbon monoxide, which causes immediate physical dependence in muscles.",
+        "Tar in tobacco acts as a legal depressant that strengthens lung tissue."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "Long-term exposure to tobacco smoke damages the human body. Which group of conditions represents diseases whose risk is significantly increased by smoking?",
+      "options": [
+        "Type 1 diabetes, malaria, measles, and hemophilia.",
+        "Asthma, COPD, lung cancer, and heart disease.",
+        "Scurvy, rickets, chickenpox, and food poisoning.",
+        "Polio, cholera, anemia, and osteoarthritis."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "Solvent abuse involves inhaling fumes from household or industrial chemicals to achieve intoxication. Which of the following lists includes items that act as solvents in this context?",
+      "options": [
+        "Coffee, tea, and energy drinks.",
+        "Aspirin, ibuprofen, and antibiotics.",
+        "Paint thinner, glue, and nitrous oxide.",
+        "Tap water, fruit juice, and vegetable oil."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "Solvent abuse poses severe immediate and long-term hazards to human health. What is a critical risk associated with inhaling these volatile chemicals?",
+      "options": [
+        "It can cause long-term health problems and may result in sudden death.",
+        "It temporarily improves lung capacity without any negative side effects.",
+        "It acts as a beneficial medicine that repairs liver tissue.",
+        "It protects the body against future bacterial infections."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "Why must human cells continuously absorb oxygen from air and remove carbon dioxide into the atmosphere?",
+      "options": [
+        "Carbon dioxide is used to build proteins, while oxygen is a toxic byproduct of digestion.",
+        "Oxygen is required for cellular respiration to release energy, while carbon dioxide is a waste product that must be removed.",
+        "Oxygen cools down the blood, while carbon dioxide maintains body temperature.",
+        "Carbon dioxide provides structural support to cell walls, while oxygen digests food."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "During inhalation in a healthy human, how do muscles bring air into the lungs?",
+      "options": [
+        "The diaphragm contracts and moves downwards while intercostal muscles contract, expanding the chest cavity and lowering pressure.",
+        "The diaphragm relaxes and moves upwards while the ribs collapse inwards, squeezing air inside.",
+        "The lungs actively push air out by expanding their own muscular walls.",
+        "Stomach muscles contract to force oxygen into the bloodstream through the liver."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "Healthy human lungs are adapted to maximize gas exchange efficiency between air and blood. Which feature contributes directly to this efficiency?",
+      "options": [
+        "A thick, impenetrable layer of fat lining the inner surface of the trachea.",
+        "A small total surface area to keep gases concentrated in a single tube.",
+        "Rigid bone structures surrounding each individual air sac to prevent gas movement.",
+        "A huge surface area provided by millions of microscopic alveoli with thin walls and good blood supply."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "Vaping has been marketed as a modern alternative to traditional smoking. Which statement accurately reflects a key health concern regarding vaping?",
+      "options": [
+        "Vaping contains no active substances and is proven to completely restore damaged lung tissue.",
+        "Vaping delivers nicotine, which is detrimental to health, just like traditional smoking.",
+        "Vaping introduces caffeine into the circulatory system, leading to rapid tissue decay.",
+        "Vaping eliminates all chemical exposure, making it completely risk-free for non-smokers."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 36
+    },
+    {
+      "question": "Fifty years ago, e-cigarettes did not exist, and public understanding of vaping risks was non-existent. Today, recommendations around e-cigarettes continue to evolve as new studies are published. What fundamental scientific principle does this demonstrate?",
+      "options": [
+        "Scientific ideas and guidance are updated continuously as new evidence emerges.",
+        "Scientific knowledge is fixed and cannot change once a law is written.",
+        "Health advice is based purely on opinion rather than experimental evidence.",
+        "Old scientific theories are always completely incorrect compared to modern ones."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 38
     }
   ]
 }

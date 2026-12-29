@@ -1,6 +1,6 @@
 {
   "unitKey": "11Patterns in the periodic tableChemistry",
-  "generatedAt": "2026-11-20T17:04:06.745904+00:00",
+  "generatedAt": "2026-12-29T16:51:01.016040+00:00",
   "questions": [
     {
       "question": "Why is helium, a Group 0 element, used to fill balloons rather than hydrogen, despite being slightly heavier?",
@@ -1540,6 +1540,226 @@
         "Hard transition metal, high density, high reactivity."
       ],
       "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Why is helium gas commonly used inside balloons rather than reacting with oxygen in the air, based on its position in the periodic table?",
+      "options": [
+        "It is in Group 0 and has a high reactivity with air.",
+        "It is in Group 0, making it unreactive.",
+        "It is in Group 1 and forms an alkaline gas.",
+        "It is in Group 7 and forms a toxic vapour."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "An unidentified element is tested at room temperature (20 °C) and found to belong to Group 0. What state of matter must it be in?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "Aqueous solution"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Why do noble gases (Group 0 elements) show very low chemical reactivity?",
+      "options": [
+        "They have incomplete outer electron shells that readily attract other atoms.",
+        "They have complete outer electron shells, making them stable.",
+        "They lack electrons entirely in their atomic structure.",
+        "They easily lose their outer electrons to form positive ions."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Moving down Group 0 from helium to radon, how do atomic mass, density, and boiling point change?",
+      "options": [
+        "Atomic mass increases, but density and boiling point decrease.",
+        "Atomic mass, density, and boiling point all increase.",
+        "Atomic mass and density increase, but boiling point decreases.",
+        "Atomic mass decreases, while density and boiling point increase."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Which general statement correctly describes how chemical and physical properties change within any group of the periodic table?",
+      "options": [
+        "Properties change randomly without any recognizable pattern.",
+        "Properties remain completely identical from top to bottom.",
+        "Properties change gradually down the group.",
+        "Properties change only when moving horizontally across a period."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Lithium, sodium, and potassium are all Group 1 elements. Which trend in properties is observed as you move down Group 1?",
+      "options": [
+        "The metals become harder and less reactive.",
+        "The density increases above transition metals and reactivity decreases.",
+        "The metals are soft, have lower densities than most other metals, and become more reactive.",
+        "The metals become unreactive gases at room temperature."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "When sodium metal is added to water, it produces hydrogen gas and a solution. Why are Group 1 metals known as alkali metals?",
+      "options": [
+        "Because they form an acidic solution and oxygen gas.",
+        "Because they react with water to form an alkaline solution and hydrogen gas.",
+        "Because they react with water to form a neutral salt and carbon dioxide.",
+        "Because they form an insoluble metal halide in water."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "A student adds a piece of magnesium (a Group 2 metal) to dilute hydrochloric acid. What products are formed in this reaction?",
+      "options": [
+        "An alkaline solution and oxygen gas",
+        "A salt and hydrogen gas",
+        "A metal halide and water vapour",
+        "An acidic oxide and nitrogen gas"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Comparing sodium (Group 1, Period 3) and magnesium (Group 2, Period 3), which statement accurately describes their relative reactivity?",
+      "options": [
+        "Magnesium is more reactive than sodium because Group 2 elements are always more reactive.",
+        "Sodium is more reactive than magnesium because Group 2 metals are less reactive than Group 1 metals in the same period.",
+        "Sodium and magnesium have identical reactivity because they are in the same period.",
+        "Magnesium is completely unreactive, whereas sodium reacts as a non-metal."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which set of characteristics correctly describes the elements found in Group 7 of the periodic table?",
+      "options": [
+        "Soft metals that produce colorless, harmless gases.",
+        "Non-metals that have coloured vapours, most of which are toxic.",
+        "Unreactive gases with complete outer electron shells.",
+        "High-density metals that produce alkaline solutions in water."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Moving down Group 7 from fluorine at the top to iodine near the bottom, what trend is seen in their state of matter at room temperature?",
+      "options": [
+        "The state changes from solid to gas down the group.",
+        "The state remains gas for all elements down the group.",
+        "The state changes from gas to solid down the group.",
+        "The state changes from liquid to gas down the group."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A scientist compares the reactivity of fluorine, chlorine, bromine, and iodine. What pattern of reactivity is observed down Group 7?",
+      "options": [
+        "Reactivity increases down Group 7.",
+        "Reactivity decreases down Group 7.",
+        "Reactivity increases then decreases down Group 7.",
+        "Reactivity remains constant down Group 7."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "What compound type is produced when a halogen (Group 7) reacts directly with a Group 1 or Group 2 metal?",
+      "options": [
+        "Metal oxide",
+        "Metal halide",
+        "Metal hydroxide",
+        "Metal carbonate"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A student dissolves a sample of sodium chloride (a metal halide) in a beaker of pure water. What behavior will be observed?",
+      "options": [
+        "It floats on top without dissolving.",
+        "It is soluble in water and dissolves.",
+        "It reacts violently to produce toxic chlorine gas.",
+        "It immediately turns into an insoluble solid precipitate."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "How are vertical columns and horizontal rows defined in the layout of the periodic table?",
+      "options": [
+        "Columns are called periods, and rows are called groups.",
+        "Columns are called groups, and rows are called periods.",
+        "Columns are called metals, and rows are called non-metals.",
+        "Columns are called families, and rows are called blocks."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Which historical scientist is credited with developing the early periodic table?",
+      "options": [
+        "An English scientist called John Dalton",
+        "A Russian scientist called Dimitri Mendeleev",
+        "A French scientist called Antoine Lavoisier",
+        "A German scientist called Robert Bunsen"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How are all elements organized in the periodic table?",
+      "options": [
+        "In alphabetical order of their full chemical names.",
+        "Organised into groups and periods, according to their properties.",
+        "By the date of their historical discovery.",
+        "Randomly grouped based on their natural state of matter."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "If two unknown elements belong to the same vertical group in the periodic table, what can be predicted about them?",
+      "options": [
+        "They have identical atomic masses.",
+        "They have similar properties.",
+        "They react violently with each other.",
+        "One is a metal and the other is a non-metal."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "In addition to being organized into groups, how else can elements in the periodic table be broadly divided?",
+      "options": [
+        "Into solids and liquids only.",
+        "Into non-metals and metals, which include the transition metals.",
+        "Into toxic elements and non-toxic elements.",
+        "Into acidic elements and alkaline elements."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Potassium is located below sodium in Group 1. Based on periodic trends for Group 1 metals, how does potassium compare to sodium?",
+      "options": [
+        "Potassium is harder and less reactive than sodium.",
+        "Potassium is softer and more reactive than sodium.",
+        "Potassium is harder and more reactive than sodium.",
+        "Potassium is softer and less reactive than sodium."
+      ],
+      "correctAnswerIndex": 1,
       "learningPointIndex": 5
     }
   ]
