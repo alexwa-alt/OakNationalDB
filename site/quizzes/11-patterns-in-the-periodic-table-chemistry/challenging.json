@@ -1,6 +1,6 @@
 {
   "unitKey": "11Patterns in the periodic tableChemistry",
-  "generatedAt": "2026-12-29T16:51:01.016040+00:00",
+  "generatedAt": "2026-12-31T16:37:14.072247+00:00",
   "questions": [
     {
       "question": "Why is helium, a Group 0 element, used to fill balloons rather than hydrogen, despite being slightly heavier?",
@@ -1758,6 +1758,226 @@
         "Potassium is softer and more reactive than sodium.",
         "Potassium is harder and more reactive than sodium.",
         "Potassium is softer and less reactive than sodium."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "An unknown element is found to be completely unreactive under standard conditions and is placed in Group 0. What does this tell us about its classification?",
+      "options": [
+        "It is a noble gas located in Group 0.",
+        "It is an alkali metal located in Group 0.",
+        "It is a halogen located in Group 0.",
+        "It is a transition metal located in Group 0."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "A scientist compares samples of helium, neon, argon, and krypton at room temperature (20°C). What physical state will ALL of these Group 0 elements be in?",
+      "options": [
+        "Solid",
+        "Liquid",
+        "Gas",
+        "A mixture of liquids and gases"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "Why do elements in Group 0 show extremely low chemical reactivity?",
+      "options": [
+        "They have incomplete outer electron shells that attract neutrons.",
+        "They have complete outer electron shells, making them stable.",
+        "They lack electrons entirely in their atomic structure.",
+        "Their outer electron shells are constantly gaining additional electrons."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "Argon is below neon in Group 0, and krypton is below argon. Comparing argon to neon, what can be predicted about argon's physical properties?",
+      "options": [
+        "Argon has a lower atomic mass and a lower boiling point than neon.",
+        "Argon has a lower density and a lower boiling point than neon.",
+        "Argon has a higher atomic mass, higher density, and higher boiling point than neon.",
+        "Argon has a higher atomic mass but a lower density and boiling point than neon."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "If you observe a trend in melting points or density moving down a specific group in the periodic table, how do the properties generally change?",
+      "options": [
+        "They change randomly with no predictable pattern.",
+        "They change gradually down the group.",
+        "They stay identical for every single element in the group.",
+        "They change suddenly only at the very bottom of the group."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A student compares lithium, sodium, and potassium (Group 1 metals). Which statement accurately describes their physical and chemical characteristics as you go down the group?",
+      "options": [
+        "They become harder, denser than all other metals, and less reactive.",
+        "They are soft, have lower densities than most other metals, and become more reactive.",
+        "They are liquid at room temperature and become less reactive.",
+        "They are hard, dense, and do not react with water."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Why are Group 1 elements specifically referred to as alkali metals?",
+      "options": [
+        "They react with acids to form neutral gases.",
+        "They react with water to form an alkaline solution and hydrogen gas.",
+        "They dissolve in oil to form acid-base indicators.",
+        "They react with oxygen to produce acidic carbon dioxide gas."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "When a piece of magnesium (a Group 2 metal) is added to a test tube containing dilute hydrochloric acid, what products are formed?",
+      "options": [
+        "A metal oxide and water",
+        "A metal hydroxide and oxygen gas",
+        "A salt and hydrogen gas",
+        "An alkaline solution and carbon dioxide gas"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "Sodium is in Group 1, Magnesium is in Group 2 of Period 3, and Calcium is below Magnesium in Group 2. Which comparison of their chemical reactivity is correct?",
+      "options": [
+        "Magnesium is more reactive than Sodium, but less reactive than Calcium.",
+        "Magnesium is less reactive than Sodium in the same period, but Calcium below Magnesium is more reactive than Magnesium.",
+        "Group 2 metals are more reactive than Group 1 metals in the same period.",
+        "Reactivity decreases down Group 2, so Magnesium is more reactive than Calcium."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Which set of properties correctly describes the elements belonging to Group 7?",
+      "options": [
+        "Unreactive metals with colourless gases that are non-toxic.",
+        "Soft non-metals that form basic solutions in water.",
+        "Non-metals that have coloured vapours, most of which are toxic.",
+        "Highly conductive metals that produce colourless vapours."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Moving from fluorine at the top of Group 7 down to iodine lower in Group 7, how does the state of the elements change at room temperature?",
+      "options": [
+        "From solid at the top to gas at the bottom.",
+        "From gas at the top to solid down Group 7.",
+        "All elements down Group 7 remain liquids.",
+        "From liquid at the top to gas at the bottom."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "A chemist tests the chemical reactivity of chlorine, bromine, and iodine with potassium. What is the observed trend in reactivity as you go down Group 7?",
+      "options": [
+        "Reactivity increases down Group 7.",
+        "Reactivity decreases down Group 7.",
+        "Reactivity remains exactly the same down Group 7.",
+        "Reactivity increases then decreases unpredictably."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "What type of compound is produced when a halogen from Group 7 reacts with a metal from Group 1 or Group 2?",
+      "options": [
+        "Metal oxide",
+        "Metal hydroxide",
+        "Metal halide",
+        "Metal carbonate"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A student prepares a sample of potassium chloride, a metal halide formed from potassium and chlorine. What property will this metal halide show when mixed with water?",
+      "options": [
+        "It will be insoluble and form a thick precipitate.",
+        "It will react violently to produce hydrogen gas.",
+        "Metal halides are soluble in water.",
+        "It will float on top of water without dissolving or reacting."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "How are the structural divisions of the periodic table named?",
+      "options": [
+        "Each column is called a period, and each row is called a group.",
+        "Each column is called a group, and each row is called a period.",
+        "Both rows and columns are referred to as periods.",
+        "Both rows and columns are referred to as groups."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "Who was the Russian scientist responsible for developing the periodic table?",
+      "options": [
+        "Isaac Newton",
+        "Dimitri Mendeleev",
+        "Marie Curie",
+        "Ernest Rutherford"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "How are all known chemical elements organized in the periodic table?",
+      "options": [
+        "Alphabetically by their full English names.",
+        "Into groups and periods, according to their properties.",
+        "Strictly by their state of matter at 100°C.",
+        "In a single straight row in order of discovery date."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "What key characteristic is shared by elements located within the same group of the periodic table?",
+      "options": [
+        "They have identical atomic masses.",
+        "Elements in the same group have similar properties.",
+        "They exist in the exact same physical state at all temperatures.",
+        "They have the same total number of neutrons."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 17
+    },
+    {
+      "question": "In addition to grouping, how can elements in the periodic table be broadly categorized?",
+      "options": [
+        "Into non-metals and metals, which include the transition metals.",
+        "Exclusively into gases and liquids.",
+        "Into synthetic elements and natural fuels only.",
+        "Into acids, bases, and salts."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "Sodium and potassium are both soft Group 1 metals. Potassium is below sodium in the periodic table. Which statement about their reactivity is correct?",
+      "options": [
+        "Sodium is more reactive than potassium because reactivity decreases down Group 1.",
+        "Potassium is more reactive than sodium because Group 1 metals become more reactive down the group.",
+        "Potassium and sodium have identical reactivity because they belong to the same group.",
+        "Neither sodium nor potassium reacts with water because they are metals."
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 5

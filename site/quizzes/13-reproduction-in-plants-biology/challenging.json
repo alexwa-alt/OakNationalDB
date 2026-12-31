@@ -1,6 +1,6 @@
 {
   "unitKey": "13Reproduction in plantsBiology",
-  "generatedAt": "2026-11-22T16:29:12.029976+00:00",
+  "generatedAt": "2026-12-31T16:40:00.953119+00:00",
   "questions": [
     {
       "question": "In flowering plants, which of the following events marks the exact moment fertilisation occurs?",
@@ -1541,6 +1541,226 @@
       ],
       "correctAnswerIndex": 3,
       "learningPointIndex": 2
+    },
+    {
+      "question": "A student investigates how temperature affects cress seed germination. She sets up five dishes at different temperatures and records the number of seeds that germinated after 4 days. At 5°C, 2 seeds germinated; at 15°C, 18 seeds germinated; at 25°C, 24 seeds germinated; at 35°C, 10 seeds germinated; at 45°C, 0 seeds germinated. Which interpretation is best supported by these results?",
+      "options": [
+        "Germination increases continuously as temperature increases up to 45°C.",
+        "Germination is highest at 25°C, but decreases if the temperature becomes too low or too high.",
+        "Cress seeds only germinate when the temperature is below 20°C.",
+        "Temperature has no effect on germination rate as long as water is present."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "A group of students tested whether light is needed for cress seed germination. They placed dish A in a bright window and dish B in a dark cupboard. Both dishes were kept at 20°C with moist cotton wool. After 5 days, 95% of seeds germinated in dish A and 94% germinated in dish B. Which conclusion is most accurate?",
+      "options": [
+        "Cress seeds require bright light to germinate successfully.",
+        "Dark conditions completely prevent cress seeds from germinating.",
+        "Light is not a necessary condition for the germination of cress seeds.",
+        "Cress seeds germinate twice as fast in the dark as in the light."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "A student wants to write a step-by-step method to investigate how water volume affects cress seed germination on cotton wool. Which step is essential to include to make the method valid?",
+      "options": [
+        "Place different types of seeds in each dish so the results apply to all plants.",
+        "Keep the dishes at different temperatures to see if light interacts with water.",
+        "Add specified, measured volumes of water to identical dishes of cotton wool while keeping temperature and light constant.",
+        "Measure the final height of the plant leaves after three weeks of growth."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "When investigating how pH affects the germination of radish seeds, a student must decide on the independent variable and its values. Which choice represents a correctly chosen independent variable with appropriate values?",
+      "options": [
+        "Measuring the length of roots produced using pH 7 solution only.",
+        "Testing pH values of 3, 5, 7, 9, and 11 by altering the liquid added to identical seed dishes.",
+        "Keeping the pH at 7 while changing temperature to 10°C, 20°C, and 30°C.",
+        "Counting the total number of germinated seeds every 12 hours for 5 days."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "An investigation is carried out to find out if salt concentration in soil affects how quickly mustard seeds germinate. Which measurement would be the most suitable dependent variable?",
+      "options": [
+        "The exact concentration of salt added to each soil sample.",
+        "The room temperature maintained in the laboratory throughout the week.",
+        "The time taken (in days or hours) for the seed coat to split and the first shoot to emerge.",
+        "The amount of light given to each dish every day."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "In an experiment investigating the effect of seed spacing on germination success, a student sets up three petri dishes with 5, 15, and 30 seeds. Which group of variables must all be kept constant to ensure a valid conclusion?",
+      "options": [
+        "Volume of water added, type of seed, temperature, and light exposure.",
+        "Number of seeds per dish, temperature, dish diameter, and water volume.",
+        "Type of seed, number of germinated seeds, time of day, and temperature.",
+        "Water volume, salt concentration, seed spacing, and room brightness."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Which statement correctly describes the male and female organs and gametes in a flowering plant?",
+      "options": [
+        "The carpel is the female organ producing pollen grains, which are the female gametes.",
+        "The stamen is the male organ producing pollen grains, which carry the male gametes.",
+        "The stamen is the female organ containing ova, while the carpel produces pollen.",
+        "The ovary is the male organ, while the anther produces the female gametes."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "A scientist examines a newly formed seed under a microscope. Which set of structures should she expect to find inside the seed, and where was the seed formed?",
+      "options": [
+        "Embryo, starch food store, and tough outer coat; formed inside the flower's ovary.",
+        "Pollen tube, chloroplasts, and petal fragments; formed inside the anther.",
+        "Chlorophyll, root hair cells, and embryo; formed inside the stigma.",
+        "Embryo, leaf veins, and fruit wall; formed inside the filament."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "A botanical definition states that a fruit is the mature and ripened ovary of a seed-producing plant. Based on this definition, which of the following is biologically classified as a fruit?",
+      "options": [
+        "A potato tuber because it grows underground.",
+        "A cucumber because it contains seeds inside a mature enlarged ovary.",
+        "A carrot because it stores food reserves for the plant.",
+        "A celery stalk because it transports water through xylem vessels."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Dandelion seeds have a lightweight, parachute-like structure of fine hairs, while coconut seeds have a fibrous, air-filled outer husk. How do these structural adaptations relate to their dispersal mechanisms?",
+      "options": [
+        "Dandelion seeds are adapted for water dispersal; coconut seeds are adapted for animal coat attachment.",
+        "Dandelion seeds are adapted for wind dispersal; coconut seeds are adapted for floating on water.",
+        "Both dandelion and coconut seeds are adapted exclusively for ingestion and dispersal by birds.",
+        "Dandelion seeds are adapted for animal ingestion; coconut seeds are adapted for explosive self-launching."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "A farmer notices a decline in apple crop yield in an orchard. Scientists suggest that the decline is caused by a shortage of pollinators. Which insect group is the largest contributor to flower pollination in such crops?",
+      "options": [
+        "Butterflies",
+        "Flies",
+        "Bees",
+        "Beetles"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Why is international action to protect pollinating insects from habitat loss, climate change, and excessive pesticide use vital for maintaining global food security?",
+      "options": [
+        "Insect pollinators directly convert carbon dioxide into edible plant starch.",
+        "Many essential human food crops rely on insect pollination to produce fruit, seeds, and nuts.",
+        "Insects kill all plant diseases that would otherwise destroy cereal crops like wheat and rice.",
+        "Insect pollinators produce soil nutrients required for crops to grow without fertilizer."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "During plant reproduction, which event accurately defines pollination?",
+      "options": [
+        "The fusion of the nucleus of a pollen grain with the nucleus of an egg cell inside the ovule.",
+        "The movement of water and nutrients from roots to the developing petals.",
+        "The transfer of pollen grains from the male anther to the female stigma.",
+        "The release of ripe seeds from a fruit into the surrounding soil."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "A species of plant is growing in an environment where conditions are changing rapidly. How does cross-pollination offer an advantage over self-pollination in this context?",
+      "options": [
+        "Cross-pollination creates genetically identical offspring that are guaranteed to match the parent plant.",
+        "Cross-pollination requires less energy because pollen does not need to travel between flowers.",
+        "Cross-pollination increases genetic variation among offspring, improving the species' chances of adapting.",
+        "Cross-pollination ensures that every flower produces seeds without needing any external pollinators."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "Which statement correctly distinguishes fertilisation from pollination in flowering plants?",
+      "options": [
+        "Pollination is the fusion of gamete nuclei, whereas fertilisation is the movement of pollen onto the stigma.",
+        "Fertilisation is the fusion of male and female gamete nuclei, occurring after pollen lands on the stigma.",
+        "Pollination and fertilisation both refer to the exact same process of seed germination.",
+        "Fertilisation occurs outside the flower when wind blows pollen grains through the air."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "Following successful fertilisation in a flower, what is the immediate single cell formed, and what does it grow into?",
+      "options": [
+        "An ovule formed, which grows directly into a mature fruit.",
+        "A spore formed, which grows into a pollen grain.",
+        "A zygote formed, which grows by cell division into an embryo within the seed.",
+        "An endosperm formed, which grows into a tap root."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "A student measures seed germination percentages at fixed temperatures (10°C, 15°C, 20°C, 25°C, 30°C). Another student compares germination percentages across different seed species (cress, radish, mustard, pea) at 20°C. Which graph types should be used to display these two data sets correctly?",
+      "options": [
+        "Bar chart for temperature (continuous IV); line graph for species (categoric IV).",
+        "Line graph for temperature (continuous IV); bar chart for species (categoric IV).",
+        "Line graphs for both data sets because percentage germination is continuous.",
+        "Bar charts for both data sets because temperature values are separate test conditions."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "A student plots a line graph showing paper seed drop time (dependent variable) against wing width (independent variable). After plotting points, he draws a line of best fit that slopes upward from left to right. What does this line of best fit indicate?",
+      "options": [
+        "Wing width has no effect on the drop time of the model seed.",
+        "As wing width increases, the drop time of the model seed increases.",
+        "As wing width increases, the drop time of the model seed decreases.",
+        "The experiment contained no anomalous results."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 32
+    },
+    {
+      "question": "Students build paper model seeds with different wing lengths to investigate seed dispersal by wind. They release each model seed from a height of 2 metres in front of a fan. In this experiment, what is the dependent variable?",
+      "options": [
+        "The length of the wings on the model seed in millimetres.",
+        "The speed setting of the electric fan.",
+        "The horizontal distance travelled by the seed before landing.",
+        "The release height of 2 metres above the ground."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "A student tests a paper seed model three times at a wing length of 5 cm. The measured dispersal distances are 145 cm, 148 cm, and 82 cm. How should the student process these results to get a valid mean?",
+      "options": [
+        "Add all three numbers together and divide by three to get 125 cm.",
+        "Identify 82 cm as an anomaly, discard it, and calculate the mean of 145 cm and 148 cm (146.5 cm).",
+        "Replace 82 cm with zero because it is smaller than 100 cm, then divide by three.",
+        "Keep 82 cm and select 148 cm as the final reported value because it is the highest result."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 37
     }
   ]
 }

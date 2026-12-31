@@ -1,6 +1,6 @@
 {
   "unitKey": "12Resistance and parallel circuitsPhysics",
-  "generatedAt": "2026-11-21T16:17:05.391809+00:00",
+  "generatedAt": "2026-12-31T16:38:34.171457+00:00",
   "questions": [
     {
       "question": "Two identical bulbs are first connected in series to a 6V battery, and then reconnected in parallel to the same 6V battery. Why do the bulbs shine brighter in the parallel configuration?",
@@ -1541,6 +1541,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 28
+    },
+    {
+      "question": "A student compares two identical bulbs connected in series to a cell with two identical bulbs connected in parallel to an identical cell. Why do the bulbs in parallel shine brighter?",
+      "options": [
+        "Each bulb in parallel receives the full potential difference of the cell, allowing more current and higher brightness.",
+        "Bulbs in series consume more total voltage from the cell, reducing light emission.",
+        "Bulbs in parallel share the current equally so that each bulb receives double the battery voltage.",
+        "The total resistance of the series circuit is lower, causing the bulbs to glow dimmer."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "An engineer tests two identical 1.5 V circuits. Circuit A has two identical lamps in series, while Circuit B has two identical lamps in parallel across the same battery. How does the total current leaving the battery compare between the two circuits?",
+      "options": [
+        "Circuit A draws more current because electrons have only one path to take.",
+        "Circuit B draws more current because the total circuit resistance is lower.",
+        "Both circuits draw identical current because the battery voltage is the same.",
+        "Circuit B draws less current because the battery splits its current between two branches."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 1
+    },
+    {
+      "question": "How does the rate of energy transfer from a battery in a parallel circuit with two identical lamps compare to a series circuit with two identical lamps powered by the same battery?",
+      "options": [
+        "Energy is transferred at the same rate because the battery contains a fixed total amount of energy.",
+        "Energy is transferred more slowly in parallel because the energy is split across two branches.",
+        "Energy is transferred more quickly in parallel because the total current drawn from the battery is larger.",
+        "Energy is transferred more quickly in series because electrons move through both lamps in a single path."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "A flashlight design uses two identical bulbs. If the designer changes the circuit from a series arrangement to a parallel arrangement using the same battery, what will happen to the battery life?",
+      "options": [
+        "The battery will last longer in parallel because current is divided between the bulbs.",
+        "The battery life remains identical because the battery capacity does not change.",
+        "The battery will run out faster in parallel because higher total current is drawn per second.",
+        "The battery will run out faster in series because both bulbs require maximum voltage."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "Which statement best defines electrical resistance in a metallic conductor?",
+      "options": [
+        "It is the speed at which electrons travel through a wire per second.",
+        "It is a measure of how difficult it is for electric current to flow through a component.",
+        "It is the total amount of electrical energy stored inside a component.",
+        "It is the force that pushes electric charges around a complete loop."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "An investigation is carried out to test how wire length affects electrical resistance. Why must the wire material and thickness be kept constant throughout the experiment?",
+      "options": [
+        "To ensure that only the independent variable changes so no other factors affect the results.",
+        "To change multiple variables simultaneously and obtain a broader range of data.",
+        "To ensure the independent variable remains controlled while length is measured as the dependent variable.",
+        "To make sure the resistance remains constant throughout all measurements."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "At a microscopic level, what occurs inside a copper wire when an electric current flows through it?",
+      "options": [
+        "Positive metal ions move freely between fixed electrons along the length of the wire.",
+        "Electrons move through the spaces between fixed metal ions (atoms) in the wire.",
+        "Atoms and electrons flow together down the wire from positive to negative terminals.",
+        "Protons jump between adjacent metal atoms to transfer electrical charge."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A piece of constantan wire of length 20 cm has a measured resistance of 4 Ω. What will be the resistance if the wire is extended to a length of 40 cm while keeping its thickness and material identical?",
+      "options": [
+        "2 Ω",
+        "4 Ω",
+        "8 Ω",
+        "16 Ω"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Why does doubling the length of a uniform metal wire double its electrical resistance?",
+      "options": [
+        "It doubles the speed of the electrons moving through the wire.",
+        "It doubles the cross-sectional area, giving electrons fewer paths to pass through.",
+        "It doubles the number of metal ions ('atoms') in the path of the flowing electrons.",
+        "It halves the voltage applied across the ends of the wire."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "A student plots a graph of resistance (y-axis) against length (x-axis) for a uniform thin nichrome wire. What graph shape should be expected?",
+      "options": [
+        "A straight line passing through the origin, showing resistance is proportional to length.",
+        "A curve that flattens out as length increases, showing resistance reaches a maximum limit.",
+        "A horizontal line, showing resistance is independent of wire length.",
+        "A straight line with a negative slope, showing resistance decreases as length increases."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "A circuit consists of a 6 V battery connected to two parallel branches, each containing one bulb. How can each branch be described in terms of circuit theory?",
+      "options": [
+        "Each branch acts as a series circuit connected to the full 6 V battery voltage.",
+        "Each branch acts as a series circuit receiving half of the total battery voltage.",
+        "The two branches combined form a single series circuit with halved resistance.",
+        "Each branch is completely independent of the battery's potential difference."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "An electric heater has a power rating of 1500 W. What does this power rating specifically measure?",
+      "options": [
+        "The total energy used by the heater over its entire lifespan.",
+        "The amount of electrical energy transferred by the device in one second.",
+        "The voltage required to push current through the heater's heating element.",
+        "The total electrical charge passing through the heater per hour."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "A 2 kW electric oven operates for 3 hours. How much electrical energy does it consume?",
+      "options": [
+        "0.67 kWh",
+        "5 kWh",
+        "6 kWh",
+        "6000 kWh"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Where must an ammeter be placed to measure the total current supplied by a battery in a parallel circuit?",
+      "options": [
+        "Inside one of the parallel branches next to a bulb.",
+        "In series directly next to one end of the battery before the circuit splits.",
+        "Connected in parallel across both terminals of the battery simultaneously.",
+        "Between the junction points of two parallel branches."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "A student wants to measure only the current passing through branch B in a parallel circuit. How should the ammeter be connected?",
+      "options": [
+        "Connected in main line right next to the battery.",
+        "Placed within branch B between its junction connections to the rest of the circuit.",
+        "Connected in parallel across the lamp in branch B.",
+        "Placed in branch A to measure the residual current left for branch B."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "In a parallel circuit with three branches, the current readings in the individual branches are 0.2 A, 0.5 A, and 0.3 A. What is the total current flowing through the main battery?",
+      "options": [
+        "0.33 A",
+        "0.5 A",
+        "1.0 A",
+        "3.0 A"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "Two wires are made of the same metal and have the same length, but Wire X has a larger cross-sectional area than Wire Y. How do their resistances compare?",
+      "options": [
+        "Wire X has a lower resistance than Wire Y.",
+        "Wire X has a higher resistance than Wire Y.",
+        "Both wires have identical resistance because length and material are the same.",
+        "Wire X has zero resistance because area eliminates friction."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 33
+    },
+    {
+      "question": "A copper cable with a cross-sectional area of 1 mm² has a resistance of 12 Ω. What will be the resistance of a copper cable of the same length with a cross-sectional area of 2 mm²?",
+      "options": [
+        "3 Ω",
+        "6 Ω",
+        "12 Ω",
+        "24 Ω"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "What does the voltage across a battery represent in an electrical circuit?",
+      "options": [
+        "The total number of electrons available inside the chemical cell.",
+        "The speed at which electrons travel through the connecting wires.",
+        "The strength with which the battery can push current around the circuit.",
+        "The resistance opposed by the battery to the movement of charge."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 39
+    },
+    {
+      "question": "A 9 V battery is connected in parallel to three identical resistors on separate branches. What is the voltage across each individual branch?",
+      "options": [
+        "3 V",
+        "4.5 V",
+        "9 V",
+        "27 V"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 41
     }
   ]
 }
