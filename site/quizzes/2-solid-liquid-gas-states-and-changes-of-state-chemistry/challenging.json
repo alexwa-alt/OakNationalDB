@@ -1,6 +1,6 @@
 {
   "unitKey": "2Solid, liquid, gas states and changes of stateChemistry",
-  "generatedAt": "2026-11-25T18:43:52.286177+00:00",
+  "generatedAt": "2027-01-01T16:50:31.821547+00:00",
   "questions": [
     {
       "question": "If pure water is heated until it boils at 100°C, at what temperature will the resulting steam begin to condense back into liquid water if it is cooled under the same atmospheric pressure?",
@@ -1320,6 +1320,226 @@
         "It changes shape, does not flow, and can be compressed easily."
       ],
       "correctAnswerIndex": 0,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "Pure water boils at 100°C. At what temperature does water vapour condense back into liquid water under the same conditions?",
+      "options": [
+        "At 100°C, because the condensing point and boiling point are the same temperature.",
+        "At 0°C, because condensation requires freezing conditions.",
+        "At 50°C, because condensation occurs halfway between freezing and boiling.",
+        "At 105°C, because condensation only occurs above boiling point."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "What happens to the volume of a liquid substance when it is boiled to become a gas?",
+      "options": [
+        "The substance increases in volume.",
+        "The substance decreases in volume.",
+        "The volume remains identical.",
+        "The volume drops to zero."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "What happens to the arrangement of particles when liquid water is boiled to form steam compared to when steam condenses into liquid water?",
+      "options": [
+        "Particles move further apart when boiled and move closer together when condensed.",
+        "Particles move closer together when boiled and move further apart when condensed.",
+        "Particles expand in size when boiled and shrink when condensed.",
+        "Particles stop moving when boiled and move rapidly when condensed."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "After using a Bunsen burner for an experiment, a student needs to move it safely. Which part of the Bunsen burner remains safe to touch because it does not get hot?",
+      "options": [
+        "The top of the chimney",
+        "The heavy base",
+        "The collar surrounding the air hole",
+        "The metal barrel just below the flame"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "A student notices that a Bunsen burner flame is orange and leaving black soot on a beaker. What action should they take to get a hotter, cleaner flame?",
+      "options": [
+        "Close the air hole completely.",
+        "Open the air hole to change the flame to a blue flame.",
+        "Turn down the gas tap until the flame turns yellow.",
+        "Move the beaker higher above the chimney without adjusting the burner."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "When lighting a Bunsen burner in a classroom where several burners are already lit, how should a wooden splint be lit?",
+      "options": [
+        "From a match struck directly over the open gas valve.",
+        "From the nearest Bunsen burner that is already lit.",
+        "By rubbing two splints together near the chimney.",
+        "From the furthest Bunsen burner in the room to test splint duration."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "What is the correct and safe way to carry a lit wooden splint across the laboratory to light a Bunsen burner?",
+      "options": [
+        "Held vertically upwards with no shielding so it stays visible.",
+        "Angled slightly downwards and shielded by the other hand.",
+        "Held horizontally at arm's length while walking quickly.",
+        "Pointed directly downwards with the flame touching your sleeve."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Comparing the same substance in its solid, liquid, and gas states, how do the energy levels of the states rank?",
+      "options": [
+        "Gas state has the least energy, solid state has the most energy.",
+        "Solid state has the least energy, gas state has the most energy.",
+        "Liquid state has the least energy, solid state has the most energy.",
+        "All three states have identical amounts of energy."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A puddle of water on a pavement disappears on a cool afternoon when the air temperature is only 15°C. Which statement best explains this observation?",
+      "options": [
+        "Water can only turn into a gas when it reaches 100°C.",
+        "A substance in its liquid state can evaporate at temperatures below its boiling point.",
+        "The liquid water turned directly into ice particles that blew away.",
+        "The pavement soaked up all the water without any gas forming."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 12
+    },
+    {
+      "question": "Two wet cloths of identical size and moisture are left to dry—one in a warm room at 30°C and another in a cold room at 10°C. What will happen and why?",
+      "options": [
+        "The cloth in the warm room dries faster because hotter water evaporates more quickly.",
+        "The cloth in the cold room dries faster because cold air absorbs water quicker.",
+        "Both cloths dry at exactly the same rate because evaporation is independent of temperature.",
+        "Neither cloth dries unless heated to 100°C."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Pure substance X has a freezing point of 45°C. What is the melting point of pure substance X?",
+      "options": [
+        "0°C",
+        "45°C",
+        "90°C",
+        "100°C"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 19
+    },
+    {
+      "question": "Which description best represents the behavior and energy of particles in a liquid state?",
+      "options": [
+        "Particles are fixed in a rigid lattice and only vibrate in place.",
+        "Particles are completely free of all attractive forces and move at high speeds far apart.",
+        "Particles are held together but have enough energy to break free to move around.",
+        "Particles have zero energy and remain completely motionless."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Substance A melts at 800°C, while Substance B melts at 50°C. What can be inferred about the forces of attraction between their particles?",
+      "options": [
+        "Substance B has stronger forces of attraction between its particles than Substance A.",
+        "Substance A has stronger forces of attraction between its particles than Substance B.",
+        "Both substances have identical forces of attraction between their particles.",
+        "Neither substance has any forces of attraction between its particles."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "A thermometer left on a desk in a standard laboratory reads the surrounding air temperature. What reading would you expect?",
+      "options": [
+        "About 0°C",
+        "About 20°C",
+        "About 37°C",
+        "About 100°C"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "When handling a glass laboratory thermometer, why must extra care be taken with the bulb at the bottom?",
+      "options": [
+        "The bulb contains high-voltage electrical wires.",
+        "The bulb is made of very thin glass and is delicate.",
+        "The bulb is made of solid steel that can scratch glass beakers.",
+        "The bulb dissolves instantly when submerged in cold water."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "A technician needs a substance that can be compressed into a smaller volume and will fill the whole of any container it is placed in. Which state of matter must they use?",
+      "options": [
+        "Solid state",
+        "Liquid state",
+        "Gas state",
+        "Both solid and liquid states"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "Why can gas particles spread out completely to fill any sealed container, unlike solid or liquid particles?",
+      "options": [
+        "Gas particles are attached to each other by unbreakable bonds.",
+        "Gas particles have enough energy to be free of the attractive forces between them.",
+        "Gas particles are extremely heavy and fall to the bottom of the container.",
+        "Gas particles lose all their energy and stop moving."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "What is located in the space between individual particles in a sample of pure nitrogen gas?",
+      "options": [
+        "Air molecules",
+        "Microscopic liquid droplets",
+        "Heat energy fluid",
+        "Nothing at all"
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "A solid metal block is moved from a small square tray into a large round bowl. How do its shape, ability to flow, and volume (compressibility) behave?",
+      "options": [
+        "It changes shape to fit the bowl, flows easily, and can be compressed.",
+        "It keeps a fixed shape, does not flow, and cannot be compressed.",
+        "It expands to fill the bowl, flows, but cannot be compressed.",
+        "It loses its shape, cannot flow, but compresses into a smaller volume."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "Why can liquid cooking oil be poured into a jug, but cannot be squeezed into a significantly smaller volume inside a sealed syringe?",
+      "options": [
+        "In the liquid state, a substance has a fixed shape and can be compressed.",
+        "In the liquid state, a substance can flow, fills the shape of its container, and cannot be compressed.",
+        "In the liquid state, a substance cannot flow and fills the entire volume of any container.",
+        "In the liquid state, a substance expands continuously to fill all available empty space."
+      ],
+      "correctAnswerIndex": 1,
       "learningPointIndex": 31
     }
   ]

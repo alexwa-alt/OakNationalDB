@@ -1,0 +1,226 @@
+{
+  "unitKey": "5SolutionsChemistry",
+  "generatedAt": "2027-01-01T16:56:46.386829+00:00",
+  "questions": [
+    {
+      "question": "What is the term for the random motion of tiny particles suspended in a medium?",
+      "options": [
+        "Brownian motion",
+        "Fractional distillation",
+        "Gravitational pull",
+        "Evaporation"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "What happens to the movement of particles in a solution when the temperature increases?",
+      "options": [
+        "They stop moving completely",
+        "They move more quickly",
+        "They move more slowly",
+        "They clump together and sink"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Why is a suspension different from a true solution?",
+      "options": [
+        "Solid particles are invisible and never settle",
+        "Solid particles can be seen and will eventually settle over time",
+        "Suspensions cannot contain liquids",
+        "Suspensions are formed by chemical reactions only"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "What must be overcome between solute particles in order for a solid to dissolve in a solvent?",
+      "options": [
+        "Gravitational forces",
+        "Magnetic forces",
+        "Forces of attraction between particles",
+        "Nuclear forces"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "When 50 cm³ of ethanol is mixed with 50 cm³ of water, the final volume is slightly less than 100 cm³. Why?",
+      "options": [
+        "Some particles are destroyed during mixing",
+        "Particles of one liquid fit into the spaces between particles of the other",
+        "Liquid particles shrink when exposed to air",
+        "Water evaporates instantly upon contact with alcohol"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "Which statement correctly compares dissolving and melting?",
+      "options": [
+        "Melting requires a solvent, whereas dissolving requires high heat",
+        "Dissolving is a chemical change, while melting is a physical change",
+        "Both are physical processes, but dissolving involves a solvent while melting involves heat changing state",
+        "Dissolving and melting are identical processes with different names"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "How is a solution formed?",
+      "options": [
+        "When an insoluble solid reacts with an acid",
+        "When a soluble solid dissolves in an appropriate solvent",
+        "When two gases freeze together",
+        "When a liquid boils completely away"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "If 10 g of salt is dissolved completely in 100 g of water, what is the final mass of the solution?",
+      "options": [
+        "90 g",
+        "100 g",
+        "110 g",
+        "120 g"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which piece of equipment and unit are typically used to measure liquid volume in a chemistry lab?",
+      "options": [
+        "Top-pan balance in grams (g)",
+        "Measuring cylinder in cubic centimetres (cm³)",
+        "Thermometer in degrees Celsius (°C)",
+        "Ruler in millimetres (mm)"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "In chemistry, what defines a pure material?",
+      "options": [
+        "It is made of two or more substances that can be easily separated",
+        "It is made of only one type of substance",
+        "It is always a clear liquid",
+        "It cannot react with any other chemicals"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "How does a pure substance behave when it melts or boils?",
+      "options": [
+        "It melts or boils over a wide range of temperatures",
+        "It has a fixed melting point and boiling point",
+        "Its melting point changes every time it is tested",
+        "It boils at a lower temperature than it melts"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "What effect do impurities have on the melting and boiling points of a material?",
+      "options": [
+        "Impurities change the melting point and boiling point",
+        "Impurities have no effect on melting or boiling points",
+        "Impurities prevent a substance from boiling",
+        "Impurities turn liquids into solids at room temperature"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 24
+    },
+    {
+      "question": "Which of the following best describes a mixture?",
+      "options": [
+        "A single element bound together by chemical bonds",
+        "Two or more types of substances which can be easily separated",
+        "A substance with a single, sharp melting point",
+        "A compound that requires high energy to split apart"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "Unlike pure substances, how do mixtures behave during melting or boiling?",
+      "options": [
+        "They melt instantly at one precise temperature",
+        "They melt or boil over a range of temperatures",
+        "They never melt, even at high heat",
+        "Their temperature stays constant while boiling"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "What happens when you keep adding solute to a fixed volume of solvent at a given temperature?",
+      "options": [
+        "Unlimited solute will keep dissolving forever",
+        "The solvent turns into a gas instantly",
+        "There is a limit to how much solute can dissolve",
+        "The solute dissolves faster the more you add"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "What can happen to a dissolved solute when a hot solution is allowed to cool?",
+      "options": [
+        "The solute may become insoluble and form crystals",
+        "The solute turns into gas particles",
+        "The total mass of the container decreases",
+        "The solvent freezes into a solid instantly"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "Which set of factors can affect the solubility of a substance?",
+      "options": [
+        "Solute piece size, choice of solvent, and solvent temperature",
+        "Colour of the beaker, room humidity, and light intensity",
+        "Mass of the balance, height of the bench, and container shape",
+        "Atmospheric pressure, time of day, and bench material"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 35
+    },
+    {
+      "question": "In a scientific investigation, what is the independent variable?",
+      "options": [
+        "The variable that is kept constant to make the test fair",
+        "The variable that is measured as the result",
+        "The variable that is changed by the investigator",
+        "The piece of equipment used to collect data"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 38
+    },
+    {
+      "question": "In an experiment testing how temperature affects dissolving time, what is the dependent variable?",
+      "options": [
+        "The temperature of the water",
+        "The type of salt used",
+        "The time taken for the salt to dissolve",
+        "The volume of the beaker"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 39
+    },
+    {
+      "question": "What are variables that are kept the same each time during an experiment called?",
+      "options": [
+        "Independent variables",
+        "Control variables",
+        "Dependent variables",
+        "Random variables"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 40
+    }
+  ]
+}

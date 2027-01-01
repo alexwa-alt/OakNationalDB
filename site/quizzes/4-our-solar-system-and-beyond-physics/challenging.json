@@ -1,6 +1,6 @@
 {
   "unitKey": "4Our solar system and beyondPhysics",
-  "generatedAt": "2026-11-27T18:22:32.764789+00:00",
+  "generatedAt": "2027-01-01T16:54:36.778764+00:00",
   "questions": [
     {
       "question": "In ancient times, people observed the Sun rising and setting, and stars shifting across the night sky. Based on these immediate, unfiltered sensory observations, which of the following models of the universe did they construct?",
@@ -880,6 +880,226 @@
         "The Moon moving closer to and further from the Sun in a daily elliptical path."
       ],
       "correctAnswerIndex": 0,
+      "learningPointIndex": 36
+    },
+    {
+      "question": "How did early historical models of the cosmos describe the shape of Earth and the motion of celestial objects?",
+      "options": [
+        "Earth was believed to be flat, with the Sun and all stars moving around it.",
+        "Earth was known to be a sphere around which only the Moon moved in circles.",
+        "Earth was thought to be a flat disk orbiting a central giant star.",
+        "Earth was understood to be spherical, with all planets orbiting the Sun."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "Why did the introduction of telescope observations significantly advance human understanding of the universe?",
+      "options": [
+        "Telescopes allowed scientists to directly collect physical samples from stars.",
+        "Telescopes enabled astronomers to gather visual evidence that supported or disproved models of celestial objects.",
+        "Telescopes magnified light so much that distant objects were brought physically closer to Earth.",
+        "Telescopes measured the exact internal temperature of planets without using light."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 2
+    },
+    {
+      "question": "If a student in London (Northern Hemisphere) experiences long, warm summer days in July, what seasonal conditions exist at the same time in Sydney (Southern Hemisphere)?",
+      "options": [
+        "Summer, with long daylight hours identical to London",
+        "Winter, with shorter daylight hours",
+        "Spring, with temperatures rapidly matching London",
+        "Autumn, with exactly equal daytime and nighttime length"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 4
+    },
+    {
+      "question": "What is the tilt angle of Earth's axis of rotation relative to its orbital plane?",
+      "options": [
+        "0 degrees",
+        "12.5 degrees",
+        "23.5 degrees",
+        "45.0 degrees"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "In which direction does the gravitational force of a planetary body act on objects near its surface?",
+      "options": [
+        "Towards the centre of the planetary body",
+        "Parallel to the equator in the direction of spin",
+        "Directly outward into surrounding space",
+        "Towards the nearest orbiting moon"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Planet X and Planet Y are the same size, but Planet X has a significantly greater mass than Planet Y. How do their gravitational pulls compare?",
+      "options": [
+        "Planet Y has stronger gravity because it is less dense.",
+        "Planet X has stronger gravity because of its greater mass.",
+        "Both planets exert identical gravitational forces because their sizes are equal.",
+        "Neither planet exerts gravity unless another object is moving past it."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "What happens to the gravitational pull exerted by a star on a space probe as the probe travels deeper into space away from the star?",
+      "options": [
+        "It abruptly drops to zero as soon as the probe exits the solar system.",
+        "It extends far into space but gradually becomes weaker with increasing distance.",
+        "It remains completely constant regardless of distance.",
+        "It increases because space has no atmosphere to block gravity."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 10
+    },
+    {
+      "question": "How does Earth's gravity influence the motion of the Moon to keep it in orbit?",
+      "options": [
+        "It pushes the Moon away whenever it gets too close to Earth.",
+        "It continuously pulls the Moon towards Earth's centre, changing its direction of travel.",
+        "It accelerates the Moon in a straight line out of the solar system.",
+        "It stops the Moon from rotating on its own internal axis."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "A student compares two lamps heating identical surfaces: Lamp A shines directly overhead (90 degrees) while Lamp B shines at a shallow 30-degree angle. Which arrangement heats the surface more effectively?",
+      "options": [
+        "Lamp B, because angled rays cover a larger total area.",
+        "Lamp A, because heating a surface from directly overhead is more effective than at an angle.",
+        "Both heat the surface identically because distance is the only factor.",
+        "Lamp B, because shallow angles reflect less light away."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Why do light rays striking a surface face-on provide more intense heating per unit area than rays hitting at a shallow angle?",
+      "options": [
+        "Face-on rays are less spread out across the surface than angled rays.",
+        "Face-on rays travel significantly faster through air than slanted rays.",
+        "Slanted rays lose all their thermal energy before reaching the surface.",
+        "Face-on rays multiply in number upon touching the target surface."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 14
+    },
+    {
+      "question": "At a specific location on Earth, why is the heating effect of the Sun greatest at midday and lowest at sunrise and sunset?",
+      "options": [
+        "Earth is physically closer to the Sun at midday than at sunrise.",
+        "At midday the Sun is highest in the sky, so its rays strike the surface most directly.",
+        "Sunrise and sunset rays absorb cold thermal energy from outer space.",
+        "The Sun increases its nuclear reactions during midday hours."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "Which of the following correctly describes the main components orbiting the Sun within our solar system?",
+      "options": [
+        "8 planets, dwarf planets, asteroids, and moons orbiting their planets",
+        "8 planets, distant galaxies, light-years, and nebulae",
+        "12 stars, dwarf planets, black holes, and comets",
+        "8 planets, exoplanets around distant stars, and space dust"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 20
+    },
+    {
+      "question": "When constructing a scale model of the solar system using a 1 cm marble for Earth, why is it impossible to fit the entire model inside a standard room?",
+      "options": [
+        "The marble planets would be too heavy for standard tables.",
+        "Distances between objects in space are vast compared to the sizes of the objects themselves.",
+        "The model Sun would require a real light source to be accurate.",
+        "Gravity in the room would pull the marbles together immediately."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Why do seasonal changes repeat predictably every year as Earth orbits the Sun?",
+      "options": [
+        "Earth's axis flips its direction of tilt every six months.",
+        "Earth's axis is tilted, and its direction in space remains unchanged as Earth orbits the Sun.",
+        "Earth moves significantly closer to the Sun in summer than in winter.",
+        "The Sun's temperature increases and decreases on a 12-month cycle."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 22
+    },
+    {
+      "question": "Why do regions located near Earth's Equator not experience major seasonal changes like winter and summer?",
+      "options": [
+        "The Equator is significantly closer to the Sun than the poles all year.",
+        "The Sun's rays strike equatorial regions nearly face-on all year round.",
+        "Earth's rotational axis does not pass through the Equator.",
+        "Equatorial regions do not receive any solar rays during half of the year."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "Why do stars in the night sky appear as faint points of light compared to our Sun?",
+      "options": [
+        "They are located much further away from Earth than the Sun is.",
+        "They produce cold light that cannot travel through space effectively.",
+        "They are blocked by giant asteroid belts within our solar system.",
+        "Earth's atmosphere absorbs almost all light coming from other stars."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "What is a light-year, and why do astronomers use it when measuring space?",
+      "options": [
+        "It is the time light takes to cross the solar system, used to age planets.",
+        "It is the distance light travels in one year, suitable for measuring vast space distances.",
+        "It is the brightness of a star over one full calendar year.",
+        "It is the speed of Earth moving around the Sun in one year."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 29
+    },
+    {
+      "question": "How are stars arranged throughout the universe?",
+      "options": [
+        "They are evenly distributed throughout empty space at equal distances.",
+        "They are gathered into massive groups called galaxies, each containing billions of stars.",
+        "They orbit individual planets in small clusters of three or four.",
+        "They exist exclusively inside our solar system surrounding the Sun."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 30
+    },
+    {
+      "question": "How long does it take Earth to complete one orbit around the Sun, and what time period does this represent?",
+      "options": [
+        "24 hours, which defines one day",
+        "27.3 days, which defines one month",
+        "365.25 days, which defines one year",
+        "100 days, which defines one season"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 34
+    },
+    {
+      "question": "Which motion of the Moon accounts for its apparent change in shape (phases) over roughly 27.3 days as seen from Earth?",
+      "options": [
+        "The Moon spinning on its axis every 24 hours",
+        "The Moon orbiting around Earth once about every month",
+        "The Moon orbiting around the Sun once per year",
+        "The Moon passing into Earth's shadow every 12 hours"
+      ],
+      "correctAnswerIndex": 1,
       "learningPointIndex": 36
     }
   ]

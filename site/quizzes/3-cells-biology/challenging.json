@@ -1,6 +1,6 @@
 {
   "unitKey": "3CellsBiology",
-  "generatedAt": "2026-11-25T18:44:40.825665+00:00",
+  "generatedAt": "2027-01-01T16:53:45.721073+00:00",
   "questions": [
     {
       "question": "A student looks at a cheek cell under a microscope and describes it as a flat circle. Why is this description incomplete?",
@@ -1101,6 +1101,226 @@
       ],
       "correctAnswerIndex": 1,
       "learningPointIndex": 15
+    },
+    {
+      "question": "A student draws a cell as a flat circle on paper. How does this textbook diagram differ from the actual physical structure of an animal cell in a living organism?",
+      "options": [
+        "The physical cell has volume and depth, taking up space in three dimensions.",
+        "The physical cell is completely flat, just like the textbook drawing.",
+        "The physical cell changes into a 2D shape when observed under a microscope.",
+        "The physical cell only has length and width, but no height."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 0
+    },
+    {
+      "question": "If a chemical specifically disabled the mitochondria inside an animal cell, which biological activity would stop first?",
+      "options": [
+        "The entry and exit of all substances across the cell boundary.",
+        "The release of energy through cellular respiration.",
+        "The storage of genetic material inside the nucleus.",
+        "The physical filling of the jelly-like cytoplasm."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 3
+    },
+    {
+      "question": "Which statement correctly describes the organisation of an Amoeba, which is a unicellular organism?",
+      "options": [
+        "It relies on specialised tissues to perform different survival tasks.",
+        "It consists of thousands of identical cells working as a team.",
+        "It carries out all necessary life processes within a single living cell.",
+        "It lacks a membrane because single cells cannot survive independently."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 5
+    },
+    {
+      "question": "Why can multicellular organisms grow larger and carry out more complex tasks than single-celled organisms?",
+      "options": [
+        "All of their cells are identical, so every cell can perform every task simultaneously.",
+        "Their cells do not require energy to perform life processes.",
+        "Each cell in a multicellular organism operates completely independently without interaction.",
+        "They contain many cells that specialize and divide different tasks among themselves."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 6
+    },
+    {
+      "question": "A scientist isolates a group of similar muscle cells working together to contract and produce force. What level of cellular organisation is this group?",
+      "options": [
+        "Organ system",
+        "Tissue",
+        "Organ",
+        "Unicellular organism"
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 7
+    },
+    {
+      "question": "The heart contains muscle tissue, nervous tissue, and connective tissue working together to pump blood. What level of biological organisation is the heart?",
+      "options": [
+        "An organ",
+        "A tissue",
+        "An organ system",
+        "A specialised cell"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 8
+    },
+    {
+      "question": "Euglena is a unicellular organism found in pond water. It contains a light-sensitive eyespot and a flagellum (tail-like structure). How do these adaptations aid its survival?",
+      "options": [
+        "They convert the unicellular organism into a multicellular organ system.",
+        "They replace the need for cytoplasm and a cell membrane.",
+        "They allow the single cell to detect light and move towards it for survival.",
+        "They allow the cell to join with other cells to form a permanent plant tissue."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 9
+    },
+    {
+      "question": "Why is a light microscope required to study individual skin cells?",
+      "options": [
+        "Skin cells only exist when light shines directly onto them.",
+        "Cells do not reflect light unless viewed through glass lenses.",
+        "Cells are visible only when they are moving under magnification.",
+        "Most cells are too small to be seen clearly with the naked eye."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 11
+    },
+    {
+      "question": "While viewing a plant cell tissue slide under a light microscope, the image appears blurred and too small to see internal structures clearly. What adjustment should be made?",
+      "options": [
+        "Decrease the light brightness to make the cell walls disappear.",
+        "Adjust the focus wheel to sharpen the image and increase magnification power.",
+        "Replace the glass slide with a thicker plastic coverslip.",
+        "Move the slide off the stage to change the cell shape."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 13
+    },
+    {
+      "question": "Which set of structures is present in BOTH plant cells and animal cells?",
+      "options": [
+        "Cytoplasm, cell membrane, nucleus, mitochondria",
+        "Cell wall, vacuole, chloroplasts, nucleus",
+        "Cell membrane, cell wall, mitochondria, vacuole",
+        "Chloroplasts, cytoplasm, nucleus, cell wall"
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 15
+    },
+    {
+      "question": "An unidentified cell is examined. It possesses a cell wall, a large central vacuole, and green chloroplasts. What type of cell is this?",
+      "options": [
+        "An animal cell",
+        "A human cheek cell",
+        "A plant cell",
+        "A red blood cell"
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 16
+    },
+    {
+      "question": "Root hair cells are plant cells located underground that do not contain chloroplasts and have long, thin extensions. Why do they have this adapted structure?",
+      "options": [
+        "To protect the plant stem from herbivores by making it spiky.",
+        "To allow the root cells to photosynthesise rapidly in total darkness.",
+        "To prevent water from entering the root system during heavy rain.",
+        "To increase surface area for absorbing water and minerals from soil without wasting energy on photosynthesis."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 18
+    },
+    {
+      "question": "When preparing a slide of onion epidermal cells, a student adds a drop of iodine solution. What is the main purpose of adding this stain?",
+      "options": [
+        "To keep the living plant cells alive for several weeks on the slide.",
+        "To make specific cell parts, such as the nucleus and cell wall, easier to see.",
+        "To dissolve the cell membrane so cytoplasm can flow out freely.",
+        "To increase the magnifying power of the light microscope lens."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 21
+    },
+    {
+      "question": "Which rule must be followed when creating a scientific line drawing of cells observed under a microscope?",
+      "options": [
+        "Use clear, continuous lines without shading or sketching to represent observed structures.",
+        "Shade in the nucleus heavily with dark pencil lines to show depth.",
+        "Draw artistic 3D shading across the entire cytoplasm.",
+        "Include all theoretical cell structures even if they were not seen under the microscope."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 23
+    },
+    {
+      "question": "Why might a mature red blood cell look different from the standard textbook diagram of an animal cell?",
+      "options": [
+        "It contains a thick cell wall made of cellulose for structural support.",
+        "It develops chloroplasts to produce its own food while circulating.",
+        "It lacks a nucleus to allow more space for carrying oxygen.",
+        "It transforms into a 2D shape when entering small blood vessels."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 25
+    },
+    {
+      "question": "What is the primary reason specialised cells have unique shapes, sizes, and internal structures?",
+      "options": [
+        "They change shape randomly every time they divide.",
+        "They lose their structures over time due to cell aging.",
+        "Their shape depends solely on the amount of light they absorb.",
+        "Their features are adapted to help them carry out specific functions efficiently."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 26
+    },
+    {
+      "question": "How is a red blood cell specifically adapted for its function in animals?",
+      "options": [
+        "It has a biconcave shape and no nucleus to maximize space for transporting oxygen.",
+        "It has a long projection to absorb water and minerals from the bloodstream.",
+        "It contains chloroplasts to synthesize sugars inside blood vessels.",
+        "It has a rigid cell wall to prevent it from changing shape under pressure."
+      ],
+      "correctAnswerIndex": 0,
+      "learningPointIndex": 27
+    },
+    {
+      "question": "Which statement correctly applies to life processes such as respiration, excretion, and sensitivity?",
+      "options": [
+        "They only occur in animals, while plants only carry out photosynthesis.",
+        "They occur in all living organisms, including both unicellular and multicellular life.",
+        "They are performed only by multicellular organisms with advanced organs.",
+        "They stop completely whenever an organism is growing."
+      ],
+      "correctAnswerIndex": 1,
+      "learningPointIndex": 28
+    },
+    {
+      "question": "A sunflower slowly turns its bloom towards the sun throughout the day. Why is this considered a true sign of movement as a life process?",
+      "options": [
+        "The wind blows the sunflower stem in the direction of the sunlight.",
+        "Any motion caused by external forces counts as biological movement.",
+        "The organism moves itself purposefully to gain an advantage for photosynthesis.",
+        "It is an involuntary chemical reaction that does not involve the living plant."
+      ],
+      "correctAnswerIndex": 2,
+      "learningPointIndex": 31
+    },
+    {
+      "question": "A frog larva (tadpole) swims and breathes through gills, while an adult frog leaps on land and breathes through lungs. How does this relate to life processes?",
+      "options": [
+        "Tadpoles are non-living because they do not have the same organs as adult frogs.",
+        "Life processes only begin once an organism reaches full adult maturity.",
+        "Organisms switch life processes completely off during larval development.",
+        "All essential life processes occur at some stage in an organism's life cycle, even if structures change."
+      ],
+      "correctAnswerIndex": 3,
+      "learningPointIndex": 32
     }
   ]
 }
